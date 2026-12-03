@@ -1,0 +1,37 @@
+{
+  "selection": "No test-set selection performed by this script; fixed Table-II parameters were used.",
+  "results": [
+    {
+      "model": "RandomForest",
+      "scope": "rebuilt_subsampled_booster_sensitivity",
+      "RMSE": 0.8661339718950244,
+      "MAE": 0.5629609710517802,
+      "R2": 0.8497877950972039,
+      "n": 618
+    },
+    {
+      "model": "XGBoost",
+      "scope": "rebuilt_subsampled_booster_sensitivity",
+      "RMSE": 0.815997679795285,
+      "MAE": 0.4920197072142434,
+      "R2": 0.8666745915913237,
+      "n": 618
+    },
+    {
+      "model": "LightGBM",
+      "scope": "rebuilt_subsampled_booster_sensitivity",
+      "RMSE": 0.8223075657682428,
+      "MAE": 0.5039861763207895,
+      "R2": 0.8646046818527096,
+      "n": 618
+    },
+    {
+      "model": "Persistence_last_observed_level",
+      "scope": "same_split_aware_test_windows_exploratory_baseline",
+      "RMSE": 0.7686117620345555,
+      "MAE": 0.4683090615210356,
+      "R2": 0.8817097016188509,
+      "n": 618
+    }
+  ]
+}

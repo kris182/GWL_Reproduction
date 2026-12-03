@@ -1,0 +1,3 @@
+# Uncertainty validation
+
+All estimators are fit on the chronological training partition only. Tuning predictions are therefore out-of-sample and are used only for pre-test OOD and reconstructed-risk threshold selection. The normalized split-conformal rank is recorded for every valid backend; calibration is held out from fitting and risk-threshold selection. Original XGBoost/LightGBM configurations are retained as `DEGENERATE_SIGMA` when seed variation is effectively zero; no intervals are invented. The subsampled run is a changed estimator configuration, not an original-paper reproduction. The saved ECE is explicitly a width-score/inclusion discrepancy, not probability-calibration ECE.

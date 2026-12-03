@@ -1,0 +1,59 @@
+{
+  "primary_run": "subsampled_booster_sensitivity",
+  "primary_backend": "RandomForest",
+  "results": [
+    {
+      "run": "original_booster_configuration",
+      "backend": "RandomForest",
+      "n_ood": 128,
+      "n_in_distribution": 490,
+      "ood_rate_pct": 20.711974110032365,
+      "mae_ood": 0.9150670312500008,
+      "mae_in_distribution": 0.4709822451224492,
+      "welch_t_statistic": 4.638007484987025,
+      "welch_t_pvalue": 7.987263680084408e-06,
+      "mann_whitney_u_statistic": 40740.5,
+      "mann_whitney_u_pvalue": 9.19633133922428e-08
+    },
+    {
+      "run": "subsampled_booster_sensitivity",
+      "backend": "RandomForest",
+      "n_ood": 128,
+      "n_in_distribution": 490,
+      "ood_rate_pct": 20.711974110032365,
+      "mae_ood": 0.9150670312500008,
+      "mae_in_distribution": 0.4709822451224492,
+      "welch_t_statistic": 4.638007484987025,
+      "welch_t_pvalue": 7.987263680084408e-06,
+      "mann_whitney_u_statistic": 40740.5,
+      "mann_whitney_u_pvalue": 9.19633133922428e-08
+    },
+    {
+      "run": "subsampled_booster_sensitivity",
+      "backend": "XGBoost",
+      "n_ood": 128,
+      "n_in_distribution": 490,
+      "ood_rate_pct": 20.711974110032365,
+      "mae_ood": 0.8037794762477279,
+      "mae_in_distribution": 0.41058042060957806,
+      "welch_t_statistic": 4.196022761324332,
+      "welch_t_pvalue": 4.77380851479339e-05,
+      "mann_whitney_u_statistic": 38810.0,
+      "mann_whitney_u_pvalue": 1.72436784666771e-05
+    },
+    {
+      "run": "subsampled_booster_sensitivity",
+      "backend": "LightGBM",
+      "n_ood": 128,
+      "n_in_distribution": 490,
+      "ood_rate_pct": 20.711974110032365,
+      "mae_ood": 0.8441853573823318,
+      "mae_in_distribution": 0.4151178188189988,
+      "welch_t_statistic": 4.5453368665315725,
+      "welch_t_pvalue": 1.1735811106625274e-05,
+      "mann_whitney_u_statistic": 40625.0,
+      "mann_whitney_u_pvalue": 1.2977439111256358e-07
+    }
+  ],
+  "interpretation": "OOD is fit from training features and thresholded from tuning features without test target errors. Error-group tests show association, not causation."
+}

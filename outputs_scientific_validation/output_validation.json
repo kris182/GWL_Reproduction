@@ -1,0 +1,292 @@
+{
+  "check_type": "post-generation readability and non-emptiness check",
+  "all_required_outputs_passed": true,
+  "group_passed": {
+    "preprocessing": true,
+    "sentinel": true,
+    "risk_and_decision": true,
+    "uncertainty": true,
+    "ood": true,
+    "models": true,
+    "figures": true,
+    "comparison": true
+  },
+  "files": [
+    {
+      "group": "preprocessing",
+      "file": "data_quality_audit.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "preprocessing",
+      "file": "data_quality_audit.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "preprocessing",
+      "file": "station_mapping.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "preprocessing",
+      "file": "interpolation_boundary_audit.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "preprocessing",
+      "file": "preprocessing_audit.md",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "sentinel",
+      "file": "sentinel_affected_rows.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "sentinel",
+      "file": "sentinel_ablation.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "sentinel",
+      "file": "sentinel_ablation.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "sentinel",
+      "file": "sentinel_ablation.md",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "risk_and_decision",
+      "file": "risk_thresholds.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "risk_and_decision",
+      "file": "risk_threshold_validation.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "risk_and_decision",
+      "file": "risk_unit_tests.txt",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "risk_and_decision",
+      "file": "risk_direction_sensitivity.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "risk_and_decision",
+      "file": "decision_ablation.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "risk_and_decision",
+      "file": "decision_ablation.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "risk_and_decision",
+      "file": "decision_ablation.md",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "uncertainty",
+      "file": "uncertainty_validation.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "uncertainty",
+      "file": "uncertainty_validation.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "uncertainty",
+      "file": "calibration_ablation.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "uncertainty",
+      "file": "calibration_diagnostics.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "uncertainty",
+      "file": "uncertainty_validation.md",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "ood",
+      "file": "ood_validation.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "ood",
+      "file": "ood_validation.md",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "ood",
+      "file": "ood_per_sample.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "ood",
+      "file": "ood_error_comparison.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "models",
+      "file": "forecast_metrics.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "models",
+      "file": "per_sample_original_booster_configuration_randomforest.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "models",
+      "file": "per_sample_original_booster_configuration_xgboost.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "models",
+      "file": "per_sample_original_booster_configuration_lightgbm.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "models",
+      "file": "per_sample_subsampled_booster_sensitivity_randomforest.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "models",
+      "file": "per_sample_subsampled_booster_sensitivity_xgboost.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "models",
+      "file": "per_sample_subsampled_booster_sensitivity_lightgbm.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "forecasting_comparison.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "risk_category_distribution.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "decision_distribution.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "uncertainty_distributions.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "reliability_comparison.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "calibration_diagnostics.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "ood_diagnostics.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "ood_error_comparison.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "shap_rf.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "shap_xgboost.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "figures",
+      "file": "shap_lightgbm.png",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "comparison",
+      "file": "persistence_comparison.json",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "comparison",
+      "file": "persistence_comparison.csv",
+      "passed": true,
+      "detail": "readable and non-empty"
+    },
+    {
+      "group": "comparison",
+      "file": "persistence_comparison.md",
+      "passed": true,
+      "detail": "readable and non-empty"
+    }
+  ]
+}

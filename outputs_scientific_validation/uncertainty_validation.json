@@ -1,0 +1,432 @@
+{
+  "run_identity": "split-aware rebuilt validation",
+  "results": [
+    {
+      "run": "original_booster_configuration",
+      "backend": "RandomForest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      },
+      "seeds": [
+        42
+      ],
+      "subsampled": false,
+      "estimator_fit_partition": "train_only",
+      "risk_threshold_partition": "tune_out_of_sample",
+      "test_metrics": {
+        "RMSE": 0.8661339718950244,
+        "MAE": 0.5629609710517802,
+        "R2": 0.8497877950972039,
+        "n": 618
+      },
+      "uncertainty_status": "VALID",
+      "conformal": {
+        "alpha": 0.05,
+        "n_cal": 227,
+        "rank_k_one_based": 217,
+        "qhat": 1.8788017034565927,
+        "tau_mean_train_sigma": 0.5317089575999442,
+        "max_calibration_interval_width": 10.122839115667809
+      },
+      "reliability": {
+        "PICP": 0.9644012944983819,
+        "MPIW": 3.0998469300057816,
+        "width_score_ECE": 0.27062437031590986,
+        "NRS": 0.36115092779576774,
+        "eta_calibration_median_interval_score": 2.471456445768741,
+        "raw_confidence_definition": "exp(-sigma/tau)",
+        "calibrated_score_definition": "1 - interval_width/max_calibration_width; NOT a calibrated probability"
+      },
+      "naive_ablation": {
+        "PICP": 0.9676375404530745,
+        "MPIW": 3.233816518067524,
+        "width_gain_vs_naive_pct": 4.1427702318064865
+      },
+      "sigma": {
+        "mean_train": 0.5317089575999442,
+        "mean_tune": 0.6887407693481891,
+        "mean_cal": 0.7857763375400236,
+        "mean_test": 0.8249531933845724,
+        "positive_fraction_test": 1.0,
+        "finite_fraction_test": 1.0,
+        "ks_tune_vs_test": {
+          "statistic": 0.20586875526909792,
+          "pvalue": 7.291552031462928e-07
+        }
+      },
+      "risk": {
+        "assumption": "larger groundwater depth means greater depletion; unverified from supplied project metadata",
+        "tau_low": 0.20360083165095058,
+        "tau_high": 0.2974161954039361,
+        "rho": 0.470643657060167,
+        "L_threshold": 0.6722407744282746,
+        "distribution_pct": {
+          "LOW": 10.355987055016183,
+          "MODERATE": 16.828478964401295,
+          "HIGH": 72.81553398058253
+        }
+      },
+      "ood": {
+        "fit_partition": "train",
+        "threshold_partition": "tune",
+        "threshold": 0.48372424832288036,
+        "n_ood": 128,
+        "n_in_distribution": 490,
+        "ood_rate_pct": 20.711974110032365,
+        "mae_ood": 0.9150670312500008,
+        "mae_in_distribution": 0.4709822451224492,
+        "welch_t": {
+          "null": "equal mean absolute residual",
+          "statistic": 4.638007484987025,
+          "pvalue": 7.987263680084408e-06
+        },
+        "mann_whitney_u": {
+          "null": "OOD residual distribution is not greater",
+          "statistic": 40740.5,
+          "pvalue": 9.19633133922428e-08
+        }
+      }
+    },
+    {
+      "run": "original_booster_configuration",
+      "backend": "XGBoost",
+      "parameters": {
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "n_estimators": 200
+      },
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "subsampled": false,
+      "estimator_fit_partition": "train_only",
+      "risk_threshold_partition": "tune_out_of_sample",
+      "test_metrics": {
+        "RMSE": 0.8395725555979372,
+        "MAE": 0.5051876856352417,
+        "R2": 0.8588595355214617,
+        "n": 618
+      },
+      "uncertainty_status": "DEGENERATE_SIGMA",
+      "reason": "maximum calibration sigma=5.331e-07; seeded members are effectively identical",
+      "sigma": {
+        "mean_train": 2.9183730987369927e-08,
+        "mean_tune": 2.8000009422157746e-08,
+        "mean_cal": 3.31732259439832e-08,
+        "mean_test": 3.6554961724277746e-08
+      }
+    },
+    {
+      "run": "original_booster_configuration",
+      "backend": "LightGBM",
+      "parameters": {
+        "max_depth": -1,
+        "learning_rate": 0.05,
+        "n_estimators": 100
+      },
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "subsampled": false,
+      "estimator_fit_partition": "train_only",
+      "risk_threshold_partition": "tune_out_of_sample",
+      "test_metrics": {
+        "RMSE": 0.8154683106006855,
+        "MAE": 0.501981608624714,
+        "R2": 0.8668475221580674,
+        "n": 618
+      },
+      "uncertainty_status": "DEGENERATE_SIGMA",
+      "reason": "maximum calibration sigma=9.930e-16; seeded members are effectively identical",
+      "sigma": {
+        "mean_train": 5.4391862349661747e-17,
+        "mean_tune": 6.15418130426845e-17,
+        "mean_cal": 7.436666185938967e-17,
+        "mean_test": 7.552045644182643e-17
+      }
+    },
+    {
+      "run": "subsampled_booster_sensitivity",
+      "backend": "RandomForest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      },
+      "seeds": [
+        42
+      ],
+      "subsampled": true,
+      "estimator_fit_partition": "train_only",
+      "risk_threshold_partition": "tune_out_of_sample",
+      "test_metrics": {
+        "RMSE": 0.8661339718950244,
+        "MAE": 0.5629609710517802,
+        "R2": 0.8497877950972039,
+        "n": 618
+      },
+      "uncertainty_status": "VALID",
+      "conformal": {
+        "alpha": 0.05,
+        "n_cal": 227,
+        "rank_k_one_based": 217,
+        "qhat": 1.8788017034565927,
+        "tau_mean_train_sigma": 0.5317089575999442,
+        "max_calibration_interval_width": 10.122839115667809
+      },
+      "reliability": {
+        "PICP": 0.9644012944983819,
+        "MPIW": 3.0998469300057816,
+        "width_score_ECE": 0.27062437031590986,
+        "NRS": 0.36115092779576774,
+        "eta_calibration_median_interval_score": 2.471456445768741,
+        "raw_confidence_definition": "exp(-sigma/tau)",
+        "calibrated_score_definition": "1 - interval_width/max_calibration_width; NOT a calibrated probability"
+      },
+      "naive_ablation": {
+        "PICP": 0.9676375404530745,
+        "MPIW": 3.233816518067524,
+        "width_gain_vs_naive_pct": 4.1427702318064865
+      },
+      "sigma": {
+        "mean_train": 0.5317089575999442,
+        "mean_tune": 0.6887407693481891,
+        "mean_cal": 0.7857763375400236,
+        "mean_test": 0.8249531933845724,
+        "positive_fraction_test": 1.0,
+        "finite_fraction_test": 1.0,
+        "ks_tune_vs_test": {
+          "statistic": 0.20586875526909792,
+          "pvalue": 7.291552031462928e-07
+        }
+      },
+      "risk": {
+        "assumption": "larger groundwater depth means greater depletion; unverified from supplied project metadata",
+        "tau_low": 0.20360083165095058,
+        "tau_high": 0.2974161954039361,
+        "rho": 0.470643657060167,
+        "L_threshold": 0.6722407744282746,
+        "distribution_pct": {
+          "LOW": 10.355987055016183,
+          "MODERATE": 16.828478964401295,
+          "HIGH": 72.81553398058253
+        }
+      },
+      "ood": {
+        "fit_partition": "train",
+        "threshold_partition": "tune",
+        "threshold": 0.48372424832288036,
+        "n_ood": 128,
+        "n_in_distribution": 490,
+        "ood_rate_pct": 20.711974110032365,
+        "mae_ood": 0.9150670312500008,
+        "mae_in_distribution": 0.4709822451224492,
+        "welch_t": {
+          "null": "equal mean absolute residual",
+          "statistic": 4.638007484987025,
+          "pvalue": 7.987263680084408e-06
+        },
+        "mann_whitney_u": {
+          "null": "OOD residual distribution is not greater",
+          "statistic": 40740.5,
+          "pvalue": 9.19633133922428e-08
+        }
+      }
+    },
+    {
+      "run": "subsampled_booster_sensitivity",
+      "backend": "XGBoost",
+      "parameters": {
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "n_estimators": 200
+      },
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "subsampled": true,
+      "estimator_fit_partition": "train_only",
+      "risk_threshold_partition": "tune_out_of_sample",
+      "test_metrics": {
+        "RMSE": 0.815997679795285,
+        "MAE": 0.4920197072142434,
+        "R2": 0.8666745915913237,
+        "n": 618
+      },
+      "uncertainty_status": "VALID",
+      "conformal": {
+        "alpha": 0.05,
+        "n_cal": 227,
+        "rank_k_one_based": 217,
+        "qhat": 14.098044477121443,
+        "tau_mean_train_sigma": 0.06210347265005112,
+        "max_calibration_interval_width": 23.412609100341797
+      },
+      "reliability": {
+        "PICP": 0.9385113268608414,
+        "MPIW": 3.4944117069244385,
+        "width_score_ECE": 0.12051978133450046,
+        "NRS": 0.32955110522120834,
+        "eta_calibration_median_interval_score": 2.562861442565918,
+        "raw_confidence_definition": "exp(-sigma/tau)",
+        "calibrated_score_definition": "1 - interval_width/max_calibration_width; NOT a calibrated probability"
+      },
+      "naive_ablation": {
+        "PICP": 0.37540453074433655,
+        "MPIW": 0.4858154356479645,
+        "width_gain_vs_naive_pct": -619.2879028320312
+      },
+      "sigma": {
+        "mean_train": 0.06210347265005112,
+        "mean_tune": 0.10368366539478302,
+        "mean_cal": 0.12365951389074326,
+        "mean_test": 0.12393250316381454,
+        "positive_fraction_test": 1.0,
+        "finite_fraction_test": 1.0,
+        "ks_tune_vs_test": {
+          "statistic": 0.15710750319545294,
+          "pvalue": 0.00035511210710398896
+        }
+      },
+      "risk": {
+        "assumption": "larger groundwater depth means greater depletion; unverified from supplied project metadata",
+        "tau_low": 0.10962735665765236,
+        "tau_high": 0.2256388450262972,
+        "rho": 0.44411108887756223,
+        "L_threshold": 0.6282798627281401,
+        "distribution_pct": {
+          "LOW": 10.194174757281553,
+          "MODERATE": 23.78640776699029,
+          "HIGH": 66.01941747572816
+        }
+      },
+      "ood": {
+        "fit_partition": "train",
+        "threshold_partition": "tune",
+        "threshold": 0.48372424832288036,
+        "n_ood": 128,
+        "n_in_distribution": 490,
+        "ood_rate_pct": 20.711974110032365,
+        "mae_ood": 0.8037794762477279,
+        "mae_in_distribution": 0.41058042060957806,
+        "welch_t": {
+          "null": "equal mean absolute residual",
+          "statistic": 4.196022761324332,
+          "pvalue": 4.77380851479339e-05
+        },
+        "mann_whitney_u": {
+          "null": "OOD residual distribution is not greater",
+          "statistic": 38810.0,
+          "pvalue": 1.72436784666771e-05
+        }
+      }
+    },
+    {
+      "run": "subsampled_booster_sensitivity",
+      "backend": "LightGBM",
+      "parameters": {
+        "max_depth": -1,
+        "learning_rate": 0.05,
+        "n_estimators": 100
+      },
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "subsampled": true,
+      "estimator_fit_partition": "train_only",
+      "risk_threshold_partition": "tune_out_of_sample",
+      "test_metrics": {
+        "RMSE": 0.8223075657682428,
+        "MAE": 0.5039861763207895,
+        "R2": 0.8646046818527096,
+        "n": 618
+      },
+      "uncertainty_status": "VALID",
+      "conformal": {
+        "alpha": 0.05,
+        "n_cal": 227,
+        "rank_k_one_based": 217,
+        "qhat": 27.01274773306475,
+        "tau_mean_train_sigma": 0.04966649975949596,
+        "max_calibration_interval_width": 19.239842722747813
+      },
+      "reliability": {
+        "PICP": 0.959546925566343,
+        "MPIW": 4.075488534713734,
+        "width_score_ECE": 0.18540531192173215,
+        "NRS": 0.32425463017162626,
+        "eta_calibration_median_interval_score": 2.672777960547362,
+        "raw_confidence_definition": "exp(-sigma/tau)",
+        "calibrated_score_definition": "1 - interval_width/max_calibration_width; NOT a calibrated probability"
+      },
+      "naive_ablation": {
+        "PICP": 0.18284789644012944,
+        "MPIW": 0.29571066249811084,
+        "width_gain_vs_naive_pct": -1278.2014149522831
+      },
+      "sigma": {
+        "mean_train": 0.04966649975949596,
+        "mean_tune": 0.05981793334407204,
+        "mean_cal": 0.07004411055449504,
+        "mean_test": 0.07543639349441603,
+        "positive_fraction_test": 1.0,
+        "finite_fraction_test": 1.0,
+        "ks_tune_vs_test": {
+          "statistic": 0.14247640803894374,
+          "pvalue": 0.0016367310351361659
+        }
+      },
+      "risk": {
+        "assumption": "larger groundwater depth means greater depletion; unverified from supplied project metadata",
+        "tau_low": 0.1334595638588575,
+        "tau_high": 0.24367051910670948,
+        "rho": 0.44353366222867024,
+        "L_threshold": 0.6451349255454764,
+        "distribution_pct": {
+          "LOW": 9.870550161812297,
+          "MODERATE": 21.197411003236247,
+          "HIGH": 68.93203883495146
+        }
+      },
+      "ood": {
+        "fit_partition": "train",
+        "threshold_partition": "tune",
+        "threshold": 0.48372424832288036,
+        "n_ood": 128,
+        "n_in_distribution": 490,
+        "ood_rate_pct": 20.711974110032365,
+        "mae_ood": 0.8441853573823318,
+        "mae_in_distribution": 0.4151178188189988,
+        "welch_t": {
+          "null": "equal mean absolute residual",
+          "statistic": 4.5453368665315725,
+          "pvalue": 1.1735811106625274e-05
+        },
+        "mann_whitney_u": {
+          "null": "OOD residual distribution is not greater",
+          "statistic": 40625.0,
+          "pvalue": 1.2977439111256358e-07
+        }
+      }
+    }
+  ],
+  "finding": "width_score_ECE is saved with its actual width-derived definition and is not labelled as standard probability-calibration ECE."
+}

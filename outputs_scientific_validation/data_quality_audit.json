@@ -1,0 +1,34 @@
+{
+  "sentinel_counts": {
+    "raw_file_a": 5,
+    "raw_file_b": 90,
+    "Chennai_total": 95,
+    "retained_stations": 67
+  },
+  "sentinel_provenance": "UNVERIFIED: no authoritative WRIS/CGWB field dictionary or metadata defining 999.0 was present in the supplied project files.",
+  "stations": {
+    "raw_chennai_station_names": 31,
+    "canonical_after_saidapet_rule": 32,
+    "retained": 18
+  },
+  "windows": {
+    "legacy_full_series_interpolation": 4853,
+    "split_aware_interpolation": 4853,
+    "split_aware_counts": {
+      "train": 3770,
+      "test": 618,
+      "tune": 238,
+      "cal": 227
+    }
+  },
+  "interpolation": {
+    "full_series_imputed_values": 28,
+    "full_series_cross_partition_donor_values": 1,
+    "windows_with_cross_partition_imputation_input": 0,
+    "definition": "A cross-partition donor is a linear-interpolation donor whose partition differs from the imputed value's partition. Every linear interpolation also uses a later right-hand donor; this is retained in the CSV."
+  },
+  "sampling": {
+    "station_rows_saved_in_data_quality_audit_csv": 32,
+    "stations_with_any_gap_outside_28_to_31_days": 31
+  }
+}

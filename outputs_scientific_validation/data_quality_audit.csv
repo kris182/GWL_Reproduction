@@ -1,0 +1,33 @@
+sid,retained,raw_records,unique_months,duplicate_station_month_records,sentinel_999,raw_missing,negative_values,date_parse_failures,min_gap_days,median_gap_days,max_gap_days,gap_count_not_28_to_31_days,latitude_values,longitude_values
+Adayar,True,478,478,0,0,0,0,0,5.0,30.0,58.0,286,1,1
+Adayar Sports Club,True,100,100,0,0,0,2,0,23.0,30.0,38.0,56,1,1
+Andra Hopital,True,385,384,1,0,2,0,0,6.0,31.0,65.0,262,1,1
+Ayanavaram,False,99,99,0,0,17,0,0,10.0,30.0,50.0,60,1,1
+Broad Way,True,476,476,0,0,9,0,0,8.0,30.0,88.0,286,1,1
+Chepauk,True,234,233,1,0,0,0,0,2.0,30.0,59.0,161,1,1
+Chepauk Pwd,True,384,383,1,0,0,0,0,6.0,30.0,83.0,261,1,1
+Govt. Estate,True,385,384,1,0,0,0,0,6.0,30.0,56.0,267,1,1
+Greenways Road,False,99,99,0,0,0,0,0,23.0,30.0,38.0,56,1,1
+Kotturpuram,True,100,100,0,0,9,0,0,23.0,30.0,38.0,56,1,1
+Koyambedu,False,52,52,0,0,0,0,0,23.0,30.0,37.0,25,1,1
+Lady Welligton School,True,387,385,2,0,0,0,0,6.0,30.0,56.0,260,1,1
+Mint Work Shop,False,65,65,0,0,0,0,0,10.0,30.0,300.0,49,1,1
+Mint-stanley Medical College,False,90,90,0,0,0,0,0,23.0,30.0,64.0,42,1,1
+Mylapore,True,478,478,0,0,0,0,0,5.0,30.0,58.0,287,1,1
+Nochikuppam,True,110,110,0,0,0,0,0,17.0,30.0,50.0,56,1,1
+Nungambakkam,False,52,52,0,0,0,0,0,23.0,30.0,37.0,26,1,1
+Perambur,True,107,107,0,0,13,1,0,17.0,30.0,62.0,53,1,1
+Peravallur,False,52,52,0,0,0,0,0,23.0,30.0,37.0,25,1,1
+Pursawakkam,False,52,52,0,0,0,0,0,23.0,30.0,37.0,25,1,1
+Rayapuram,True,141,141,0,0,6,0,0,9.0,30.0,63.0,83,1,1
+Saidapet_1,True,475,475,0,0,25,1,0,7.0,30.0,58.0,286,1,1
+Saidapet_2,False,96,96,0,0,0,0,0,23.0,30.0,121.0,53,1,1
+Salligramam,False,52,52,0,0,0,1,0,23.0,30.0,37.0,25,1,1
+Secretariat,True,384,384,0,0,0,0,0,7.0,30.0,62.0,260,1,1
+T.nagar,False,52,52,0,0,0,0,0,23.0,30.0,37.0,26,1,1
+T.s.campus,True,478,478,0,0,0,0,0,5.0,30.0,58.0,286,1,1
+Tharamani,True,220,220,0,0,0,0,0,11.0,30.0,56.0,150,1,1
+Thiruvotriyur Cyclone She,False,1,1,0,0,1,0,0,,,,0,1,1
+Tondiarpet,False,52,52,0,0,0,0,0,23.0,30.0,37.0,25,1,1
+Velachery,False,99,99,0,0,10,0,0,23.0,30.0,38.0,56,1,1
+Vepery,True,479,478,1,0,3,0,0,2.0,30.0,58.0,281,1,1

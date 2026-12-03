@@ -1,0 +1,7 @@
+                            case     risk  reliability  depletion                expected                  actual                                                         reason  pass
+                             low 0.193601     0.480644   0.682241 Continue Normal Pumping Continue Normal Pumping                                                       LOW risk  True
+                        moderate 0.250509     0.480644   0.682241     Cautious Monitoring     Cautious Monitoring MODERATE risk, or HIGH risk without the stated delay condition  True
+            high_low_reliability 0.307416     0.460644   0.682241       Collect More Data       Collect More Data                           HIGH risk with reliability below rho  True
+high_adequate_elevated_depletion 0.307416     0.480644   0.682241  Delay Pumping Decision  Delay Pumping Decision     HIGH risk with adequate reliability and elevated depletion  True
+     high_adequate_low_depletion 0.307416     0.480644   0.662241     Cautious Monitoring     Cautious Monitoring MODERATE risk, or HIGH risk without the stated delay condition  True
+All branches reachable=True

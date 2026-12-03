@@ -1,0 +1,15 @@
+{
+  "run": "subsampled_booster_sensitivity",
+  "backend": "RandomForest",
+  "assumption": "larger groundwater depth means greater depletion; unverified from supplied project metadata",
+  "tau_low": 0.20360083165095058,
+  "tau_high": 0.2974161954039361,
+  "rho": 0.470643657060167,
+  "L_threshold": 0.6722407744282746,
+  "distribution_pct": {
+    "LOW": 10.355987055016183,
+    "MODERATE": 16.828478964401295,
+    "HIGH": 72.81553398058253
+  },
+  "direction_status": "UNVERIFIED: sensitivity only, no authoritative field definition found."
+}

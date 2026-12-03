@@ -1,0 +1,6 @@
+{
+  "estimator_fit_partition": "train_only",
+  "threshold_partition": "tune_out_of_sample",
+  "test_targets_used_for_threshold_selection": false,
+  "interpretation": "Thresholds are reconstructed descriptive cut-points, not hydrologically validated limits."
+}

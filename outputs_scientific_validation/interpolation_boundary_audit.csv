@@ -1,0 +1,29 @@
+imputed_index,left_source_index,right_source_index,gap_length,split,left_split,right_split,uses_later_observation,crosses_split_boundary,split_aware,sid,imputed_date,left_source_date,right_source_date
+333,332,334,1,test,test,test,True,False,False,Andra Hopital,2015-07,2015-06,2015-08
+358,357,359,1,test,test,test,True,False,False,Andra Hopital,2017-08,2017-07,2017-09
+368,367,369,1,test,test,test,True,False,False,Andra Hopital,2018-06,2018-05,2018-07
+54,53,55,1,train,train,train,True,False,False,Chepauk Pwd,1992-04,1992-03,1992-05
+68,67,69,1,train,train,train,True,False,False,Chepauk Pwd,1993-06,1993-05,1993-07
+25,24,28,3,train,train,train,True,False,False,Kotturpuram,2013-08,2013-07,2013-11
+26,24,28,3,train,train,train,True,False,False,Kotturpuram,2013-09,2013-07,2013-11
+27,24,28,3,train,train,train,True,False,False,Kotturpuram,2013-10,2013-07,2013-11
+35,34,36,1,train,train,train,True,False,False,Kotturpuram,2014-06,2014-05,2014-07
+71,70,72,1,tune,tune,tune,True,False,False,Kotturpuram,2017-06,2017-05,2017-07
+83,82,84,1,cal,cal,cal,True,False,False,Kotturpuram,2018-06,2018-05,2018-07
+93,92,96,3,test,test,test,True,False,False,Kotturpuram,2019-04,2019-03,2019-07
+94,92,96,3,test,test,test,True,False,False,Kotturpuram,2019-05,2019-03,2019-07
+95,92,96,3,test,test,test,True,False,False,Kotturpuram,2019-06,2019-03,2019-07
+34,33,37,3,train,train,train,True,False,False,Perambur,2013-08,2013-07,2013-11
+35,33,37,3,train,train,train,True,False,False,Perambur,2013-09,2013-07,2013-11
+36,33,37,3,train,train,train,True,False,False,Perambur,2013-10,2013-07,2013-11
+39,38,41,2,train,train,train,True,False,False,Perambur,2014-01,2013-12,2014-03
+40,38,41,2,train,train,train,True,False,False,Perambur,2014-02,2013-12,2014-03
+67,66,68,1,train,train,train,True,False,False,Perambur,2016-05,2016-04,2016-06
+140,139,141,1,test,test,test,True,False,False,Rayapuram,2019-09,2019-08,2019-10
+403,402,404,1,test,cal,test,True,True,False,Saidapet_1,2013-08,2013-07,2013-09
+426,425,428,2,test,test,test,True,False,False,Saidapet_1,2015-07,2015-06,2015-09
+427,425,428,2,test,test,test,True,False,False,Saidapet_1,2015-08,2015-06,2015-09
+430,429,431,1,test,test,test,True,False,False,Saidapet_1,2015-11,2015-10,2015-12
+14,13,15,1,train,train,train,True,False,False,Secretariat,1988-12,1988-11,1989-01
+364,363,365,1,tune,tune,tune,True,False,False,Vepery,2010-05,2010-04,2010-06
+375,374,376,1,cal,cal,cal,True,False,False,Vepery,2011-04,2011-03,2011-05

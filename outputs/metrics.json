@@ -1,0 +1,428 @@
+{
+ "lineage": {
+  "raw_rows_file_a": 175788,
+  "raw_rows_file_b": 917463,
+  "raw_rows_total": 1093251,
+  "chennai_rows": 6714,
+  "chennai_stations_raw": 31,
+  "stations_after_saidapet_split": 32,
+  "sentinel_evidence": {
+   "n_exact_999.0": 95,
+   "max_value_below_999": 16.65,
+   "n_values_between_50_and_998.99": 0,
+   "n_negative": 5,
+   "min": -0.85,
+   "n_nan_raw": 0
+  },
+  "min_obs_rule": "records>=100 per station (counted BEFORE sentinel->NaN, after Saidapet split)",
+  "stations_kept": 18,
+  "stations_kept_names": [
+   "Adayar",
+   "Adayar Sports Club",
+   "Andra Hopital",
+   "Broad Way",
+   "Chepauk",
+   "Chepauk Pwd",
+   "Govt. Estate",
+   "Kotturpuram",
+   "Lady Welligton School",
+   "Mylapore",
+   "Nochikuppam",
+   "Perambur",
+   "Rayapuram",
+   "Saidapet_1",
+   "Secretariat",
+   "T.s.campus",
+   "Tharamani",
+   "Vepery"
+  ],
+  "stations_dropped": {
+   "Ayanavaram": 99,
+   "Greenways Road": 99,
+   "Koyambedu": 52,
+   "Mint Work Shop": 65,
+   "Mint-stanley Medical College": 90,
+   "Nungambakkam": 52,
+   "Peravallur": 52,
+   "Pursawakkam": 52,
+   "Saidapet_2": 96,
+   "Salligramam": 52,
+   "T.nagar": 52,
+   "Thiruvotriyur Cyclone She": 1,
+   "Tondiarpet": 52,
+   "Velachery": 99
+  },
+  "records_kept_stations": 5801,
+  "sentinel_999_in_kept": 67,
+  "nan_after_sentinel": 67,
+  "duplicate_station_month_records": 7,
+  "monthly_rows_after_dedup": 5794,
+  "monthly_rows_nan": 66,
+  "median_gap_days": 30.0,
+  "monthly_grid_rows": 5803,
+  "interpolated_cells(gap<=3)": 28,
+  "cells_left_NaN(gap>3)": 47,
+  "interp_holdout_n": 276,
+  "interp_holdout_MAE_m": 0.3552397342995169,
+  "windows_valid_before_boundary_drop": 5454,
+  "windows_dropped_boundary_crossing": 601,
+  "windows_final": 4853,
+  "feature_columns": 78,
+  "split_counts": {
+   "train": 3770,
+   "test": 618,
+   "tune": 238,
+   "cal": 227
+  }
+ },
+ "tuning": {
+  "RandomForest": "fixed paper Table II params",
+  "XGBoost": "fixed paper Table II params",
+  "LightGBM": "fixed paper Table II params"
+ },
+ "results": {
+  "RandomForest|retrain_train+tune": {
+   "tag": "retrain_train+tune",
+   "tuned_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+   },
+   "n_test": 618,
+   "test": {
+    "RMSE": 0.8650625266602352,
+    "MAE": 0.5643606474271847,
+    "R2": 0.8501592032371148
+   },
+   "tdse": {
+    "tau": 0.5311356931966458,
+    "qhat": 1.7318517579495,
+    "w_max_cal": 8.819828138159217,
+    "eta": 2.252835347724556,
+    "PICP": 0.959546925566343,
+    "MPIW": 2.87687899148477,
+    "ECE_calibrated_conf": 0.2857300378015892,
+    "ECE_raw_conf": 0.7101990065579938,
+    "NRS": 0.333891981469525,
+    "naive_PICP": 0.9692556634304207,
+    "naive_MPIW": 3.25586921480295,
+    "width_gain_vs_naive_pct": 11.640216431147936,
+    "tau_low": 0.15937990385449347,
+    "tau_high": 0.2659650448603323,
+    "rho": 0.5583269347159578,
+    "L_thresh": 0.6125208642708662,
+    "risk_split_pct": {
+     "low": 2.912621359223301,
+     "medium": 17.313915857605178,
+     "high": 79.77346278317152
+    },
+    "decision_pct": {
+     "Cautious Monitoring": 19.57928802588997,
+     "Collect More Data": 71.19741100323624,
+     "Continue Normal Pumping": 2.912621359223301,
+     "Delay Pumping Decision": 6.310679611650485
+    }
+   },
+   "sigma": {
+    "mean_train": 0.5311356931966458,
+    "mean_tune": 0.473154511492566,
+    "mean_cal": 0.7898648557853873,
+    "mean_test": 0.8305788813272833,
+    "ks_cal_vs_test_stat": 0.16428581611850077,
+    "ks_cal_vs_test_p": 0.00021799260666213602,
+    "ks_tune_vs_test_stat": 0.532824780397596,
+    "ks_tune_vs_test_p": 2.266035261137207e-45,
+    "rmse_train": 0.25931019243655934,
+    "rmse_tune": 0.2116179370812828,
+    "rmse_cal": 0.9990749639515116
+   },
+   "ood": {
+    "threshold": 0.48372424832288036,
+    "ood_rate_pct": 20.711974110032365,
+    "mae_ood": 0.9292723437500008,
+    "mae_in": 0.46903677573469393,
+    "mannwhitney_p": 3.1339091353463677e-07,
+    "welch_t_p": 3.974602146771741e-06,
+    "pct_ood_that_are_high_risk": 96.875,
+    "pct_non_ood_that_are_high_risk": 75.3061224489796,
+    "coverage_ood_pct": 91.40625,
+    "coverage_in_pct": 97.14285714285714,
+    "decision_change_pct": 8.576051779935275,
+    "reliability_decision_change_pct": 8.576051779935275
+   }
+  },
+  "RandomForest|train_only": {
+   "tag": "train_only",
+   "tuned_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+   },
+   "n_test": 618,
+   "test": {
+    "RMSE": 0.8661339718950244,
+    "MAE": 0.5629609710517802,
+    "R2": 0.8497877950972039
+   },
+   "tdse": {
+    "tau": 0.5317089575999442,
+    "qhat": 1.8788017034565927,
+    "w_max_cal": 10.122839115667809,
+    "eta": 2.471456445768741,
+    "PICP": 0.9644012944983819,
+    "MPIW": 3.0998469300057816,
+    "ECE_calibrated_conf": 0.27062437031590986,
+    "ECE_raw_conf": 0.7113305044538937,
+    "NRS": 0.36115092779576774,
+    "naive_PICP": 0.9676375404530745,
+    "naive_MPIW": 3.233816518067524,
+    "width_gain_vs_naive_pct": 4.1427702318064865,
+    "tau_low": 0.20360083165095058,
+    "tau_high": 0.2974161954039361,
+    "rho": 0.470643657060167,
+    "L_thresh": 0.6722407744282746,
+    "risk_split_pct": {
+     "low": 10.355987055016183,
+     "medium": 16.828478964401295,
+     "high": 72.81553398058253
+    },
+    "decision_pct": {
+     "Cautious Monitoring": 28.155339805825243,
+     "Collect More Data": 41.262135922330096,
+     "Continue Normal Pumping": 10.355987055016183,
+     "Delay Pumping Decision": 20.22653721682848
+    }
+   },
+   "sigma": {
+    "mean_train": 0.5317089575999442,
+    "mean_tune": 0.6887407693481891,
+    "mean_cal": 0.7857763375400236,
+    "mean_test": 0.8249531933845724,
+    "ks_cal_vs_test_stat": 0.15681536290150122,
+    "ks_cal_vs_test_p": 0.0004895422170819533,
+    "ks_tune_vs_test_stat": 0.20586875526909792,
+    "ks_tune_vs_test_p": 7.291552031462928e-07,
+    "rmse_train": 0.260066229470816,
+    "rmse_tune": 0.5455623269340985,
+    "rmse_cal": 1.0196059550826921
+   },
+   "ood": {
+    "threshold": 0.48372424832288036,
+    "ood_rate_pct": 20.711974110032365,
+    "mae_ood": 0.9150670312500008,
+    "mae_in": 0.4709822451224492,
+    "mannwhitney_p": 9.19633133922428e-08,
+    "welch_t_p": 7.987263680084408e-06,
+    "pct_ood_that_are_high_risk": 96.09375,
+    "pct_non_ood_that_are_high_risk": 66.73469387755102,
+    "coverage_ood_pct": 92.96875,
+    "coverage_in_pct": 97.34693877551021,
+    "decision_change_pct": 31.55339805825243,
+    "reliability_decision_change_pct": 31.55339805825243
+   }
+  },
+  "XGBoost|retrain_train+tune": {
+   "tag": "retrain_train+tune",
+   "tuned_params": {
+    "max_depth": 5,
+    "learning_rate": 0.1,
+    "n_estimators": 200
+   },
+   "n_test": 618,
+   "test": {
+    "RMSE": 0.828611683187483,
+    "MAE": 0.5003944487006046,
+    "R2": 0.8625207419052763
+   },
+   "tdse": "DEGENERATE_SIGMA",
+   "sigma_max_cal": 5.331201577973843e-07
+  },
+  "XGBoost|train_only": {
+   "tag": "train_only",
+   "tuned_params": {
+    "max_depth": 5,
+    "learning_rate": 0.1,
+    "n_estimators": 200
+   },
+   "n_test": 618,
+   "test": {
+    "RMSE": 0.8395725555979372,
+    "MAE": 0.5051876856352417,
+    "R2": 0.8588595355214617
+   },
+   "tdse": "DEGENERATE_SIGMA",
+   "sigma_max_cal": 5.331201577973843e-07
+  },
+  "LightGBM|retrain_train+tune": {
+   "tag": "retrain_train+tune",
+   "tuned_params": {
+    "max_depth": -1,
+    "learning_rate": 0.05,
+    "n_estimators": 100
+   },
+   "n_test": 618,
+   "test": {
+    "RMSE": 0.8156718974520291,
+    "MAE": 0.5058484124468371,
+    "R2": 0.8667810291326143
+   },
+   "tdse": "DEGENERATE_SIGMA",
+   "sigma_max_cal": 9.930136612989092e-16
+  },
+  "LightGBM|train_only": {
+   "tag": "train_only",
+   "tuned_params": {
+    "max_depth": -1,
+    "learning_rate": 0.05,
+    "n_estimators": 100
+   },
+   "n_test": 618,
+   "test": {
+    "RMSE": 0.8154683106006855,
+    "MAE": 0.501981608624714,
+    "R2": 0.8668475221580674
+   },
+   "tdse": "DEGENERATE_SIGMA",
+   "sigma_max_cal": 9.930136612989092e-16
+  }
+ },
+ "shap_top10": {
+  "RandomForest": [
+   [
+    "gwl_t11",
+    0.41764513933033703
+   ],
+   [
+    "gwl_t10",
+    0.2463165249617442
+   ],
+   [
+    "gwl_t9",
+    0.197581033209105
+   ],
+   [
+    "gwl_t2",
+    0.14681441212588137
+   ],
+   [
+    "gwl_t0",
+    0.1257362718365398
+   ],
+   [
+    "gwl_t1",
+    0.12479140332925392
+   ],
+   [
+    "gwl_t8",
+    0.09783068128193834
+   ],
+   [
+    "gwl_t3",
+    0.08992870064086027
+   ],
+   [
+    "gwl_t7",
+    0.08739631556330184
+   ],
+   [
+    "gwl_t4",
+    0.06901599514533932
+   ]
+  ],
+  "XGBoost": [
+   [
+    "gwl_t11",
+    1.394914984703064
+   ],
+   [
+    "mcos_t0",
+    0.10944759100675583
+   ],
+   [
+    "gwl_t10",
+    0.08336911350488663
+   ],
+   [
+    "gwl_t1",
+    0.0773545578122139
+   ],
+   [
+    "monsoon_t0",
+    0.0625261589884758
+   ],
+   [
+    "gwl_t2",
+    0.05930814892053604
+   ],
+   [
+    "mcos_t2",
+    0.05855201184749603
+   ],
+   [
+    "gwl_t5",
+    0.043379101902246475
+   ],
+   [
+    "gwl_t4",
+    0.03860140219330788
+   ],
+   [
+    "msin_t0",
+    0.03683764860033989
+   ]
+  ],
+  "LightGBM": [
+   [
+    "gwl_t11",
+    1.4077228113723537
+   ],
+   [
+    "mcos_t0",
+    0.1118870533405866
+   ],
+   [
+    "monsoon_t0",
+    0.07864773205680571
+   ],
+   [
+    "gwl_t1",
+    0.06895147241715201
+   ],
+   [
+    "gwl_t10",
+    0.05365186473478528
+   ],
+   [
+    "gwl_t9",
+    0.04541301848052807
+   ],
+   [
+    "mcos_t2",
+    0.04360367293998657
+   ],
+   [
+    "gwl_t2",
+    0.03973754670466928
+   ],
+   [
+    "gwl_t4",
+    0.03503622420152072
+   ],
+   [
+    "gwl_t3",
+    0.032974682774631385
+   ]
+  ]
+ },
+ "versions": {
+  "python": "3.10.0",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "sklearn": "1.7.2",
+  "xgboost": "2.1.4",
+  "lightgbm": "4.7.0",
+  "shap": "0.49.1"
+ },
+ "runtime_s": 106.21696949005127
+}

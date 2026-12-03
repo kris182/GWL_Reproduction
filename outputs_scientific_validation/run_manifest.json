@@ -1,0 +1,140 @@
+{
+  "run_identity": "rebuilt_split_aware_scientific_validation",
+  "not_original_paper_run": true,
+  "command": "C:\\Users\\krishna bhattad\\Desktop\\GWL_Reproduction\\outputs_scientific_validation\\scientific_validation.py",
+  "seed": 42,
+  "root": "C:\\Users\\krishna bhattad\\Desktop\\GWL_Reproduction",
+  "inputs": {
+    "C:\\Users\\krishna bhattad\\Desktop\\GWL_Reproduction\\gwl_manual_quarterly_tamil-nadu-sw-gw_tn_1950_1990.csv": "5db09e002aaf9dfb6f9c1ea8827688628147dfd3eab0ce092471d958cd7d4379",
+    "C:\\Users\\krishna bhattad\\Desktop\\GWL_Reproduction\\gwl_manual_quarterly_tamil-nadu-sw-gw_tn_1991_2020 (1).csv": "901d3af5bd7378a5bcfe6b41e2dc9d87d8e70f31ec469f67cf7146b255f41a4d",
+    "C:\\Users\\krishna bhattad\\Desktop\\GWL_Reproduction\\reproduce_all_v2.py": "c5ad7bcfbd5bc92ec4ee110a6c324550b061f5e25a4486f89683192914db225e",
+    "C:\\Users\\krishna bhattad\\Desktop\\GWL_Reproduction\\reproduce_fixed_params.py": "2bf4716610929ca9e8d49a8f215f0b95cd9dd5b9dea94b2e7d46721a088a940f",
+    "C:\\Users\\krishna bhattad\\Desktop\\GWL_Reproduction\\outputs_scientific_validation\\scientific_validation.py": "19738ecce7f4bdd27c14ee2b9700e05ed08057804b09d78a565bad726bed95ed"
+  },
+  "versions": {
+    "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.7.2",
+    "xgboost": "2.1.4",
+    "lightgbm": "4.7.0",
+    "shap": "0.49.1"
+  },
+  "configuration": {
+    "alpha": 0.05,
+    "window_months": 12,
+    "min_station_observations": 100,
+    "max_interpolation_gap_months": 3,
+    "model_parameters": {
+      "RandomForest": {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      },
+      "XGBoost": {
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "n_estimators": 200
+      },
+      "LightGBM": {
+        "max_depth": -1,
+        "learning_rate": 0.05,
+        "n_estimators": 100
+      }
+    },
+    "seeds": {
+      "RandomForest": [
+        42
+      ],
+      "XGBoost": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "LightGBM": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    }
+  },
+  "data_counts": {
+    "split_aware_windows": 4853,
+    "split_counts": {
+      "train": 3770,
+      "test": 618,
+      "tune": 238,
+      "cal": 227
+    },
+    "affected_sentinel_rows": 95
+  },
+  "outputs": [
+    "README_validation.md",
+    "REPRODUCIBILITY_AUDIT_UPDATED.md",
+    "calibration_ablation.csv",
+    "calibration_diagnostics.csv",
+    "calibration_diagnostics.png",
+    "data_quality_audit.csv",
+    "data_quality_audit.json",
+    "decision_ablation.csv",
+    "decision_ablation.json",
+    "decision_ablation.md",
+    "decision_distribution.csv",
+    "decision_distribution.png",
+    "forecast_metrics.csv",
+    "forecasting_comparison.png",
+    "interpolation_boundary_audit.csv",
+    "ood_diagnostics.png",
+    "ood_error_comparison.csv",
+    "ood_error_comparison.png",
+    "ood_per_sample.csv",
+    "ood_validation.json",
+    "ood_validation.md",
+    "per_sample_original_booster_configuration_lightgbm.csv",
+    "per_sample_original_booster_configuration_randomforest.csv",
+    "per_sample_original_booster_configuration_xgboost.csv",
+    "per_sample_subsampled_booster_sensitivity_lightgbm.csv",
+    "per_sample_subsampled_booster_sensitivity_randomforest.csv",
+    "per_sample_subsampled_booster_sensitivity_xgboost.csv",
+    "persistence_comparison.csv",
+    "persistence_comparison.json",
+    "persistence_comparison.md",
+    "preprocessing_audit.md",
+    "reliability_comparison.png",
+    "risk_category_distribution.csv",
+    "risk_category_distribution.png",
+    "risk_direction_sensitivity.csv",
+    "risk_logic_audit.md",
+    "risk_threshold_validation.json",
+    "risk_thresholds.json",
+    "risk_unit_tests.txt",
+    "run_manifest.json",
+    "scientific_validation.py",
+    "sentinel_ablation.csv",
+    "sentinel_ablation.json",
+    "sentinel_ablation.md",
+    "sentinel_affected_rows.csv",
+    "shap_lightgbm.png",
+    "shap_ranking_lightgbm.csv",
+    "shap_ranking_randomforest.csv",
+    "shap_ranking_xgboost.csv",
+    "shap_rf.png",
+    "shap_xgboost.png",
+    "station_mapping.csv",
+    "uncertainty_distributions.png",
+    "uncertainty_validation.csv",
+    "uncertainty_validation.json",
+    "uncertainty_validation.md",
+    "validation_error_prior_attempt.txt",
+    "validation_stderr.log",
+    "validation_stderr_corrected.log",
+    "validation_stdout.log",
+    "validation_stdout_corrected.log"
+  ]
+}

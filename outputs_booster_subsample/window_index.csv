@@ -1,0 +1,4854 @@
+sid,date,split,y
+Adayar,1981-01-01,train,2.05
+Adayar,1981-02-01,train,2.08
+Adayar,1981-03-01,train,2.13
+Adayar,1981-04-01,train,3.71
+Adayar,1981-05-01,train,4.35
+Adayar,1981-06-01,train,4.43
+Adayar,1981-07-01,train,4.56
+Adayar,1981-08-01,train,4.48
+Adayar,1981-09-01,train,4.75
+Adayar,1981-10-01,train,4.63
+Adayar,1981-11-01,train,3.99
+Adayar,1981-12-01,train,3.58
+Adayar,1982-01-01,train,3.68
+Adayar,1982-02-01,train,3.7
+Adayar,1982-03-01,train,3.73
+Adayar,1982-04-01,train,3.75
+Adayar,1982-05-01,train,3.77
+Adayar,1982-06-01,train,4.85
+Adayar,1982-07-01,train,5.08
+Adayar,1982-08-01,train,4.93
+Adayar,1982-09-01,train,5.62
+Adayar,1982-10-01,train,5.56
+Adayar,1982-11-01,train,4.89
+Adayar,1982-12-01,train,4.68
+Adayar,1983-01-01,train,4.8
+Adayar,1983-02-01,train,5.36
+Adayar,1983-03-01,train,5.51
+Adayar,1983-04-01,train,5.58
+Adayar,1983-05-01,train,5.68
+Adayar,1983-06-01,train,5.69
+Adayar,1983-07-01,train,5.69
+Adayar,1983-08-01,train,5.68
+Adayar,1983-09-01,train,5.62
+Adayar,1983-10-01,train,5.13
+Adayar,1983-11-01,train,3.54
+Adayar,1983-12-01,train,4.25
+Adayar,1984-01-01,train,2.43
+Adayar,1984-02-01,train,2.84
+Adayar,1984-03-01,train,2.06
+Adayar,1984-04-01,train,2.88
+Adayar,1984-05-01,train,3.28
+Adayar,1984-06-01,train,4.1
+Adayar,1984-07-01,train,4.53
+Adayar,1984-08-01,train,4.98
+Adayar,1984-09-01,train,4.13
+Adayar,1984-10-01,train,4.34
+Adayar,1984-11-01,train,4.53
+Adayar,1984-12-01,train,2.15
+Adayar,1985-01-01,train,2.2
+Adayar,1985-02-01,train,2.69
+Adayar,1985-03-01,train,3.38
+Adayar,1985-04-01,train,4.16
+Adayar,1985-05-01,train,4.42
+Adayar,1985-06-01,train,4.65
+Adayar,1985-07-01,train,4.88
+Adayar,1985-08-01,train,4.91
+Adayar,1985-09-01,train,4.98
+Adayar,1985-10-01,train,4.77
+Adayar,1985-11-01,train,4.53
+Adayar,1985-12-01,train,1.0
+Adayar,1986-01-01,train,1.93
+Adayar,1986-02-01,train,1.87
+Adayar,1986-03-01,train,2.51
+Adayar,1986-04-01,train,3.19
+Adayar,1986-05-01,train,3.72
+Adayar,1986-06-01,train,3.78
+Adayar,1986-07-01,train,4.31
+Adayar,1986-08-01,train,4.64
+Adayar,1986-09-01,train,4.84
+Adayar,1986-10-01,train,4.85
+Adayar,1986-11-01,train,3.77
+Adayar,1986-12-01,train,3.18
+Adayar,1987-01-01,train,3.68
+Adayar,1987-02-01,train,4.42
+Adayar,1987-03-01,train,4.71
+Adayar,1987-04-01,train,4.98
+Adayar,1987-05-01,train,5.28
+Adayar,1987-06-01,train,5.34
+Adayar,1987-07-01,train,5.38
+Adayar,1987-08-01,train,5.58
+Adayar,1987-09-01,train,5.73
+Adayar,1987-10-01,train,5.7
+Adayar,1987-11-01,train,5.43
+Adayar,1987-12-01,train,5.06
+Adayar,1988-01-01,train,4.14
+Adayar,1988-02-01,train,4.38
+Adayar,1988-03-01,train,4.81
+Adayar,1988-04-01,train,4.82
+Adayar,1988-05-01,train,5.28
+Adayar,1988-06-01,train,5.58
+Adayar,1988-07-01,train,5.375
+Adayar,1988-08-01,train,5.94
+Adayar,1988-09-01,train,4.96
+Adayar,1988-10-01,train,4.81
+Adayar,1988-11-01,train,5.15
+Adayar,1988-12-01,train,3.32
+Adayar,1989-01-01,train,3.8
+Adayar,1989-02-01,train,4.26
+Adayar,1989-03-01,train,4.68
+Adayar,1989-04-01,train,4.7
+Adayar,1989-05-01,train,5.06
+Adayar,1989-06-01,train,5.48
+Adayar,1989-07-01,train,5.76
+Adayar,1989-08-01,train,5.66
+Adayar,1989-09-01,train,5.83
+Adayar,1989-10-01,train,5.81
+Adayar,1989-11-01,train,5.63
+Adayar,1989-12-01,train,3.23
+Adayar,1990-01-01,train,3.83
+Adayar,1990-02-01,train,4.08
+Adayar,1990-03-01,train,4.44
+Adayar,1990-04-01,train,5.0
+Adayar,1990-05-01,train,4.95
+Adayar,1990-06-01,train,4.67
+Adayar,1990-07-01,train,5.02
+Adayar,1990-08-01,train,5.08
+Adayar,1990-09-01,train,5.68
+Adayar,1990-10-01,train,5.42
+Adayar,1990-11-01,train,2.03
+Adayar,1990-12-01,train,2.53
+Adayar,1991-01-01,train,3.06
+Adayar,1991-02-01,train,3.83
+Adayar,1991-03-01,train,4.13
+Adayar,1991-04-01,train,4.43
+Adayar,1991-05-01,train,4.93
+Adayar,1991-06-01,train,5.43
+Adayar,1991-07-01,train,5.38
+Adayar,1991-08-01,train,5.48
+Adayar,1991-09-01,train,5.53
+Adayar,1991-10-01,train,4.98
+Adayar,1991-11-01,train,4.88
+Adayar,1991-12-01,train,3.88
+Adayar,1992-01-01,train,4.38
+Adayar,1992-02-01,train,4.58
+Adayar,1992-03-01,train,5.43
+Adayar,1992-04-01,train,5.58
+Adayar,1992-05-01,train,5.68
+Adayar,1992-06-01,train,6.18
+Adayar,1992-07-01,train,6.13
+Adayar,1992-08-01,train,6.08
+Adayar,1992-09-01,train,6.13
+Adayar,1992-10-01,train,6.13
+Adayar,1992-11-01,train,6.08
+Adayar,1992-12-01,train,4.73
+Adayar,1993-01-01,train,4.33
+Adayar,1993-02-01,train,4.93
+Adayar,1993-03-01,train,5.38
+Adayar,1993-04-01,train,5.53
+Adayar,1993-05-01,train,5.73
+Adayar,1993-06-01,train,6.0
+Adayar,1993-07-01,train,6.03
+Adayar,1993-08-01,train,6.03
+Adayar,1993-09-01,train,6.03
+Adayar,1993-10-01,train,6.03
+Adayar,1993-11-01,train,5.28
+Adayar,1993-12-01,train,5.03
+Adayar,1994-01-01,train,4.18
+Adayar,1994-02-01,train,4.68
+Adayar,1994-03-01,train,5.13
+Adayar,1994-04-01,train,5.48
+Adayar,1994-05-01,train,5.63
+Adayar,1994-06-01,train,5.93
+Adayar,1994-07-01,train,6.08
+Adayar,1994-08-01,train,6.13
+Adayar,1994-09-01,train,6.13
+Adayar,1994-10-01,train,6.08
+Adayar,1994-11-01,train,4.73
+Adayar,1994-12-01,train,4.83
+Adayar,1995-01-01,train,3.33
+Adayar,1995-02-01,train,3.33
+Adayar,1995-03-01,train,3.93
+Adayar,1995-04-01,train,4.38
+Adayar,1995-05-01,train,4.83
+Adayar,1995-06-01,train,4.68
+Adayar,1995-07-01,train,4.98
+Adayar,1995-08-01,train,4.98
+Adayar,1995-09-01,train,4.98
+Adayar,1995-10-01,train,5.13
+Adayar,1995-11-01,train,4.63
+Adayar,1995-12-01,train,4.68
+Adayar,1996-01-01,train,4.88
+Adayar,1996-02-01,train,5.18
+Adayar,1996-03-01,train,5.63
+Adayar,1996-04-01,train,5.83
+Adayar,1996-05-01,train,6.13
+Adayar,1996-06-01,train,6.13
+Adayar,1996-07-01,train,4.88
+Adayar,1996-08-01,train,5.08
+Adayar,1996-09-01,train,5.43
+Adayar,1996-10-01,train,5.38
+Adayar,1996-11-01,train,4.03
+Adayar,1996-12-01,train,3.68
+Adayar,1997-01-01,train,2.58
+Adayar,1997-02-01,train,3.23
+Adayar,1997-03-01,train,3.78
+Adayar,1997-04-01,train,4.23
+Adayar,1997-05-01,train,4.93
+Adayar,1997-06-01,train,5.13
+Adayar,1997-07-01,train,6.43
+Adayar,1997-08-01,train,6.88
+Adayar,1997-09-01,train,7.03
+Adayar,1997-10-01,train,7.13
+Adayar,1997-11-01,train,6.18
+Adayar,1997-12-01,train,1.63
+Adayar,1998-01-01,train,2.03
+Adayar,1998-02-01,train,2.98
+Adayar,1998-03-01,train,3.53
+Adayar,1998-04-01,train,4.48
+Adayar,1998-05-01,train,4.78
+Adayar,1998-06-01,train,5.18
+Adayar,1998-07-01,train,5.78
+Adayar,1998-08-01,train,6.03
+Adayar,1998-09-01,train,6.18
+Adayar,1998-10-01,train,6.13
+Adayar,1998-11-01,train,5.48
+Adayar,1998-12-01,train,5.33
+Adayar,1999-01-01,train,5.13
+Adayar,1999-02-01,train,5.53
+Adayar,1999-03-01,train,5.73
+Adayar,1999-04-01,train,6.08
+Adayar,1999-05-01,train,6.13
+Adayar,1999-06-01,train,6.13
+Adayar,1999-07-01,train,6.13
+Adayar,1999-08-01,train,6.13
+Adayar,1999-09-01,train,6.13
+Adayar,1999-10-01,train,6.13
+Adayar,1999-11-01,train,6.13
+Adayar,1999-12-01,train,6.13
+Adayar,2000-01-01,train,6.13
+Adayar,2000-02-01,train,6.13
+Adayar,2000-03-01,train,6.13
+Adayar,2000-04-01,train,6.18
+Adayar,2000-05-01,train,6.18
+Adayar,2000-06-01,train,6.18
+Adayar,2000-07-01,train,6.18
+Adayar,2000-08-01,train,6.18
+Adayar,2000-09-01,train,6.18
+Adayar,2000-10-01,train,6.18
+Adayar,2000-11-01,train,6.18
+Adayar,2000-12-01,train,6.18
+Adayar,2001-01-01,train,6.18
+Adayar,2001-02-01,train,6.18
+Adayar,2001-03-01,train,6.18
+Adayar,2001-04-01,train,6.18
+Adayar,2001-05-01,train,6.18
+Adayar,2001-06-01,train,6.18
+Adayar,2001-07-01,train,6.18
+Adayar,2001-08-01,train,6.18
+Adayar,2001-09-01,train,6.18
+Adayar,2001-10-01,train,6.18
+Adayar,2001-11-01,train,6.18
+Adayar,2001-12-01,train,6.18
+Adayar,2002-01-01,train,5.73
+Adayar,2002-02-01,train,5.83
+Adayar,2002-03-01,train,5.93
+Adayar,2002-04-01,train,5.93
+Adayar,2002-05-01,train,5.98
+Adayar,2002-06-01,train,6.03
+Adayar,2002-07-01,train,6.08
+Adayar,2002-08-01,train,6.08
+Adayar,2002-09-01,train,6.08
+Adayar,2002-10-01,train,6.93
+Adayar,2002-11-01,train,4.933
+Adayar,2002-12-01,train,5.08
+Adayar,2003-01-01,train,5.13
+Adayar,2003-02-01,train,5.23
+Adayar,2003-03-01,train,5.63
+Adayar,2003-04-01,train,5.73
+Adayar,2003-05-01,train,6.18
+Adayar,2003-06-01,train,6.23
+Adayar,2003-07-01,train,5.98
+Adayar,2003-08-01,train,5.98
+Adayar,2003-09-01,train,6.03
+Adayar,2003-10-01,train,6.08
+Adayar,2003-11-01,train,6.08
+Adayar,2003-12-01,train,6.08
+Adayar,2004-01-01,train,6.08
+Adayar,2004-02-01,train,6.08
+Adayar,2004-03-01,train,6.13
+Adayar,2004-04-01,train,6.13
+Adayar,2004-05-01,train,6.13
+Adayar,2004-06-01,train,6.13
+Adayar,2004-07-01,train,6.18
+Adayar,2004-08-01,train,6.18
+Adayar,2004-09-01,train,6.18
+Adayar,2004-10-01,train,6.18
+Adayar,2004-11-01,train,6.18
+Adayar,2004-12-01,train,6.68
+Adayar,2005-01-01,train,6.68
+Adayar,2005-02-01,train,7.7
+Adayar,2005-03-01,train,7.7
+Adayar,2005-04-01,train,8.25
+Adayar,2005-05-01,train,8.25
+Adayar,2005-06-01,train,8.25
+Adayar,2005-07-01,train,8.35
+Adayar,2005-08-01,train,8.35
+Adayar,2005-09-01,train,8.35
+Adayar,2005-10-01,train,7.95
+Adayar,2005-11-01,train,4.9
+Adayar,2005-12-01,train,2.7
+Adayar,2006-01-01,train,2.7
+Adayar,2006-02-01,train,3.6
+Adayar,2006-03-01,train,3.95
+Adayar,2006-04-01,train,4.35
+Adayar,2006-05-01,train,5.0
+Adayar,2006-06-01,train,5.3
+Adayar,2006-07-01,train,5.55
+Adayar,2006-08-01,train,5.65
+Adayar,2006-09-01,train,5.85
+Adayar,2006-10-01,train,5.7
+Adayar,2006-11-01,train,2.45
+Adayar,2006-12-01,train,3.0
+Adayar,2007-01-01,train,2.43
+Adayar,2007-02-01,train,2.78
+Adayar,2007-03-01,train,2.93
+Adayar,2007-04-01,train,3.58
+Adayar,2007-05-01,train,3.88
+Adayar,2007-06-01,train,4.18
+Adayar,2007-07-01,train,4.18
+Adayar,2007-08-01,train,4.03
+Adayar,2007-09-01,train,3.58
+Adayar,2007-10-01,train,3.28
+Adayar,2008-11-01,tune,3.02
+Adayar,2008-12-01,tune,1.26
+Adayar,2009-01-01,tune,1.94
+Adayar,2009-02-01,tune,2.39
+Adayar,2009-03-01,tune,2.81
+Adayar,2009-04-01,tune,3.22
+Adayar,2009-05-01,tune,3.5
+Adayar,2009-06-01,tune,3.7
+Adayar,2009-07-01,tune,4.09
+Adayar,2009-08-01,tune,4.36
+Adayar,2009-09-01,tune,4.39
+Adayar,2009-10-01,tune,4.52
+Adayar,2009-11-01,tune,3.92
+Adayar,2009-12-01,tune,2.64
+Adayar,2010-01-01,tune,2.41
+Adayar,2010-02-01,tune,2.15
+Adayar,2010-03-01,tune,2.29
+Adayar,2010-04-01,tune,2.88
+Adayar,2010-05-01,tune,3.93
+Adayar,2010-06-01,tune,3.41
+Adayar,2010-07-01,tune,3.55
+Adayar,2010-08-01,tune,3.36
+Adayar,2010-09-01,tune,3.42
+Adayar,2010-10-01,tune,3.59
+Adayar,2011-11-01,cal,3.19
+Adayar,2011-12-01,cal,1.75
+Adayar,2012-01-01,cal,1.41
+Adayar,2012-02-01,cal,2.14
+Adayar,2012-03-01,cal,2.46
+Adayar,2012-04-01,cal,3.17
+Adayar,2012-05-01,cal,3.58
+Adayar,2012-06-01,cal,3.81
+Adayar,2012-07-01,cal,4.15
+Adayar,2012-08-01,cal,4.21
+Adayar,2012-09-01,cal,4.28
+Adayar,2012-10-01,cal,3.98
+Adayar,2012-11-01,cal,2.78
+Adayar,2012-12-01,cal,2.68
+Adayar,2013-01-01,cal,3.08
+Adayar,2013-02-01,cal,3.14
+Adayar,2013-03-01,cal,3.98
+Adayar,2013-04-01,cal,4.38
+Adayar,2013-05-01,cal,4.48
+Adayar,2013-06-01,cal,4.72
+Adayar,2013-07-01,cal,4.88
+Adayar,2013-08-01,cal,4.68
+Adayar,2013-09-01,cal,4.78
+Adayar,2014-10-01,test,4.54
+Adayar,2014-11-01,test,0.18
+Adayar,2014-12-01,test,1.08
+Adayar,2015-01-01,test,0.98
+Adayar,2015-02-01,test,3.08
+Adayar,2015-03-01,test,3.27
+Adayar,2015-04-01,test,3.48
+Adayar,2015-05-01,test,3.98
+Adayar,2015-06-01,test,4.18
+Adayar,2015-07-01,test,4.78
+Adayar,2015-08-01,test,4.63
+Adayar,2015-09-01,test,4.56
+Adayar,2015-10-01,test,4.58
+Adayar,2015-11-01,test,4.43
+Adayar,2015-12-01,test,1.08
+Adayar,2016-01-01,test,1.04
+Adayar,2016-02-01,test,1.6
+Adayar,2016-03-01,test,2.13
+Adayar,2016-04-01,test,2.45
+Adayar,2016-05-01,test,2.83
+Adayar,2016-06-01,test,2.41
+Adayar,2016-07-01,test,2.6
+Adayar,2016-08-01,test,2.95
+Adayar,2016-09-01,test,2.95
+Adayar,2016-10-01,test,2.5
+Adayar,2016-11-01,test,2.83
+Adayar,2016-12-01,test,2.65
+Adayar,2017-01-01,test,2.17
+Adayar,2017-02-01,test,2.8
+Adayar,2017-03-01,test,3.28
+Adayar,2017-04-01,test,3.67
+Adayar,2017-05-01,test,4.11
+Adayar,2017-06-01,test,4.58
+Adayar,2017-07-01,test,4.71
+Adayar,2017-08-01,test,4.98
+Adayar,2017-09-01,test,4.92
+Adayar,2017-10-01,test,5.09
+Adayar,2017-11-01,test,2.73
+Adayar,2017-12-01,test,2.88
+Adayar,2018-01-01,test,2.66
+Adayar,2018-02-01,test,3.06
+Adayar,2018-03-01,test,3.42
+Adayar,2018-04-01,test,3.99
+Adayar,2018-05-01,test,4.27
+Adayar,2018-06-01,test,4.51
+Adayar,2018-07-01,test,4.7
+Adayar,2018-08-01,test,4.94
+Adayar,2018-09-01,test,4.98
+Adayar,2018-10-01,test,4.98
+Adayar,2018-11-01,test,5.07
+Adayar,2018-12-01,test,4.84
+Adayar,2019-01-01,test,5.1
+Adayar,2019-02-01,test,5.31
+Adayar,2019-03-01,test,5.5
+Adayar,2019-04-01,test,5.71
+Adayar,2019-05-01,test,6.15
+Adayar,2019-06-01,test,6.26
+Adayar,2019-07-01,test,6.44
+Adayar,2019-08-01,test,6.19
+Adayar,2019-09-01,test,6.29
+Adayar,2019-10-01,test,6.11
+Adayar Sports Club,2012-07-01,train,1.97
+Adayar Sports Club,2012-08-01,train,1.98
+Adayar Sports Club,2012-09-01,train,2.15
+Adayar Sports Club,2012-10-01,train,1.85
+Adayar Sports Club,2012-11-01,train,1.0
+Adayar Sports Club,2012-12-01,train,0.9
+Adayar Sports Club,2013-01-01,train,1.64
+Adayar Sports Club,2013-02-01,train,1.65
+Adayar Sports Club,2013-03-01,train,1.67
+Adayar Sports Club,2013-04-01,train,1.85
+Adayar Sports Club,2013-05-01,train,2.01
+Adayar Sports Club,2013-06-01,train,2.05
+Adayar Sports Club,2013-07-01,train,2.01
+Adayar Sports Club,2013-08-01,train,1.95
+Adayar Sports Club,2013-09-01,train,1.69
+Adayar Sports Club,2013-10-01,train,1.55
+Adayar Sports Club,2013-11-01,train,1.4
+Adayar Sports Club,2013-12-01,train,0.95
+Adayar Sports Club,2014-01-01,train,1.65
+Adayar Sports Club,2014-02-01,train,1.75
+Adayar Sports Club,2014-03-01,train,1.81
+Adayar Sports Club,2014-04-01,train,1.59
+Adayar Sports Club,2014-05-01,train,2.35
+Adayar Sports Club,2014-06-01,train,2.46
+Adayar Sports Club,2014-07-01,train,2.15
+Adayar Sports Club,2014-08-01,train,2.23
+Adayar Sports Club,2014-09-01,train,2.15
+Adayar Sports Club,2014-10-01,train,2.1
+Adayar Sports Club,2014-11-01,train,1.7
+Adayar Sports Club,2014-12-01,train,1.05
+Adayar Sports Club,2015-01-01,train,1.05
+Adayar Sports Club,2015-02-01,train,1.11
+Adayar Sports Club,2015-03-01,train,1.34
+Adayar Sports Club,2015-04-01,train,1.55
+Adayar Sports Club,2015-05-01,train,1.65
+Adayar Sports Club,2015-06-01,train,1.9
+Adayar Sports Club,2015-07-01,train,2.05
+Adayar Sports Club,2015-08-01,train,1.75
+Adayar Sports Club,2015-09-01,train,1.85
+Adayar Sports Club,2015-10-01,train,2.05
+Adayar Sports Club,2015-11-01,train,1.8
+Adayar Sports Club,2015-12-01,train,-0.15
+Adayar Sports Club,2016-01-01,train,0.45
+Adayar Sports Club,2016-02-01,train,0.89
+Adayar Sports Club,2016-03-01,train,1.14
+Adayar Sports Club,2016-04-01,train,1.3
+Adayar Sports Club,2016-05-01,train,1.45
+Adayar Sports Club,2016-06-01,train,0.98
+Adayar Sports Club,2016-07-01,train,0.95
+Adayar Sports Club,2016-08-01,train,1.24
+Adayar Sports Club,2016-09-01,train,1.14
+Adayar Sports Club,2016-10-01,train,0.47
+Adayar Sports Club,2016-11-01,train,0.95
+Adayar Sports Club,2016-12-01,train,0.52
+Adayar Sports Club,2017-01-01,train,0.49
+Adayar Sports Club,2017-02-01,train,1.05
+Adayar Sports Club,2017-03-01,train,1.41
+Adayar Sports Club,2017-04-01,train,1.67
+Adayar Sports Club,2019-08-01,test,3.13
+Adayar Sports Club,2019-09-01,test,2.83
+Adayar Sports Club,2019-10-01,test,2.68
+Andra Hopital,1988-10-01,train,3.2
+Andra Hopital,1988-11-01,train,3.65
+Andra Hopital,1988-12-01,train,2.51
+Andra Hopital,1989-01-01,train,2.68
+Andra Hopital,1989-02-01,train,3.09
+Andra Hopital,1989-03-01,train,3.48
+Andra Hopital,1989-04-01,train,4.1850000000000005
+Andra Hopital,1989-05-01,train,4.55
+Andra Hopital,1989-06-01,train,4.05
+Andra Hopital,1989-07-01,train,4.15
+Andra Hopital,1989-08-01,train,3.9
+Andra Hopital,1989-09-01,train,4.0
+Andra Hopital,1989-10-01,train,4.0
+Andra Hopital,1989-11-01,train,3.7
+Andra Hopital,1989-12-01,train,2.2
+Andra Hopital,1990-01-01,train,2.8
+Andra Hopital,1990-02-01,train,3.04
+Andra Hopital,1990-03-01,train,3.54
+Andra Hopital,1990-04-01,train,3.88
+Andra Hopital,1990-05-01,train,4.1
+Andra Hopital,1990-06-01,train,3.15
+Andra Hopital,1990-07-01,train,3.4
+Andra Hopital,1990-08-01,train,3.85
+Andra Hopital,1990-09-01,train,3.9
+Andra Hopital,1990-10-01,train,3.65
+Andra Hopital,1990-11-01,train,1.5
+Andra Hopital,1990-12-01,train,2.1
+Andra Hopital,1991-01-01,train,2.62
+Andra Hopital,1991-02-01,train,3.0
+Andra Hopital,1991-03-01,train,3.5
+Andra Hopital,1991-04-01,train,3.82
+Andra Hopital,1991-05-01,train,4.2
+Andra Hopital,1991-06-01,train,4.6
+Andra Hopital,1991-07-01,train,3.7
+Andra Hopital,1991-08-01,train,3.96
+Andra Hopital,1991-09-01,train,4.1
+Andra Hopital,1991-10-01,train,4.0
+Andra Hopital,1991-11-01,train,3.6
+Andra Hopital,1991-12-01,train,2.45
+Andra Hopital,1992-01-01,train,2.7
+Andra Hopital,1992-02-01,train,3.3
+Andra Hopital,1992-03-01,train,3.4
+Andra Hopital,1992-04-01,train,4.3
+Andra Hopital,1992-05-01,train,4.35
+Andra Hopital,1992-06-01,train,4.5
+Andra Hopital,1992-07-01,train,3.95
+Andra Hopital,1992-08-01,train,4.2
+Andra Hopital,1992-09-01,train,4.25
+Andra Hopital,1992-10-01,train,4.25
+Andra Hopital,1992-11-01,train,3.55
+Andra Hopital,1992-12-01,train,2.3
+Andra Hopital,1993-01-01,train,2.5
+Andra Hopital,1993-02-01,train,3.0
+Andra Hopital,1993-03-01,train,3.3
+Andra Hopital,1993-04-01,train,4.05
+Andra Hopital,1993-05-01,train,4.4
+Andra Hopital,1993-06-01,train,4.55
+Andra Hopital,1993-07-01,train,4.35
+Andra Hopital,1993-08-01,train,4.8
+Andra Hopital,1993-09-01,train,4.1
+Andra Hopital,1993-10-01,train,4.5
+Andra Hopital,1993-11-01,train,2.8
+Andra Hopital,1993-12-01,train,2.65
+Andra Hopital,1994-01-01,train,2.5
+Andra Hopital,1994-02-01,train,3.0
+Andra Hopital,1994-03-01,train,3.5
+Andra Hopital,1994-04-01,train,3.9
+Andra Hopital,1994-05-01,train,4.2
+Andra Hopital,1994-06-01,train,4.7
+Andra Hopital,1994-07-01,train,4.8
+Andra Hopital,1994-08-01,train,4.45
+Andra Hopital,1994-09-01,train,4.7
+Andra Hopital,1994-10-01,train,4.25
+Andra Hopital,1994-11-01,train,2.2
+Andra Hopital,1994-12-01,train,2.35
+Andra Hopital,1995-01-01,train,2.4
+Andra Hopital,1995-02-01,train,2.6
+Andra Hopital,1995-03-01,train,3.2
+Andra Hopital,1995-04-01,train,3.55
+Andra Hopital,1995-05-01,train,3.75
+Andra Hopital,1995-06-01,train,3.8
+Andra Hopital,1995-07-01,train,3.9
+Andra Hopital,1995-08-01,train,3.4
+Andra Hopital,1995-09-01,train,3.35
+Andra Hopital,1995-10-01,train,3.5
+Andra Hopital,1995-11-01,train,2.45
+Andra Hopital,1995-12-01,train,2.85
+Andra Hopital,1996-01-01,train,3.1
+Andra Hopital,1996-02-01,train,3.55
+Andra Hopital,1996-03-01,train,3.7
+Andra Hopital,1996-04-01,train,3.85
+Andra Hopital,1996-05-01,train,4.0
+Andra Hopital,1996-06-01,train,4.6
+Andra Hopital,1996-07-01,train,2.5
+Andra Hopital,1996-08-01,train,3.1
+Andra Hopital,1996-09-01,train,3.45
+Andra Hopital,1996-10-01,train,2.9
+Andra Hopital,1996-11-01,train,2.0
+Andra Hopital,1996-12-01,train,2.0
+Andra Hopital,1997-01-01,train,2.0
+Andra Hopital,1997-02-01,train,2.5
+Andra Hopital,1997-03-01,train,3.2
+Andra Hopital,1997-04-01,train,3.3
+Andra Hopital,1997-05-01,train,3.6
+Andra Hopital,1997-06-01,train,3.8
+Andra Hopital,1997-07-01,train,5.0
+Andra Hopital,1997-08-01,train,5.1
+Andra Hopital,1997-09-01,train,5.2
+Andra Hopital,1997-10-01,train,4.95
+Andra Hopital,1997-11-01,train,3.2
+Andra Hopital,1997-12-01,train,1.4
+Andra Hopital,1998-01-01,train,1.95
+Andra Hopital,1998-02-01,train,2.75
+Andra Hopital,1998-03-01,train,3.1
+Andra Hopital,1998-04-01,train,3.65
+Andra Hopital,1998-05-01,train,3.75
+Andra Hopital,1998-06-01,train,3.9
+Andra Hopital,1998-07-01,train,4.15
+Andra Hopital,1998-08-01,train,3.9
+Andra Hopital,1998-09-01,train,2.45
+Andra Hopital,1998-10-01,train,3.5
+Andra Hopital,1998-11-01,train,2.7
+Andra Hopital,1998-12-01,train,2.7
+Andra Hopital,1999-01-01,train,2.65
+Andra Hopital,1999-02-01,train,3.1
+Andra Hopital,1999-03-01,train,3.4
+Andra Hopital,1999-04-01,train,3.8
+Andra Hopital,1999-05-01,train,4.15
+Andra Hopital,1999-06-01,train,4.35
+Andra Hopital,1999-07-01,train,3.75
+Andra Hopital,1999-08-01,train,3.95
+Andra Hopital,1999-09-01,train,3.65
+Andra Hopital,1999-10-01,train,2.95
+Andra Hopital,1999-11-01,train,2.9
+Andra Hopital,1999-12-01,train,2.95
+Andra Hopital,2000-01-01,train,3.0
+Andra Hopital,2000-02-01,train,3.35
+Andra Hopital,2000-03-01,train,2.6
+Andra Hopital,2000-04-01,train,3.35
+Andra Hopital,2000-05-01,train,3.6
+Andra Hopital,2000-06-01,train,4.05
+Andra Hopital,2000-07-01,train,4.2
+Andra Hopital,2000-08-01,train,4.25
+Andra Hopital,2000-09-01,train,4.35
+Andra Hopital,2000-10-01,train,3.85
+Andra Hopital,2000-11-01,train,3.95
+Andra Hopital,2000-12-01,train,3.55
+Andra Hopital,2001-01-01,train,4.0
+Andra Hopital,2001-02-01,train,4.2
+Andra Hopital,2001-03-01,train,4.4
+Andra Hopital,2001-04-01,train,4.1
+Andra Hopital,2001-05-01,train,4.2
+Andra Hopital,2001-06-01,train,4.4
+Andra Hopital,2001-07-01,train,4.95
+Andra Hopital,2001-08-01,train,4.5
+Andra Hopital,2001-09-01,train,4.6
+Andra Hopital,2001-10-01,train,3.0
+Andra Hopital,2001-11-01,train,3.0
+Andra Hopital,2001-12-01,train,2.35
+Andra Hopital,2002-01-01,train,2.25
+Andra Hopital,2002-02-01,train,2.55
+Andra Hopital,2002-03-01,train,3.0
+Andra Hopital,2002-04-01,train,4.15
+Andra Hopital,2002-05-01,train,4.2
+Andra Hopital,2002-06-01,train,5.05
+Andra Hopital,2002-07-01,train,4.25
+Andra Hopital,2002-08-01,train,4.2
+Andra Hopital,2002-09-01,train,4.0
+Andra Hopital,2002-10-01,train,4.15
+Andra Hopital,2002-11-01,train,1.25
+Andra Hopital,2002-12-01,train,2.05
+Andra Hopital,2003-01-01,train,3.15
+Andra Hopital,2003-02-01,train,3.15
+Andra Hopital,2003-03-01,train,3.6
+Andra Hopital,2003-04-01,train,4.75
+Andra Hopital,2003-05-01,train,4.81
+Andra Hopital,2003-06-01,train,4.95
+Andra Hopital,2003-07-01,train,4.8
+Andra Hopital,2003-08-01,train,4.65
+Andra Hopital,2003-09-01,train,4.45
+Andra Hopital,2003-10-01,train,4.45
+Andra Hopital,2003-11-01,train,4.35
+Andra Hopital,2003-12-01,train,4.75
+Andra Hopital,2004-01-01,train,5.0
+Andra Hopital,2004-02-01,train,5.0
+Andra Hopital,2004-03-01,train,5.1
+Andra Hopital,2004-04-01,train,5.1
+Andra Hopital,2004-05-01,train,4.85
+Andra Hopital,2004-06-01,train,4.5
+Andra Hopital,2004-07-01,train,4.6
+Andra Hopital,2004-08-01,train,4.7
+Andra Hopital,2004-09-01,train,5.0
+Andra Hopital,2004-10-01,train,4.6
+Andra Hopital,2004-11-01,train,3.4
+Andra Hopital,2004-12-01,train,3.7
+Andra Hopital,2005-01-01,train,4.25
+Andra Hopital,2005-02-01,train,4.35
+Andra Hopital,2005-03-01,train,3.65
+Andra Hopital,2005-04-01,train,3.6
+Andra Hopital,2005-05-01,train,3.79
+Andra Hopital,2005-06-01,train,3.95
+Andra Hopital,2005-07-01,train,4.05
+Andra Hopital,2005-08-01,train,3.75
+Andra Hopital,2005-09-01,train,3.95
+Andra Hopital,2005-10-01,train,3.0
+Andra Hopital,2005-11-01,train,1.25
+Andra Hopital,2005-12-01,train,1.2
+Andra Hopital,2006-01-01,train,1.55
+Andra Hopital,2006-02-01,train,2.2
+Andra Hopital,2006-03-01,train,2.4
+Andra Hopital,2006-04-01,train,2.7
+Andra Hopital,2006-05-01,train,3.1
+Andra Hopital,2006-06-01,train,3.4
+Andra Hopital,2006-07-01,train,3.3
+Andra Hopital,2006-08-01,train,3.2
+Andra Hopital,2006-09-01,train,3.3
+Andra Hopital,2006-10-01,train,2.9
+Andra Hopital,2006-11-01,train,1.0
+Andra Hopital,2006-12-01,train,2.1
+Andra Hopital,2007-01-01,train,2.35
+Andra Hopital,2007-02-01,train,2.6
+Andra Hopital,2007-03-01,train,2.7
+Andra Hopital,2007-04-01,train,3.5
+Andra Hopital,2007-05-01,train,3.55
+Andra Hopital,2007-06-01,train,3.5
+Andra Hopital,2007-07-01,train,3.3
+Andra Hopital,2007-08-01,train,3.25
+Andra Hopital,2007-09-01,train,2.45
+Andra Hopital,2007-10-01,train,2.4
+Andra Hopital,2007-11-01,train,2.16
+Andra Hopital,2007-12-01,train,2.17
+Andra Hopital,2008-01-01,train,1.9
+Andra Hopital,2008-02-01,train,2.72
+Andra Hopital,2008-03-01,train,3.1
+Andra Hopital,2008-04-01,train,2.8
+Andra Hopital,2008-05-01,train,3.25
+Andra Hopital,2008-06-01,train,3.58
+Andra Hopital,2008-07-01,train,3.38
+Andra Hopital,2008-08-01,train,3.5
+Andra Hopital,2008-09-01,train,3.6
+Andra Hopital,2008-10-01,train,3.3
+Andra Hopital,2008-11-01,train,2.24
+Andra Hopital,2008-12-01,train,1.42
+Andra Hopital,2009-01-01,train,2.24
+Andra Hopital,2009-02-01,train,2.51
+Andra Hopital,2009-03-01,train,3.07
+Andra Hopital,2009-04-01,train,3.63
+Andra Hopital,2009-05-01,train,3.74
+Andra Hopital,2009-06-01,train,3.92
+Andra Hopital,2009-07-01,train,2.67
+Andra Hopital,2009-08-01,train,4.3
+Andra Hopital,2009-09-01,train,3.5
+Andra Hopital,2009-10-01,train,3.6
+Andra Hopital,2009-11-01,train,2.22
+Andra Hopital,2009-12-01,train,1.91
+Andra Hopital,2010-01-01,train,2.34
+Andra Hopital,2010-02-01,train,2.79
+Andra Hopital,2011-03-01,tune,2.72
+Andra Hopital,2011-04-01,tune,2.8
+Andra Hopital,2011-05-01,tune,3.28
+Andra Hopital,2011-06-01,tune,3.61
+Andra Hopital,2011-07-01,tune,5.16
+Andra Hopital,2011-08-01,tune,3.3
+Andra Hopital,2011-09-01,tune,2.93
+Andra Hopital,2011-10-01,tune,3.0
+Andra Hopital,2011-11-01,tune,1.82
+Andra Hopital,2011-12-01,tune,1.59
+Andra Hopital,2012-01-01,tune,4.95
+Andra Hopital,2012-02-01,tune,2.32
+Andra Hopital,2012-03-01,tune,2.51
+Andra Hopital,2012-04-01,tune,3.11
+Andra Hopital,2012-05-01,tune,3.62
+Andra Hopital,2012-06-01,tune,3.66
+Andra Hopital,2012-07-01,tune,3.72
+Andra Hopital,2013-08-01,cal,3.7
+Andra Hopital,2013-09-01,cal,3.58
+Andra Hopital,2013-10-01,cal,3.5
+Andra Hopital,2013-11-01,cal,3.37
+Andra Hopital,2013-12-01,cal,2.87
+Andra Hopital,2014-01-01,cal,2.9
+Andra Hopital,2014-02-01,cal,3.0
+Andra Hopital,2014-03-01,cal,3.24
+Andra Hopital,2014-04-01,cal,3.16
+Andra Hopital,2014-05-01,cal,2.9
+Andra Hopital,2014-06-01,cal,3.12
+Andra Hopital,2014-07-01,cal,3.7
+Andra Hopital,2014-08-01,cal,3.68
+Andra Hopital,2014-09-01,cal,3.61
+Andra Hopital,2014-10-01,cal,3.5
+Andra Hopital,2014-11-01,cal,2.7
+Andra Hopital,2015-12-01,test,1.23
+Andra Hopital,2016-01-01,test,2.36
+Andra Hopital,2016-02-01,test,2.82
+Andra Hopital,2016-03-01,test,2.83
+Andra Hopital,2016-04-01,test,3.11
+Andra Hopital,2016-05-01,test,3.49
+Andra Hopital,2016-06-01,test,2.63
+Andra Hopital,2016-07-01,test,2.57
+Andra Hopital,2016-08-01,test,2.82
+Andra Hopital,2016-09-01,test,2.74
+Andra Hopital,2016-10-01,test,2.26
+Andra Hopital,2016-11-01,test,2.45
+Andra Hopital,2016-12-01,test,2.33
+Andra Hopital,2017-01-01,test,2.68
+Andra Hopital,2017-02-01,test,3.05
+Andra Hopital,2017-03-01,test,2.86
+Andra Hopital,2017-04-01,test,3.85
+Andra Hopital,2017-05-01,test,3.94
+Andra Hopital,2017-06-01,test,4.13
+Andra Hopital,2017-07-01,test,4.1
+Andra Hopital,2017-09-01,test,3.35
+Andra Hopital,2017-10-01,test,3.87
+Andra Hopital,2017-11-01,test,2.04
+Andra Hopital,2017-12-01,test,1.91
+Andra Hopital,2018-01-01,test,2.03
+Andra Hopital,2018-02-01,test,3.14
+Andra Hopital,2018-03-01,test,3.48
+Andra Hopital,2018-04-01,test,3.84
+Andra Hopital,2018-05-01,test,3.9
+Andra Hopital,2018-07-01,test,3.38
+Andra Hopital,2018-08-01,test,3.36
+Andra Hopital,2018-09-01,test,3.33
+Andra Hopital,2018-10-01,test,3.32
+Andra Hopital,2018-11-01,test,3.19
+Andra Hopital,2018-12-01,test,3.02
+Andra Hopital,2019-01-01,test,3.2
+Andra Hopital,2019-02-01,test,3.52
+Andra Hopital,2019-03-01,test,4.45
+Andra Hopital,2019-04-01,test,4.44
+Andra Hopital,2019-05-01,test,4.62
+Andra Hopital,2019-06-01,test,5.13
+Andra Hopital,2019-07-01,test,5.06
+Andra Hopital,2019-08-01,test,4.03
+Andra Hopital,2019-09-01,test,3.21
+Andra Hopital,2019-10-01,test,2.92
+Broad Way,1981-01-01,train,1.83
+Broad Way,1981-02-01,train,2.11
+Broad Way,1981-03-01,train,2.37
+Broad Way,1981-04-01,train,2.59
+Broad Way,1981-05-01,train,2.83
+Broad Way,1981-06-01,train,3.03
+Broad Way,1981-07-01,train,3.58
+Broad Way,1981-08-01,train,2.27
+Broad Way,1981-09-01,train,3.43
+Broad Way,1981-10-01,train,2.39
+Broad Way,1981-11-01,train,1.76
+Broad Way,1981-12-01,train,2.05
+Broad Way,1982-01-01,train,2.17
+Broad Way,1982-02-01,train,2.32
+Broad Way,1982-03-01,train,2.47
+Broad Way,1982-04-01,train,2.62
+Broad Way,1982-05-01,train,2.7
+Broad Way,1982-06-01,train,2.86
+Broad Way,1982-07-01,train,2.97
+Broad Way,1982-08-01,train,3.52
+Broad Way,1982-09-01,train,4.17
+Broad Way,1982-10-01,train,3.93
+Broad Way,1982-11-01,train,3.45
+Broad Way,1982-12-01,train,2.97
+Broad Way,1983-01-01,train,3.67
+Broad Way,1984-07-01,train,3.97
+Broad Way,1984-08-01,train,3.72
+Broad Way,1984-09-01,train,4.22
+Broad Way,1984-10-01,train,1.97
+Broad Way,1984-11-01,train,2.48
+Broad Way,1984-12-01,train,1.64
+Broad Way,1985-01-01,train,1.78
+Broad Way,1985-02-01,train,1.97
+Broad Way,1985-03-01,train,2.17
+Broad Way,1985-04-01,train,2.25
+Broad Way,1985-05-01,train,2.14
+Broad Way,1985-06-01,train,3.84
+Broad Way,1985-07-01,train,4.27
+Broad Way,1985-08-01,train,4.44
+Broad Way,1985-09-01,train,2.9
+Broad Way,1985-10-01,train,2.79
+Broad Way,1985-11-01,train,2.02
+Broad Way,1985-12-01,train,1.22
+Broad Way,1986-01-01,train,1.63
+Broad Way,1986-02-01,train,1.62
+Broad Way,1986-03-01,train,1.67
+Broad Way,1986-04-01,train,3.32
+Broad Way,1986-05-01,train,3.79
+Broad Way,1986-06-01,train,4.39
+Broad Way,1986-07-01,train,3.75
+Broad Way,1986-08-01,train,4.13
+Broad Way,1986-09-01,train,2.16
+Broad Way,1986-10-01,train,2.2
+Broad Way,1986-11-01,train,1.57
+Broad Way,1986-12-01,train,1.42
+Broad Way,1987-01-01,train,2.02
+Broad Way,1987-02-01,train,2.14
+Broad Way,1987-03-01,train,2.29
+Broad Way,1987-04-01,train,2.57
+Broad Way,1987-05-01,train,2.87
+Broad Way,1987-06-01,train,3.99
+Broad Way,1987-07-01,train,4.09
+Broad Way,1987-08-01,train,3.98
+Broad Way,1987-09-01,train,3.8
+Broad Way,1987-10-01,train,3.66
+Broad Way,1987-11-01,train,3.57
+Broad Way,1987-12-01,train,2.77
+Broad Way,1988-01-01,train,2.07
+Broad Way,1988-02-01,train,3.02
+Broad Way,1988-03-01,train,3.37
+Broad Way,1988-04-01,train,3.47
+Broad Way,1988-05-01,train,3.72
+Broad Way,1988-06-01,train,3.93
+Broad Way,1988-07-01,train,4.14
+Broad Way,1988-08-01,train,4.22
+Broad Way,1988-09-01,train,2.12
+Broad Way,1988-10-01,train,2.09
+Broad Way,1988-11-01,train,2.49
+Broad Way,1988-12-01,train,1.87
+Broad Way,1989-01-01,train,2.14
+Broad Way,1989-02-01,train,2.14
+Broad Way,1989-03-01,train,2.42
+Broad Way,1989-04-01,train,2.82
+Broad Way,1989-05-01,train,3.37
+Broad Way,1989-06-01,train,3.82
+Broad Way,1989-07-01,train,3.23
+Broad Way,1989-08-01,train,2.07
+Broad Way,1989-09-01,train,3.67
+Broad Way,1989-10-01,train,2.12
+Broad Way,1989-11-01,train,2.37
+Broad Way,1989-12-01,train,1.72
+Broad Way,1990-01-01,train,2.47
+Broad Way,1990-02-01,train,2.73
+Broad Way,1990-03-01,train,3.57
+Broad Way,1990-04-01,train,4.05
+Broad Way,1990-05-01,train,4.22
+Broad Way,1990-06-01,train,2.27
+Broad Way,1990-07-01,train,3.17
+Broad Way,1990-08-01,train,4.22
+Broad Way,1990-09-01,train,2.12
+Broad Way,1990-10-01,train,2.09
+Broad Way,1990-11-01,train,2.49
+Broad Way,1990-12-01,train,1.87
+Broad Way,1991-01-01,train,2.02
+Broad Way,1991-02-01,train,2.52
+Broad Way,1991-03-01,train,2.82
+Broad Way,1991-04-01,train,3.37
+Broad Way,1991-05-01,train,3.97
+Broad Way,1991-06-01,train,4.07
+Broad Way,1991-07-01,train,2.87
+Broad Way,1991-08-01,train,3.02
+Broad Way,1991-09-01,train,3.17
+Broad Way,1991-10-01,train,1.87
+Broad Way,1991-11-01,train,1.57
+Broad Way,1991-12-01,train,1.51
+Broad Way,1992-01-01,train,2.12
+Broad Way,1992-02-01,train,2.22
+Broad Way,1992-03-01,train,2.32
+Broad Way,1992-04-01,train,2.37
+Broad Way,1992-05-01,train,2.42
+Broad Way,1992-06-01,train,2.22
+Broad Way,1992-07-01,train,2.77
+Broad Way,1992-08-01,train,2.87
+Broad Way,1992-09-01,train,2.12
+Broad Way,1992-10-01,train,2.17
+Broad Way,1992-11-01,train,1.77
+Broad Way,1992-12-01,train,1.47
+Broad Way,1993-01-01,train,1.72
+Broad Way,1993-02-01,train,2.52
+Broad Way,1993-03-01,train,2.77
+Broad Way,1993-04-01,train,3.22
+Broad Way,1993-05-01,train,4.22
+Broad Way,1993-06-01,train,4.22
+Broad Way,1993-07-01,train,4.22
+Broad Way,1993-08-01,train,4.22
+Broad Way,1993-09-01,train,4.22
+Broad Way,1993-10-01,train,4.22
+Broad Way,1993-11-01,train,0.92
+Broad Way,1993-12-01,train,1.77
+Broad Way,1994-01-01,train,2.42
+Broad Way,1994-02-01,train,3.12
+Broad Way,1994-03-01,train,3.57
+Broad Way,1994-04-01,train,3.67
+Broad Way,1994-05-01,train,4.22
+Broad Way,1994-06-01,train,4.22
+Broad Way,1994-07-01,train,4.22
+Broad Way,1994-08-01,train,4.22
+Broad Way,1994-09-01,train,4.22
+Broad Way,1994-10-01,train,4.22
+Broad Way,1994-11-01,train,0.92
+Broad Way,1994-12-01,train,1.77
+Broad Way,1995-01-01,train,0.62
+Broad Way,1995-02-01,train,0.52
+Broad Way,1995-03-01,train,2.02
+Broad Way,1995-04-01,train,2.07
+Broad Way,1995-05-01,train,2.07
+Broad Way,1995-06-01,train,1.82
+Broad Way,1995-07-01,train,2.02
+Broad Way,1995-08-01,train,1.32
+Broad Way,1995-09-01,train,1.17
+Broad Way,1995-10-01,train,1.22
+Broad Way,1995-11-01,train,0.87
+Broad Way,1995-12-01,train,0.92
+Broad Way,1996-01-01,train,1.47
+Broad Way,1996-02-01,train,1.62
+Broad Way,1996-03-01,train,1.82
+Broad Way,1996-04-01,train,1.92
+Broad Way,1996-05-01,train,1.97
+Broad Way,1996-06-01,train,1.02
+Broad Way,1996-07-01,train,2.37
+Broad Way,1996-08-01,train,1.67
+Broad Way,1996-09-01,train,1.22
+Broad Way,1996-10-01,train,0.97
+Broad Way,1996-11-01,train,0.72
+Broad Way,1996-12-01,train,0.75
+Broad Way,1997-01-01,train,0.62
+Broad Way,1997-02-01,train,0.72
+Broad Way,1997-03-01,train,0.92
+Broad Way,1997-04-01,train,1.02
+Broad Way,1997-05-01,train,1.32
+Broad Way,1997-06-01,train,1.57
+Broad Way,1997-07-01,train,2.77
+Broad Way,1997-08-01,train,2.87
+Broad Way,1997-09-01,train,3.07
+Broad Way,1997-10-01,train,2.62
+Broad Way,1997-11-01,train,0.82
+Broad Way,1997-12-01,train,0.72
+Broad Way,1998-01-01,train,0.72
+Broad Way,1998-02-01,train,0.92
+Broad Way,1998-03-01,train,1.1
+Broad Way,1998-04-01,train,1.42
+Broad Way,1998-05-01,train,1.52
+Broad Way,1998-06-01,train,1.77
+Broad Way,1998-07-01,train,1.92
+Broad Way,1998-08-01,train,2.12
+Broad Way,1998-09-01,train,2.22
+Broad Way,1998-10-01,train,1.17
+Broad Way,1998-11-01,train,1.17
+Broad Way,1998-12-01,train,0.82
+Broad Way,1999-01-01,train,1.67
+Broad Way,1999-02-01,train,1.77
+Broad Way,1999-03-01,train,1.82
+Broad Way,1999-04-01,train,1.87
+Broad Way,1999-05-01,train,2.07
+Broad Way,1999-06-01,train,2.17
+Broad Way,1999-07-01,train,1.92
+Broad Way,1999-08-01,train,1.67
+Broad Way,1999-09-01,train,1.47
+Broad Way,1999-10-01,train,1.37
+Broad Way,1999-11-01,train,1.67
+Broad Way,1999-12-01,train,1.82
+Broad Way,2000-01-01,train,2.02
+Broad Way,2000-02-01,train,2.02
+Broad Way,2000-03-01,train,1.07
+Broad Way,2000-04-01,train,1.92
+Broad Way,2000-05-01,train,1.97
+Broad Way,2000-06-01,train,2.32
+Broad Way,2000-07-01,train,2.27
+Broad Way,2000-08-01,train,2.62
+Broad Way,2000-09-01,train,2.37
+Broad Way,2000-10-01,train,1.97
+Broad Way,2000-11-01,train,1.47
+Broad Way,2000-12-01,train,2.12
+Broad Way,2001-01-01,train,2.67
+Broad Way,2001-02-01,train,2.67
+Broad Way,2001-03-01,train,2.67
+Broad Way,2001-04-01,train,1.82
+Broad Way,2001-05-01,train,3.07
+Broad Way,2001-06-01,train,3.07
+Broad Way,2001-07-01,train,3.12
+Broad Way,2001-08-01,train,1.97
+Broad Way,2001-09-01,train,1.77
+Broad Way,2001-10-01,train,1.57
+Broad Way,2001-11-01,train,1.57
+Broad Way,2001-12-01,train,1.62
+Broad Way,2002-01-01,train,1.42
+Broad Way,2002-02-01,train,1.57
+Broad Way,2002-03-01,train,1.82
+Broad Way,2002-04-01,train,1.97
+Broad Way,2002-05-01,train,2.07
+Broad Way,2002-06-01,train,2.22
+Broad Way,2002-07-01,train,2.22
+Broad Way,2002-08-01,train,1.72
+Broad Way,2002-09-01,train,1.37
+Broad Way,2002-10-01,train,0.47
+Broad Way,2002-11-01,train,1.72
+Broad Way,2002-12-01,train,1.52
+Broad Way,2003-01-01,train,1.97
+Broad Way,2003-02-01,train,2.12
+Broad Way,2003-03-01,train,2.12
+Broad Way,2003-04-01,train,2.12
+Broad Way,2003-05-01,train,2.22
+Broad Way,2003-06-01,train,2.47
+Broad Way,2003-07-01,train,1.92
+Broad Way,2003-08-01,train,1.72
+Broad Way,2003-09-01,train,1.67
+Broad Way,2003-10-01,train,1.67
+Broad Way,2003-11-01,train,1.62
+Broad Way,2003-12-01,train,1.65
+Broad Way,2004-01-01,train,3.42
+Broad Way,2004-02-01,train,3.47
+Broad Way,2004-03-01,train,3.52
+Broad Way,2004-04-01,train,3.52
+Broad Way,2004-05-01,train,1.92
+Broad Way,2004-06-01,train,2.42
+Broad Way,2004-07-01,train,2.42
+Broad Way,2004-08-01,train,2.42
+Broad Way,2004-09-01,train,2.42
+Broad Way,2004-10-01,train,2.22
+Broad Way,2004-11-01,train,1.97
+Broad Way,2004-12-01,train,2.02
+Broad Way,2005-01-01,train,2.12
+Broad Way,2005-02-01,train,2.95
+Broad Way,2005-03-01,train,2.95
+Broad Way,2005-04-01,train,2.7
+Broad Way,2005-05-01,train,2.5
+Broad Way,2005-06-01,train,2.6
+Broad Way,2005-07-01,train,2.75
+Broad Way,2005-08-01,train,2.7
+Broad Way,2005-09-01,train,2.9
+Broad Way,2005-10-01,train,2.35
+Broad Way,2005-11-01,train,1.7
+Broad Way,2005-12-01,train,1.1
+Broad Way,2006-01-01,train,1.4
+Broad Way,2006-02-01,train,1.5
+Broad Way,2006-03-01,train,1.5
+Broad Way,2006-04-01,train,1.7
+Broad Way,2006-05-01,train,1.75
+Broad Way,2006-06-01,train,1.7
+Broad Way,2006-07-01,train,1.9
+Broad Way,2006-08-01,train,1.65
+Broad Way,2006-09-01,train,1.75
+Broad Way,2006-10-01,train,0.9
+Broad Way,2006-11-01,train,0.8
+Broad Way,2006-12-01,train,1.0
+Broad Way,2007-01-01,train,0.47
+Broad Way,2007-02-01,train,0.62
+Broad Way,2007-03-01,train,0.67
+Broad Way,2007-04-01,train,0.72
+Broad Way,2007-05-01,train,0.97
+Broad Way,2007-06-01,train,1.02
+Broad Way,2007-07-01,train,1.27
+Broad Way,2007-08-01,train,1.17
+Broad Way,2007-09-01,train,0.57
+Broad Way,2007-10-01,train,1.0
+Broad Way,2008-11-01,tune,0.85
+Broad Way,2008-12-01,tune,0.12
+Broad Way,2009-01-01,tune,0.57
+Broad Way,2009-02-01,tune,0.57
+Broad Way,2009-03-01,tune,0.71
+Broad Way,2009-04-01,tune,0.87
+Broad Way,2009-05-01,tune,1.18
+Broad Way,2009-06-01,tune,1.45
+Broad Way,2009-07-01,tune,1.46
+Broad Way,2009-08-01,tune,1.28
+Broad Way,2009-09-01,tune,1.4
+Broad Way,2009-10-01,tune,1.7
+Broad Way,2009-11-01,tune,0.41
+Broad Way,2009-12-01,tune,0.51
+Broad Way,2010-01-01,tune,0.41
+Broad Way,2010-02-01,tune,1.26
+Broad Way,2010-03-01,tune,1.43
+Broad Way,2010-04-01,tune,1.54
+Broad Way,2010-05-01,tune,1.66
+Broad Way,2010-06-01,tune,1.63
+Broad Way,2010-07-01,tune,1.45
+Broad Way,2010-08-01,tune,1.34
+Broad Way,2010-09-01,tune,1.25
+Broad Way,2010-10-01,tune,1.33
+Broad Way,2011-11-01,cal,1.11
+Broad Way,2011-12-01,cal,1.08
+Broad Way,2012-01-01,cal,0.71
+Broad Way,2012-02-01,cal,1.27
+Broad Way,2012-03-01,cal,1.58
+Broad Way,2012-04-01,cal,1.59
+Broad Way,2012-05-01,cal,1.68
+Broad Way,2012-06-01,cal,2.23
+Broad Way,2012-07-01,cal,1.85
+Broad Way,2012-08-01,cal,2.57
+Broad Way,2012-09-01,cal,2.42
+Broad Way,2012-10-01,cal,1.77
+Broad Way,2012-11-01,cal,1.37
+Broad Way,2012-12-01,cal,1.12
+Broad Way,2013-01-01,cal,1.87
+Broad Way,2013-02-01,cal,2.12
+Broad Way,2013-03-01,cal,2.27
+Broad Way,2013-04-01,cal,2.67
+Broad Way,2013-05-01,cal,2.89
+Broad Way,2013-06-01,cal,2.47
+Broad Way,2013-07-01,cal,2.34
+Broad Way,2013-08-01,cal,2.49
+Broad Way,2013-09-01,cal,2.12
+Broad Way,2014-10-01,test,1.77
+Broad Way,2014-11-01,test,1.77
+Broad Way,2014-12-01,test,1.8
+Broad Way,2015-01-01,test,1.27
+Broad Way,2015-02-01,test,1.49
+Broad Way,2015-03-01,test,1.64
+Broad Way,2015-04-01,test,1.83
+Broad Way,2015-05-01,test,1.67
+Broad Way,2015-06-01,test,2.67
+Broad Way,2015-07-01,test,3.37
+Broad Way,2015-08-01,test,3.11
+Broad Way,2015-09-01,test,2.87
+Broad Way,2015-10-01,test,2.35
+Broad Way,2015-11-01,test,1.67
+Broad Way,2015-12-01,test,0.64
+Broad Way,2016-01-01,test,1.18
+Broad Way,2016-02-01,test,1.27
+Broad Way,2016-03-01,test,1.67
+Broad Way,2016-04-01,test,1.46
+Broad Way,2016-05-01,test,1.55
+Broad Way,2016-06-01,test,1.59
+Broad Way,2016-07-01,test,2.27
+Broad Way,2016-08-01,test,1.72
+Broad Way,2016-09-01,test,1.57
+Broad Way,2016-10-01,test,1.61
+Broad Way,2016-11-01,test,1.83
+Broad Way,2016-12-01,test,2.03
+Broad Way,2017-01-01,test,1.75
+Broad Way,2017-02-01,test,2.16
+Broad Way,2017-03-01,test,2.47
+Broad Way,2017-04-01,test,2.32
+Broad Way,2017-05-01,test,2.12
+Broad Way,2017-06-01,test,2.33
+Broad Way,2017-07-01,test,2.41
+Broad Way,2017-08-01,test,2.37
+Broad Way,2017-09-01,test,1.87
+Broad Way,2017-10-01,test,1.43
+Broad Way,2017-11-01,test,0.5
+Broad Way,2017-12-01,test,0.02000001
+Broad Way,2018-01-01,test,1.72
+Broad Way,2018-02-01,test,2.18
+Broad Way,2018-03-01,test,2.37
+Broad Way,2018-04-01,test,2.41
+Broad Way,2018-05-01,test,2.63
+Broad Way,2018-06-01,test,3.12
+Broad Way,2018-07-01,test,1.78
+Broad Way,2018-08-01,test,1.88
+Broad Way,2018-09-01,test,1.84
+Broad Way,2018-10-01,test,1.97
+Broad Way,2018-11-01,test,2.04
+Broad Way,2018-12-01,test,1.76
+Broad Way,2019-01-01,test,2.32
+Broad Way,2019-02-01,test,2.94
+Broad Way,2019-03-01,test,3.19
+Chepauk,2000-09-01,train,5.45
+Chepauk,2000-10-01,train,5.4
+Chepauk,2000-11-01,train,5.25
+Chepauk,2000-12-01,train,5.1
+Chepauk,2001-01-01,train,5.4
+Chepauk,2001-02-01,train,5.65
+Chepauk,2001-03-01,train,5.8
+Chepauk,2001-04-01,train,5.7
+Chepauk,2001-05-01,train,5.9
+Chepauk,2001-06-01,train,5.83
+Chepauk,2001-07-01,train,5.75
+Chepauk,2001-08-01,train,5.45
+Chepauk,2001-09-01,train,5.65
+Chepauk,2001-10-01,train,4.53
+Chepauk,2001-11-01,train,4.0
+Chepauk,2001-12-01,train,4.32
+Chepauk,2002-01-01,train,4.6
+Chepauk,2002-02-01,train,4.65
+Chepauk,2002-03-01,train,5.3
+Chepauk,2002-04-01,train,5.59
+Chepauk,2002-05-01,train,5.73
+Chepauk,2002-06-01,train,5.76
+Chepauk,2002-07-01,train,5.7
+Chepauk,2002-08-01,train,5.55
+Chepauk,2002-09-01,train,5.15
+Chepauk,2002-10-01,train,5.45
+Chepauk,2002-11-01,train,3.53
+Chepauk,2002-12-01,train,4.22
+Chepauk,2003-01-01,train,4.9
+Chepauk,2003-02-01,train,5.4
+Chepauk,2003-03-01,train,5.5
+Chepauk,2003-04-01,train,5.67
+Chepauk,2003-05-01,train,5.76
+Chepauk,2003-06-01,train,5.83
+Chepauk,2003-07-01,train,5.84
+Chepauk,2003-08-01,train,5.7
+Chepauk,2003-09-01,train,5.66
+Chepauk,2003-10-01,train,5.57
+Chepauk,2003-11-01,train,5.43
+Chepauk,2003-12-01,train,5.55
+Chepauk,2004-01-01,train,5.45
+Chepauk,2004-02-01,train,5.63
+Chepauk,2004-03-01,train,5.81
+Chepauk,2004-04-01,train,6.0
+Chepauk,2004-05-01,train,5.89
+Chepauk,2004-06-01,train,5.67
+Chepauk,2004-07-01,train,5.83
+Chepauk,2004-08-01,train,5.78
+Chepauk,2004-09-01,train,5.71
+Chepauk,2004-10-01,train,5.11
+Chepauk,2004-11-01,train,3.92
+Chepauk,2004-12-01,train,4.67
+Chepauk,2005-01-01,train,4.86
+Chepauk,2005-02-01,train,5.25
+Chepauk,2005-03-01,train,5.735
+Chepauk,2005-04-01,train,5.6
+Chepauk,2005-05-01,train,5.665
+Chepauk,2005-06-01,train,5.767
+Chepauk,2005-07-01,train,5.92
+Chepauk,2005-08-01,train,5.736
+Chepauk,2005-09-01,train,5.68
+Chepauk,2005-10-01,train,5.482
+Chepauk,2005-11-01,train,4.48
+Chepauk,2005-12-01,train,3.125
+Chepauk,2006-01-01,train,3.822
+Chepauk,2006-02-01,train,4.742
+Chepauk,2006-03-01,train,5.025
+Chepauk,2006-04-01,train,5.293
+Chepauk,2006-05-01,train,5.348
+Chepauk,2006-06-01,train,5.476
+Chepauk,2006-07-01,train,5.587
+Chepauk,2006-08-01,train,5.55
+Chepauk,2006-09-01,train,5.395
+Chepauk,2006-10-01,train,4.913
+Chepauk,2006-11-01,train,3.349
+Chepauk,2006-12-01,train,3.913
+Chepauk,2007-01-01,train,4.849
+Chepauk,2007-02-01,train,5.135
+Chepauk,2007-03-01,train,5.313
+Chepauk,2007-04-01,train,4.25
+Chepauk,2007-05-01,train,4.3
+Chepauk,2007-06-01,train,4.65
+Chepauk,2007-07-01,train,4.0
+Chepauk,2007-08-01,train,3.6
+Chepauk,2007-09-01,train,2.35
+Chepauk,2007-10-01,train,3.13
+Chepauk,2007-11-01,train,2.63
+Chepauk,2007-12-01,train,3.28
+Chepauk,2008-01-01,train,2.4
+Chepauk,2008-02-01,train,3.11
+Chepauk,2008-03-01,train,4.17
+Chepauk,2008-04-01,train,4.4
+Chepauk,2008-05-01,train,3.67
+Chepauk,2008-06-01,train,3.56
+Chepauk,2008-07-01,train,4.08
+Chepauk,2008-08-01,train,3.72
+Chepauk,2008-09-01,train,3.6
+Chepauk,2008-10-01,train,3.93
+Chepauk,2008-11-01,train,2.75
+Chepauk,2008-12-01,train,1.58
+Chepauk,2009-01-01,train,3.43
+Chepauk,2009-02-01,train,3.59
+Chepauk,2009-03-01,train,3.72
+Chepauk,2009-04-01,train,3.94
+Chepauk,2009-05-01,train,4.11
+Chepauk,2009-06-01,train,4.26
+Chepauk,2009-07-01,train,3.97
+Chepauk,2009-08-01,train,3.95
+Chepauk,2009-09-01,train,3.98
+Chepauk,2009-10-01,train,4.09
+Chepauk,2009-11-01,train,1.85
+Chepauk,2009-12-01,train,2.7
+Chepauk,2010-01-01,train,4.29
+Chepauk,2010-02-01,train,5.04
+Chepauk,2010-03-01,train,5.08
+Chepauk,2010-04-01,train,5.24
+Chepauk,2010-05-01,train,5.56
+Chepauk,2010-06-01,train,5.27
+Chepauk,2010-07-01,train,4.02
+Chepauk,2010-08-01,train,4.92
+Chepauk,2010-09-01,train,4.57
+Chepauk,2010-10-01,train,4.61
+Chepauk,2010-11-01,train,4.26
+Chepauk,2010-12-01,train,3.12
+Chepauk,2011-01-01,train,2.79
+Chepauk,2011-02-01,train,4.39
+Chepauk,2011-03-01,train,4.68
+Chepauk,2011-04-01,train,5.11
+Chepauk,2011-05-01,train,5.35
+Chepauk,2011-06-01,train,5.78
+Chepauk,2011-07-01,train,5.53
+Chepauk,2011-08-01,train,4.85
+Chepauk,2011-09-01,train,4.27
+Chepauk,2011-10-01,train,4.13
+Chepauk,2011-11-01,train,3.53
+Chepauk,2011-12-01,train,3.49
+Chepauk,2012-01-01,train,4.04
+Chepauk,2012-02-01,train,4.51
+Chepauk,2012-03-01,train,5.03
+Chepauk,2012-04-01,train,5.12
+Chepauk,2012-05-01,train,5.26
+Chepauk,2012-06-01,train,5.37
+Chepauk,2012-07-01,train,5.17
+Chepauk,2012-08-01,train,5.23
+Chepauk,2012-09-01,train,5.03
+Chepauk,2012-10-01,train,4.65
+Chepauk,2012-11-01,train,3.45
+Chepauk,2012-12-01,train,4.02
+Chepauk,2013-01-01,train,4.27
+Chepauk,2013-02-01,train,4.75
+Chepauk,2013-03-01,train,4.75
+Chepauk,2014-04-01,tune,4.94
+Chepauk,2014-05-01,tune,5.5
+Chepauk,2014-06-01,tune,5.64
+Chepauk,2014-07-01,tune,5.35
+Chepauk,2014-08-01,tune,5.25
+Chepauk,2015-09-01,cal,5.25
+Chepauk,2015-10-01,cal,5.2
+Chepauk,2015-11-01,cal,4.9
+Chepauk,2015-12-01,cal,2.95
+Chepauk,2016-01-01,cal,4.1
+Chepauk,2017-02-01,test,4.76
+Chepauk,2017-03-01,test,5.05
+Chepauk,2017-04-01,test,5.31
+Chepauk,2017-05-01,test,5.37
+Chepauk,2017-06-01,test,5.45
+Chepauk,2017-07-01,test,5.4
+Chepauk,2017-08-01,test,5.1
+Chepauk,2017-09-01,test,4.78
+Chepauk,2017-10-01,test,4.58
+Chepauk,2017-11-01,test,2.89
+Chepauk,2017-12-01,test,3.48
+Chepauk,2018-01-01,test,4.27
+Chepauk,2018-02-01,test,4.71
+Chepauk,2018-03-01,test,4.99
+Chepauk,2018-04-01,test,5.36
+Chepauk,2018-05-01,test,5.4
+Chepauk,2018-06-01,test,5.53
+Chepauk,2018-07-01,test,5.43
+Chepauk,2018-08-01,test,5.34
+Chepauk,2018-09-01,test,4.89
+Chepauk,2018-10-01,test,5.04
+Chepauk,2018-11-01,test,4.77
+Chepauk,2018-12-01,test,4.57
+Chepauk,2019-01-01,test,4.86
+Chepauk Pwd,1988-10-01,train,3.5
+Chepauk Pwd,1988-11-01,train,4.02
+Chepauk Pwd,1988-12-01,train,3.65
+Chepauk Pwd,1989-01-01,train,3.31
+Chepauk Pwd,1989-02-01,train,3.85
+Chepauk Pwd,1989-03-01,train,4.01
+Chepauk Pwd,1989-04-01,train,4.12
+Chepauk Pwd,1989-05-01,train,5.0
+Chepauk Pwd,1989-06-01,train,5.25
+Chepauk Pwd,1989-07-01,train,4.55
+Chepauk Pwd,1989-08-01,train,4.69
+Chepauk Pwd,1989-09-01,train,4.5
+Chepauk Pwd,1989-10-01,train,3.85
+Chepauk Pwd,1989-11-01,train,4.15
+Chepauk Pwd,1989-12-01,train,2.95
+Chepauk Pwd,1990-01-01,train,3.73
+Chepauk Pwd,1990-02-01,train,4.75
+Chepauk Pwd,1990-03-01,train,4.87
+Chepauk Pwd,1990-04-01,train,5.21
+Chepauk Pwd,1990-05-01,train,4.4
+Chepauk Pwd,1990-06-01,train,3.75
+Chepauk Pwd,1990-07-01,train,3.75
+Chepauk Pwd,1990-08-01,train,4.5
+Chepauk Pwd,1990-09-01,train,4.75
+Chepauk Pwd,1990-10-01,train,3.25
+Chepauk Pwd,1990-11-01,train,1.9
+Chepauk Pwd,1990-12-01,train,3.3
+Chepauk Pwd,1991-01-01,train,3.6
+Chepauk Pwd,1991-02-01,train,3.75
+Chepauk Pwd,1991-03-01,train,3.8
+Chepauk Pwd,1991-04-01,train,5.12
+Chepauk Pwd,1991-05-01,train,5.15
+Chepauk Pwd,1991-06-01,train,4.85
+Chepauk Pwd,1991-07-01,train,4.85
+Chepauk Pwd,1991-08-01,train,4.85
+Chepauk Pwd,1991-09-01,train,4.95
+Chepauk Pwd,1991-10-01,train,4.5
+Chepauk Pwd,1991-11-01,train,3.9
+Chepauk Pwd,1991-12-01,train,2.5
+Chepauk Pwd,1992-01-01,train,4.45
+Chepauk Pwd,1992-02-01,train,4.45
+Chepauk Pwd,1992-03-01,train,4.75
+Chepauk Pwd,1992-05-01,train,4.95
+Chepauk Pwd,1992-06-01,train,5.1
+Chepauk Pwd,1992-07-01,train,4.25
+Chepauk Pwd,1992-08-01,train,4.0
+Chepauk Pwd,1992-09-01,train,3.75
+Chepauk Pwd,1992-10-01,train,3.8
+Chepauk Pwd,1992-11-01,train,3.2
+Chepauk Pwd,1992-12-01,train,2.4
+Chepauk Pwd,1993-01-01,train,2.85
+Chepauk Pwd,1993-02-01,train,3.55
+Chepauk Pwd,1993-03-01,train,4.2
+Chepauk Pwd,1993-04-01,train,4.25
+Chepauk Pwd,1993-05-01,train,4.3
+Chepauk Pwd,1993-07-01,train,4.3
+Chepauk Pwd,1993-08-01,train,5.05
+Chepauk Pwd,1993-09-01,train,4.25
+Chepauk Pwd,1993-10-01,train,5.8
+Chepauk Pwd,1993-11-01,train,3.0
+Chepauk Pwd,1993-12-01,train,2.9
+Chepauk Pwd,1994-01-01,train,2.75
+Chepauk Pwd,1994-02-01,train,3.4
+Chepauk Pwd,1994-03-01,train,5.1
+Chepauk Pwd,1994-04-01,train,5.15
+Chepauk Pwd,1994-05-01,train,5.2
+Chepauk Pwd,1994-06-01,train,4.1
+Chepauk Pwd,1994-07-01,train,4.65
+Chepauk Pwd,1994-08-01,train,4.55
+Chepauk Pwd,1994-09-01,train,4.55
+Chepauk Pwd,1994-10-01,train,4.2
+Chepauk Pwd,1994-11-01,train,1.65
+Chepauk Pwd,1994-12-01,train,2.75
+Chepauk Pwd,1995-01-01,train,2.9
+Chepauk Pwd,1995-02-01,train,3.25
+Chepauk Pwd,1995-03-01,train,4.4
+Chepauk Pwd,1995-04-01,train,4.45
+Chepauk Pwd,1995-05-01,train,4.5
+Chepauk Pwd,1995-06-01,train,4.4
+Chepauk Pwd,1995-07-01,train,4.0
+Chepauk Pwd,1995-08-01,train,2.65
+Chepauk Pwd,1995-09-01,train,3.15
+Chepauk Pwd,1995-10-01,train,2.55
+Chepauk Pwd,1995-11-01,train,1.65
+Chepauk Pwd,1995-12-01,train,2.5
+Chepauk Pwd,1996-01-01,train,3.4
+Chepauk Pwd,1996-02-01,train,3.85
+Chepauk Pwd,1996-03-01,train,4.15
+Chepauk Pwd,1996-04-01,train,4.3
+Chepauk Pwd,1996-05-01,train,4.35
+Chepauk Pwd,1996-06-01,train,5.15
+Chepauk Pwd,1996-07-01,train,2.85
+Chepauk Pwd,1996-08-01,train,3.1
+Chepauk Pwd,1996-09-01,train,3.4
+Chepauk Pwd,1996-10-01,train,3.25
+Chepauk Pwd,1996-11-01,train,2.05
+Chepauk Pwd,1996-12-01,train,2.05
+Chepauk Pwd,1997-01-01,train,2.35
+Chepauk Pwd,1997-02-01,train,3.55
+Chepauk Pwd,1997-03-01,train,3.6
+Chepauk Pwd,1997-04-01,train,4.75
+Chepauk Pwd,1997-05-01,train,5.2
+Chepauk Pwd,1997-06-01,train,5.25
+Chepauk Pwd,1997-07-01,train,5.4
+Chepauk Pwd,1997-08-01,train,5.85
+Chepauk Pwd,1997-09-01,train,5.45
+Chepauk Pwd,1997-10-01,train,4.35
+Chepauk Pwd,1997-11-01,train,2.55
+Chepauk Pwd,1997-12-01,train,1.8
+Chepauk Pwd,1998-01-01,train,2.75
+Chepauk Pwd,1998-02-01,train,3.9
+Chepauk Pwd,1998-03-01,train,4.4
+Chepauk Pwd,1998-04-01,train,5.15
+Chepauk Pwd,1998-05-01,train,5.25
+Chepauk Pwd,1998-06-01,train,5.3
+Chepauk Pwd,1998-07-01,train,3.6
+Chepauk Pwd,1998-08-01,train,3.8
+Chepauk Pwd,1998-09-01,train,4.5
+Chepauk Pwd,1998-10-01,train,3.15
+Chepauk Pwd,1998-11-01,train,2.1
+Chepauk Pwd,1998-12-01,train,2.0
+Chepauk Pwd,1999-01-01,train,2.95
+Chepauk Pwd,1999-02-01,train,3.55
+Chepauk Pwd,1999-03-01,train,3.85
+Chepauk Pwd,1999-04-01,train,4.75
+Chepauk Pwd,1999-05-01,train,4.95
+Chepauk Pwd,1999-06-01,train,5.0
+Chepauk Pwd,1999-07-01,train,3.65
+Chepauk Pwd,1999-08-01,train,3.75
+Chepauk Pwd,1999-09-01,train,3.7
+Chepauk Pwd,1999-10-01,train,2.75
+Chepauk Pwd,1999-11-01,train,2.85
+Chepauk Pwd,1999-12-01,train,3.05
+Chepauk Pwd,2000-01-01,train,3.4
+Chepauk Pwd,2000-02-01,train,4.75
+Chepauk Pwd,2000-03-01,train,4.2
+Chepauk Pwd,2000-04-01,train,5.6
+Chepauk Pwd,2000-05-01,train,5.65
+Chepauk Pwd,2000-06-01,train,5.7
+Chepauk Pwd,2000-07-01,train,3.9
+Chepauk Pwd,2000-08-01,train,4.1
+Chepauk Pwd,2000-09-01,train,4.0
+Chepauk Pwd,2000-10-01,train,3.6
+Chepauk Pwd,2000-11-01,train,4.1
+Chepauk Pwd,2000-12-01,train,3.8
+Chepauk Pwd,2001-01-01,train,4.45
+Chepauk Pwd,2001-02-01,train,4.55
+Chepauk Pwd,2001-03-01,train,4.6
+Chepauk Pwd,2001-04-01,train,5.25
+Chepauk Pwd,2001-05-01,train,5.4
+Chepauk Pwd,2001-06-01,train,5.4
+Chepauk Pwd,2001-07-01,train,5.6
+Chepauk Pwd,2001-08-01,train,3.95
+Chepauk Pwd,2001-09-01,train,4.1
+Chepauk Pwd,2001-10-01,train,3.4
+Chepauk Pwd,2001-11-01,train,2.4
+Chepauk Pwd,2001-12-01,train,2.3
+Chepauk Pwd,2002-01-01,train,4.2
+Chepauk Pwd,2002-02-01,train,4.3
+Chepauk Pwd,2002-03-01,train,4.4
+Chepauk Pwd,2002-04-01,train,4.45
+Chepauk Pwd,2002-05-01,train,4.5
+Chepauk Pwd,2002-06-01,train,4.75
+Chepauk Pwd,2002-07-01,train,4.1
+Chepauk Pwd,2002-08-01,train,4.15
+Chepauk Pwd,2002-09-01,train,3.9
+Chepauk Pwd,2002-10-01,train,3.7
+Chepauk Pwd,2002-11-01,train,1.55
+Chepauk Pwd,2002-12-01,train,2.55
+Chepauk Pwd,2003-01-01,train,3.7
+Chepauk Pwd,2003-02-01,train,4.05
+Chepauk Pwd,2003-03-01,train,4.05
+Chepauk Pwd,2003-04-01,train,4.25
+Chepauk Pwd,2003-05-01,train,4.5
+Chepauk Pwd,2003-06-01,train,4.55
+Chepauk Pwd,2003-07-01,train,4.55
+Chepauk Pwd,2003-08-01,train,4.75
+Chepauk Pwd,2003-09-01,train,4.05
+Chepauk Pwd,2003-10-01,train,4.0
+Chepauk Pwd,2003-11-01,train,3.95
+Chepauk Pwd,2003-12-01,train,4.15
+Chepauk Pwd,2004-01-01,train,4.3
+Chepauk Pwd,2004-02-01,train,4.6
+Chepauk Pwd,2004-03-01,train,4.7
+Chepauk Pwd,2004-04-01,train,4.95
+Chepauk Pwd,2004-05-01,train,4.6
+Chepauk Pwd,2004-06-01,train,3.7
+Chepauk Pwd,2004-07-01,train,4.1
+Chepauk Pwd,2004-08-01,train,4.6
+Chepauk Pwd,2004-09-01,train,5.25
+Chepauk Pwd,2004-10-01,train,3.95
+Chepauk Pwd,2004-11-01,train,2.5
+Chepauk Pwd,2004-12-01,train,3.15
+Chepauk Pwd,2005-01-01,train,3.65
+Chepauk Pwd,2005-02-01,train,3.75
+Chepauk Pwd,2005-03-01,train,4.25
+Chepauk Pwd,2005-04-01,train,4.25
+Chepauk Pwd,2005-05-01,train,4.5
+Chepauk Pwd,2005-06-01,train,4.5
+Chepauk Pwd,2005-07-01,train,4.95
+Chepauk Pwd,2005-08-01,train,4.1
+Chepauk Pwd,2005-09-01,train,4.2
+Chepauk Pwd,2005-10-01,train,2.55
+Chepauk Pwd,2005-11-01,train,2.25
+Chepauk Pwd,2005-12-01,train,2.2
+Chepauk Pwd,2006-01-01,train,2.3
+Chepauk Pwd,2006-02-01,train,4.15
+Chepauk Pwd,2006-03-01,train,3.8
+Chepauk Pwd,2006-04-01,train,5.0
+Chepauk Pwd,2006-05-01,train,5.0
+Chepauk Pwd,2006-06-01,train,4.6
+Chepauk Pwd,2006-07-01,train,5.0
+Chepauk Pwd,2006-08-01,train,5.1
+Chepauk Pwd,2006-09-01,train,5.1
+Chepauk Pwd,2006-10-01,train,4.5
+Chepauk Pwd,2006-11-01,train,2.45
+Chepauk Pwd,2006-12-01,train,3.9
+Chepauk Pwd,2007-01-01,train,4.05
+Chepauk Pwd,2007-02-01,train,4.45
+Chepauk Pwd,2007-03-01,train,4.6
+Chepauk Pwd,2007-04-01,train,4.6
+Chepauk Pwd,2007-05-01,train,4.65
+Chepauk Pwd,2007-06-01,train,5.0
+Chepauk Pwd,2007-07-01,train,5.0
+Chepauk Pwd,2007-08-01,train,3.95
+Chepauk Pwd,2007-09-01,train,2.7
+Chepauk Pwd,2007-10-01,train,3.48
+Chepauk Pwd,2007-11-01,train,2.98
+Chepauk Pwd,2007-12-01,train,3.63
+Chepauk Pwd,2008-01-01,train,2.75
+Chepauk Pwd,2008-02-01,train,3.46
+Chepauk Pwd,2008-03-01,train,4.52
+Chepauk Pwd,2008-04-01,train,4.75
+Chepauk Pwd,2008-05-01,train,4.02
+Chepauk Pwd,2008-06-01,train,3.91
+Chepauk Pwd,2008-07-01,train,4.43
+Chepauk Pwd,2008-08-01,train,4.07
+Chepauk Pwd,2008-09-01,train,3.95
+Chepauk Pwd,2008-10-01,train,4.28
+Chepauk Pwd,2008-11-01,train,3.1
+Chepauk Pwd,2008-12-01,train,1.93
+Chepauk Pwd,2009-01-01,train,3.78
+Chepauk Pwd,2009-02-01,train,3.94
+Chepauk Pwd,2009-03-01,train,4.07
+Chepauk Pwd,2009-04-01,train,4.29
+Chepauk Pwd,2009-05-01,train,4.46
+Chepauk Pwd,2009-06-01,train,4.61
+Chepauk Pwd,2009-07-01,train,4.32
+Chepauk Pwd,2009-08-01,train,4.3
+Chepauk Pwd,2009-09-01,train,4.33
+Chepauk Pwd,2009-10-01,train,4.44
+Chepauk Pwd,2009-11-01,train,2.2
+Chepauk Pwd,2009-12-01,train,3.05
+Chepauk Pwd,2010-01-01,train,3.78
+Chepauk Pwd,2010-02-01,train,4.32
+Chepauk Pwd,2011-03-01,tune,3.86
+Chepauk Pwd,2011-04-01,tune,4.17
+Chepauk Pwd,2011-05-01,tune,4.3
+Chepauk Pwd,2011-06-01,tune,4.53
+Chepauk Pwd,2011-07-01,tune,3.8
+Chepauk Pwd,2011-08-01,tune,3.55
+Chepauk Pwd,2011-09-01,tune,2.67
+Chepauk Pwd,2011-10-01,tune,2.77
+Chepauk Pwd,2011-11-01,tune,2.11
+Chepauk Pwd,2011-12-01,tune,2.02
+Chepauk Pwd,2012-01-01,tune,2.31
+Chepauk Pwd,2012-02-01,tune,3.94
+Chepauk Pwd,2012-03-01,tune,4.44
+Chepauk Pwd,2012-04-01,tune,4.63
+Chepauk Pwd,2012-05-01,tune,5.37
+Chepauk Pwd,2012-06-01,tune,4.81
+Chepauk Pwd,2012-07-01,tune,4.77
+Chepauk Pwd,2013-08-01,cal,4.25
+Chepauk Pwd,2013-09-01,cal,3.91
+Chepauk Pwd,2013-10-01,cal,3.35
+Chepauk Pwd,2013-11-01,cal,3.25
+Chepauk Pwd,2013-12-01,cal,3.45
+Chepauk Pwd,2014-01-01,cal,3.95
+Chepauk Pwd,2014-02-01,cal,4.35
+Chepauk Pwd,2014-03-01,cal,4.54
+Chepauk Pwd,2014-04-01,cal,4.43
+Chepauk Pwd,2014-05-01,cal,5.05
+Chepauk Pwd,2014-06-01,cal,5.2
+Chepauk Pwd,2014-07-01,cal,5.5
+Chepauk Pwd,2014-08-01,cal,5.53
+Chepauk Pwd,2014-09-01,cal,5.35
+Chepauk Pwd,2014-10-01,cal,5.25
+Chepauk Pwd,2014-11-01,cal,3.05
+Chepauk Pwd,2015-12-01,test,1.65
+Chepauk Pwd,2016-01-01,test,2.95
+Chepauk Pwd,2016-02-01,test,3.97
+Chepauk Pwd,2016-03-01,test,4.27
+Chepauk Pwd,2016-04-01,test,4.48
+Chepauk Pwd,2016-05-01,test,5.05
+Chepauk Pwd,2016-06-01,test,5.09
+Chepauk Pwd,2016-07-01,test,4.45
+Chepauk Pwd,2016-08-01,test,4.39
+Chepauk Pwd,2016-09-01,test,4.54
+Chepauk Pwd,2016-10-01,test,3.45
+Chepauk Pwd,2016-11-01,test,3.75
+Chepauk Pwd,2016-12-01,test,4.34
+Chepauk Pwd,2017-01-01,test,3.66
+Chepauk Pwd,2017-02-01,test,4.06
+Chepauk Pwd,2017-03-01,test,4.25
+Chepauk Pwd,2017-04-01,test,4.79
+Chepauk Pwd,2017-05-01,test,4.85
+Chepauk Pwd,2017-06-01,test,5.67
+Chepauk Pwd,2017-07-01,test,4.95
+Chepauk Pwd,2017-08-01,test,5.73
+Chepauk Pwd,2017-09-01,test,4.27
+Chepauk Pwd,2017-10-01,test,4.01
+Chepauk Pwd,2017-11-01,test,2.42
+Chepauk Pwd,2017-12-01,test,2.31
+Chepauk Pwd,2018-01-01,test,4.19
+Chepauk Pwd,2018-02-01,test,3.93
+Chepauk Pwd,2018-03-01,test,4.24
+Chepauk Pwd,2018-04-01,test,4.65
+Chepauk Pwd,2018-05-01,test,4.67
+Chepauk Pwd,2018-06-01,test,5.47
+Chepauk Pwd,2018-07-01,test,5.53
+Chepauk Pwd,2018-08-01,test,5.46
+Chepauk Pwd,2018-09-01,test,4.25
+Chepauk Pwd,2018-10-01,test,4.27
+Chepauk Pwd,2018-11-01,test,3.91
+Chepauk Pwd,2018-12-01,test,4.19
+Chepauk Pwd,2019-01-01,test,4.28
+Chepauk Pwd,2019-02-01,test,5.26
+Chepauk Pwd,2019-03-01,test,5.32
+Chepauk Pwd,2019-04-01,test,5.64
+Chepauk Pwd,2019-05-01,test,5.86
+Chepauk Pwd,2019-06-01,test,5.5
+Chepauk Pwd,2019-07-01,test,5.57
+Chepauk Pwd,2019-08-01,test,4.91
+Chepauk Pwd,2019-09-01,test,4.88
+Chepauk Pwd,2019-10-01,test,4.93
+Govt. Estate,1988-11-01,train,5.85
+Govt. Estate,1988-12-01,train,4.56
+Govt. Estate,1989-01-01,train,4.6
+Govt. Estate,1989-02-01,train,5.25
+Govt. Estate,1989-03-01,train,5.27
+Govt. Estate,1989-04-01,train,5.35
+Govt. Estate,1989-05-01,train,5.52
+Govt. Estate,1989-06-01,train,5.7
+Govt. Estate,1989-07-01,train,5.7
+Govt. Estate,1989-08-01,train,5.63
+Govt. Estate,1989-09-01,train,5.7
+Govt. Estate,1989-10-01,train,5.9
+Govt. Estate,1989-11-01,train,5.85
+Govt. Estate,1989-12-01,train,4.6
+Govt. Estate,1990-01-01,train,5.27
+Govt. Estate,1990-02-01,train,5.35
+Govt. Estate,1990-03-01,train,5.85
+Govt. Estate,1990-04-01,train,5.9
+Govt. Estate,1990-05-01,train,6.08
+Govt. Estate,1990-06-01,train,5.6
+Govt. Estate,1990-07-01,train,5.7
+Govt. Estate,1990-08-01,train,5.25
+Govt. Estate,1990-09-01,train,5.85
+Govt. Estate,1990-10-01,train,5.56
+Govt. Estate,1990-11-01,train,3.35
+Govt. Estate,1990-12-01,train,3.47
+Govt. Estate,1991-01-01,train,3.75
+Govt. Estate,1991-02-01,train,4.5
+Govt. Estate,1991-03-01,train,4.7
+Govt. Estate,1991-04-01,train,4.8
+Govt. Estate,1991-05-01,train,4.9
+Govt. Estate,1991-06-01,train,4.95
+Govt. Estate,1991-07-01,train,5.0
+Govt. Estate,1991-08-01,train,5.3
+Govt. Estate,1991-09-01,train,5.35
+Govt. Estate,1991-10-01,train,5.15
+Govt. Estate,1991-11-01,train,4.65
+Govt. Estate,1991-12-01,train,3.35
+Govt. Estate,1992-01-01,train,3.95
+Govt. Estate,1992-02-01,train,4.7
+Govt. Estate,1992-03-01,train,4.9
+Govt. Estate,1992-04-01,train,4.95
+Govt. Estate,1992-05-01,train,5.2
+Govt. Estate,1992-06-01,train,5.2
+Govt. Estate,1992-07-01,train,5.2
+Govt. Estate,1992-08-01,train,5.45
+Govt. Estate,1992-09-01,train,5.15
+Govt. Estate,1992-10-01,train,5.45
+Govt. Estate,1992-11-01,train,5.05
+Govt. Estate,1992-12-01,train,3.8
+Govt. Estate,1993-01-01,train,4.25
+Govt. Estate,1993-02-01,train,4.75
+Govt. Estate,1993-03-01,train,5.35
+Govt. Estate,1993-04-01,train,6.1
+Govt. Estate,1993-05-01,train,5.9
+Govt. Estate,1993-06-01,train,6.1
+Govt. Estate,1993-07-01,train,6.2
+Govt. Estate,1993-08-01,train,6.2
+Govt. Estate,1993-09-01,train,6.4
+Govt. Estate,1993-10-01,train,6.4
+Govt. Estate,1993-11-01,train,5.75
+Govt. Estate,1993-12-01,train,5.6
+Govt. Estate,1994-01-01,train,5.0
+Govt. Estate,1994-02-01,train,5.3
+Govt. Estate,1994-03-01,train,5.6
+Govt. Estate,1994-04-01,train,5.7
+Govt. Estate,1994-05-01,train,5.7
+Govt. Estate,1994-06-01,train,5.75
+Govt. Estate,1994-07-01,train,5.75
+Govt. Estate,1994-08-01,train,5.65
+Govt. Estate,1994-09-01,train,5.6
+Govt. Estate,1994-10-01,train,5.6
+Govt. Estate,1994-11-01,train,3.8
+Govt. Estate,1994-12-01,train,3.0
+Govt. Estate,1995-01-01,train,2.95
+Govt. Estate,1995-02-01,train,3.05
+Govt. Estate,1995-03-01,train,3.8
+Govt. Estate,1995-04-01,train,3.9
+Govt. Estate,1995-05-01,train,4.35
+Govt. Estate,1995-06-01,train,3.9
+Govt. Estate,1995-07-01,train,4.4
+Govt. Estate,1995-08-01,train,4.0
+Govt. Estate,1995-09-01,train,3.6
+Govt. Estate,1995-10-01,train,3.3
+Govt. Estate,1995-11-01,train,2.4
+Govt. Estate,1995-12-01,train,3.25
+Govt. Estate,1996-01-01,train,3.45
+Govt. Estate,1996-02-01,train,3.85
+Govt. Estate,1996-03-01,train,4.1
+Govt. Estate,1996-04-01,train,4.6
+Govt. Estate,1996-05-01,train,4.7
+Govt. Estate,1996-06-01,train,4.85
+Govt. Estate,1996-07-01,train,3.25
+Govt. Estate,1996-08-01,train,3.75
+Govt. Estate,1996-09-01,train,4.0
+Govt. Estate,1996-10-01,train,3.35
+Govt. Estate,1996-11-01,train,2.4
+Govt. Estate,1996-12-01,train,2.4
+Govt. Estate,1997-01-01,train,2.4
+Govt. Estate,1997-02-01,train,2.75
+Govt. Estate,1997-03-01,train,3.7
+Govt. Estate,1997-04-01,train,3.8
+Govt. Estate,1997-05-01,train,4.0
+Govt. Estate,1997-06-01,train,4.1
+Govt. Estate,1997-07-01,train,5.2
+Govt. Estate,1997-08-01,train,5.7
+Govt. Estate,1997-09-01,train,5.65
+Govt. Estate,1997-10-01,train,5.45
+Govt. Estate,1997-11-01,train,3.6
+Govt. Estate,1997-12-01,train,2.1
+Govt. Estate,1998-01-01,train,2.7
+Govt. Estate,1998-02-01,train,3.25
+Govt. Estate,1998-03-01,train,3.95
+Govt. Estate,1998-04-01,train,4.55
+Govt. Estate,1998-05-01,train,4.65
+Govt. Estate,1998-06-01,train,4.85
+Govt. Estate,1998-07-01,train,4.65
+Govt. Estate,1998-08-01,train,4.9
+Govt. Estate,1998-09-01,train,5.1
+Govt. Estate,1998-10-01,train,4.75
+Govt. Estate,1998-11-01,train,3.2
+Govt. Estate,1998-12-01,train,2.8
+Govt. Estate,1999-01-01,train,3.65
+Govt. Estate,1999-02-01,train,4.2
+Govt. Estate,1999-03-01,train,4.35
+Govt. Estate,1999-04-01,train,4.8
+Govt. Estate,1999-05-01,train,4.65
+Govt. Estate,1999-06-01,train,4.75
+Govt. Estate,1999-07-01,train,4.6
+Govt. Estate,1999-08-01,train,4.4
+Govt. Estate,1999-09-01,train,4.1
+Govt. Estate,1999-10-01,train,3.15
+Govt. Estate,1999-11-01,train,3.05
+Govt. Estate,1999-12-01,train,3.35
+Govt. Estate,2000-01-01,train,4.0
+Govt. Estate,2000-02-01,train,4.95
+Govt. Estate,2000-03-01,train,4.1
+Govt. Estate,2000-04-01,train,5.05
+Govt. Estate,2000-05-01,train,5.4
+Govt. Estate,2000-06-01,train,5.8
+Govt. Estate,2000-07-01,train,5.9
+Govt. Estate,2000-08-01,train,5.95
+Govt. Estate,2000-09-01,train,6.2
+Govt. Estate,2000-10-01,train,6.05
+Govt. Estate,2000-11-01,train,5.95
+Govt. Estate,2000-12-01,train,5.75
+Govt. Estate,2001-01-01,train,5.6
+Govt. Estate,2001-02-01,train,5.7
+Govt. Estate,2001-03-01,train,6.15
+Govt. Estate,2001-04-01,train,6.4
+Govt. Estate,2001-05-01,train,6.5
+Govt. Estate,2001-06-01,train,6.5
+Govt. Estate,2001-07-01,train,6.55
+Govt. Estate,2001-08-01,train,6.55
+Govt. Estate,2001-09-01,train,6.55
+Govt. Estate,2001-10-01,train,6.55
+Govt. Estate,2001-11-01,train,5.95
+Govt. Estate,2001-12-01,train,4.8
+Govt. Estate,2002-01-01,train,5.2
+Govt. Estate,2002-02-01,train,5.25
+Govt. Estate,2002-03-01,train,5.35
+Govt. Estate,2002-04-01,train,5.85
+Govt. Estate,2002-05-01,train,5.9
+Govt. Estate,2002-06-01,train,6.05
+Govt. Estate,2002-07-01,train,5.35
+Govt. Estate,2002-08-01,train,4.75
+Govt. Estate,2002-09-01,train,5.25
+Govt. Estate,2002-10-01,train,5.3
+Govt. Estate,2002-11-01,train,2.05
+Govt. Estate,2002-12-01,train,3.25
+Govt. Estate,2003-01-01,train,3.65
+Govt. Estate,2003-02-01,train,4.75
+Govt. Estate,2003-03-01,train,5.15
+Govt. Estate,2003-04-01,train,5.4
+Govt. Estate,2003-05-01,train,5.5
+Govt. Estate,2003-06-01,train,6.1
+Govt. Estate,2003-07-01,train,6.35
+Govt. Estate,2003-08-01,train,6.45
+Govt. Estate,2003-09-01,train,6.45
+Govt. Estate,2003-10-01,train,7.05
+Govt. Estate,2003-11-01,train,6.0
+Govt. Estate,2003-12-01,train,6.4
+Govt. Estate,2004-01-01,train,7.4
+Govt. Estate,2004-02-01,train,7.4
+Govt. Estate,2004-03-01,train,7.4
+Govt. Estate,2004-04-01,train,7.4
+Govt. Estate,2004-05-01,train,7.4
+Govt. Estate,2004-06-01,train,7.4
+Govt. Estate,2004-07-01,train,7.4
+Govt. Estate,2004-08-01,train,7.4
+Govt. Estate,2004-09-01,train,7.4
+Govt. Estate,2004-10-01,train,7.6
+Govt. Estate,2004-11-01,train,5.6
+Govt. Estate,2004-12-01,train,6.1
+Govt. Estate,2005-01-01,train,6.7
+Govt. Estate,2005-02-01,train,6.7
+Govt. Estate,2005-03-01,train,7.15
+Govt. Estate,2005-04-01,train,7.15
+Govt. Estate,2005-05-01,train,6.8
+Govt. Estate,2005-06-01,train,6.85
+Govt. Estate,2005-07-01,train,6.85
+Govt. Estate,2005-08-01,train,6.35
+Govt. Estate,2005-09-01,train,6.6
+Govt. Estate,2005-10-01,train,6.15
+Govt. Estate,2005-11-01,train,2.6
+Govt. Estate,2005-12-01,train,2.4
+Govt. Estate,2006-01-01,train,2.8
+Govt. Estate,2006-02-01,train,5.05
+Govt. Estate,2006-03-01,train,3.95
+Govt. Estate,2006-04-01,train,4.5
+Govt. Estate,2006-05-01,train,4.8
+Govt. Estate,2006-06-01,train,4.85
+Govt. Estate,2006-07-01,train,5.2
+Govt. Estate,2006-08-01,train,5.05
+Govt. Estate,2006-09-01,train,5.05
+Govt. Estate,2006-10-01,train,4.6
+Govt. Estate,2006-11-01,train,2.4
+Govt. Estate,2006-12-01,train,3.25
+Govt. Estate,2007-01-01,train,3.25
+Govt. Estate,2007-02-01,train,3.7
+Govt. Estate,2007-03-01,train,3.9
+Govt. Estate,2007-04-01,train,4.35
+Govt. Estate,2007-05-01,train,4.6
+Govt. Estate,2007-06-01,train,4.65
+Govt. Estate,2007-07-01,train,4.6
+Govt. Estate,2007-08-01,train,4.15
+Govt. Estate,2007-09-01,train,3.7
+Govt. Estate,2007-10-01,train,3.49
+Govt. Estate,2007-11-01,train,2.5
+Govt. Estate,2007-12-01,train,3.25
+Govt. Estate,2008-01-01,train,2.63
+Govt. Estate,2008-02-01,train,3.41
+Govt. Estate,2008-03-01,train,3.8
+Govt. Estate,2008-04-01,train,4.0
+Govt. Estate,2008-05-01,train,4.07
+Govt. Estate,2008-06-01,train,4.3
+Govt. Estate,2008-07-01,train,4.41
+Govt. Estate,2008-08-01,train,4.39
+Govt. Estate,2008-09-01,train,4.36
+Govt. Estate,2008-10-01,train,4.43
+Govt. Estate,2008-11-01,train,3.33
+Govt. Estate,2008-12-01,train,1.71
+Govt. Estate,2009-01-01,train,2.91
+Govt. Estate,2009-02-01,train,3.4
+Govt. Estate,2009-03-01,train,3.72
+Govt. Estate,2009-04-01,train,4.04
+Govt. Estate,2009-05-01,train,4.12
+Govt. Estate,2009-06-01,train,4.33
+Govt. Estate,2009-07-01,train,4.38
+Govt. Estate,2009-08-01,train,4.61
+Govt. Estate,2009-09-01,train,4.42
+Govt. Estate,2009-10-01,train,4.31
+Govt. Estate,2009-11-01,train,2.55
+Govt. Estate,2009-12-01,train,2.6
+Govt. Estate,2010-01-01,train,3.06
+Govt. Estate,2010-02-01,train,3.77
+Govt. Estate,2011-03-01,tune,3.21
+Govt. Estate,2011-04-01,tune,4.0
+Govt. Estate,2011-05-01,tune,4.26
+Govt. Estate,2011-06-01,tune,4.55
+Govt. Estate,2011-07-01,tune,4.4
+Govt. Estate,2011-08-01,tune,4.5
+Govt. Estate,2011-09-01,tune,3.44
+Govt. Estate,2011-10-01,tune,2.85
+Govt. Estate,2011-11-01,tune,2.3
+Govt. Estate,2011-12-01,tune,2.02
+Govt. Estate,2012-01-01,tune,2.22
+Govt. Estate,2012-02-01,tune,3.17
+Govt. Estate,2012-03-01,tune,3.52
+Govt. Estate,2012-04-01,tune,3.65
+Govt. Estate,2012-05-01,tune,4.07
+Govt. Estate,2012-06-01,tune,4.19
+Govt. Estate,2012-07-01,tune,4.6
+Govt. Estate,2013-08-01,cal,5.0
+Govt. Estate,2013-09-01,cal,5.09
+Govt. Estate,2013-10-01,cal,4.85
+Govt. Estate,2013-11-01,cal,4.7
+Govt. Estate,2013-12-01,cal,4.34
+Govt. Estate,2014-01-01,cal,3.8
+Govt. Estate,2014-02-01,cal,4.35
+Govt. Estate,2014-03-01,cal,4.68
+Govt. Estate,2014-04-01,cal,4.55
+Govt. Estate,2014-05-01,cal,5.45
+Govt. Estate,2014-06-01,cal,5.5
+Govt. Estate,2014-07-01,cal,5.72
+Govt. Estate,2014-08-01,cal,5.83
+Govt. Estate,2014-09-01,cal,5.65
+Govt. Estate,2014-10-01,cal,5.5
+Govt. Estate,2014-11-01,cal,3.3
+Govt. Estate,2015-12-01,test,1.75
+Govt. Estate,2016-01-01,test,3.05
+Govt. Estate,2016-02-01,test,3.87
+Govt. Estate,2016-03-01,test,4.35
+Govt. Estate,2016-04-01,test,4.9
+Govt. Estate,2016-05-01,test,5.02
+Govt. Estate,2016-06-01,test,4.29
+Govt. Estate,2016-07-01,test,4.4
+Govt. Estate,2016-08-01,test,4.5
+Govt. Estate,2016-09-01,test,4.87
+Govt. Estate,2016-10-01,test,4.7
+Govt. Estate,2016-11-01,test,4.89
+Govt. Estate,2016-12-01,test,4.91
+Govt. Estate,2017-01-01,test,5.22
+Govt. Estate,2017-02-01,test,5.7
+Govt. Estate,2017-03-01,test,6.054
+Govt. Estate,2017-04-01,test,6.16
+Govt. Estate,2017-05-01,test,6.6
+Govt. Estate,2017-06-01,test,6.9
+Govt. Estate,2017-07-01,test,7.0
+Govt. Estate,2017-08-01,test,7.2
+Govt. Estate,2017-09-01,test,7.0
+Govt. Estate,2017-10-01,test,7.23
+Govt. Estate,2017-11-01,test,5.75
+Govt. Estate,2017-12-01,test,4.48
+Govt. Estate,2018-01-01,test,5.08
+Govt. Estate,2018-02-01,test,5.56
+Govt. Estate,2018-03-01,test,5.93
+Govt. Estate,2018-04-01,test,6.28
+Govt. Estate,2018-05-01,test,7.09
+Govt. Estate,2018-06-01,test,7.15
+Govt. Estate,2018-07-01,test,7.38
+Govt. Estate,2018-08-01,test,7.36
+Govt. Estate,2018-09-01,test,7.24
+Govt. Estate,2018-10-01,test,7.3
+Govt. Estate,2018-11-01,test,7.18
+Govt. Estate,2018-12-01,test,6.96
+Govt. Estate,2019-01-01,test,7.06
+Govt. Estate,2019-02-01,test,7.32
+Govt. Estate,2019-03-01,test,7.71
+Govt. Estate,2019-04-01,test,7.64
+Govt. Estate,2019-05-01,test,8.03
+Govt. Estate,2019-06-01,test,8.14
+Govt. Estate,2019-07-01,test,8.04
+Govt. Estate,2019-08-01,test,7.7
+Govt. Estate,2019-09-01,test,8.04
+Govt. Estate,2019-10-01,test,7.53
+Kotturpuram,2012-07-01,train,7.92
+Kotturpuram,2012-08-01,train,8.35
+Kotturpuram,2012-09-01,train,8.52
+Kotturpuram,2012-10-01,train,8.1
+Kotturpuram,2012-11-01,train,6.5
+Kotturpuram,2012-12-01,train,6.4
+Kotturpuram,2013-01-01,train,6.76
+Kotturpuram,2013-02-01,train,6.74
+Kotturpuram,2013-03-01,train,7.2
+Kotturpuram,2013-04-01,train,7.45
+Kotturpuram,2013-05-01,train,8.25
+Kotturpuram,2013-06-01,train,8.9
+Kotturpuram,2013-07-01,train,9.3
+Kotturpuram,2013-11-01,train,8.95
+Kotturpuram,2013-12-01,train,8.7
+Kotturpuram,2014-01-01,train,5.3
+Kotturpuram,2014-02-01,train,8.8
+Kotturpuram,2014-03-01,train,9.18
+Kotturpuram,2014-04-01,train,9.09
+Kotturpuram,2014-05-01,train,9.09
+Kotturpuram,2014-07-01,train,4.9
+Kotturpuram,2014-08-01,train,4.8
+Kotturpuram,2014-09-01,train,4.68
+Kotturpuram,2014-10-01,train,4.42
+Kotturpuram,2014-11-01,train,5.2
+Kotturpuram,2014-12-01,train,5.52
+Kotturpuram,2015-01-01,train,4.68
+Kotturpuram,2015-02-01,train,5.97
+Kotturpuram,2015-03-01,train,6.19
+Kotturpuram,2015-04-01,train,6.5
+Kotturpuram,2015-05-01,train,8.0
+Kotturpuram,2015-06-01,train,8.33
+Kotturpuram,2015-07-01,train,8.95
+Kotturpuram,2015-08-01,train,3.9
+Kotturpuram,2015-09-01,train,4.05
+Kotturpuram,2015-10-01,train,5.8
+Kotturpuram,2015-11-01,train,5.25
+Kotturpuram,2015-12-01,train,1.2
+Kotturpuram,2016-01-01,train,2.64
+Kotturpuram,2016-02-01,train,3.63
+Kotturpuram,2016-03-01,train,4.68
+Kotturpuram,2016-04-01,train,4.72
+Kotturpuram,2016-05-01,train,4.96
+Kotturpuram,2016-06-01,train,4.06
+Kotturpuram,2016-07-01,train,4.0
+Kotturpuram,2016-08-01,train,4.7
+Kotturpuram,2016-09-01,train,4.75
+Kotturpuram,2016-10-01,train,4.4
+Kotturpuram,2016-11-01,train,4.05
+Kotturpuram,2016-12-01,train,4.5
+Kotturpuram,2017-01-01,train,4.54
+Kotturpuram,2017-02-01,train,5.2
+Kotturpuram,2017-03-01,train,6.79
+Kotturpuram,2017-04-01,train,8.15
+Kotturpuram,2019-08-01,test,5.26
+Kotturpuram,2019-09-01,test,4.39
+Kotturpuram,2019-10-01,test,5.33
+Lady Welligton School,1988-10-01,train,6.55
+Lady Welligton School,1988-11-01,train,6.42
+Lady Welligton School,1988-12-01,train,4.56
+Lady Welligton School,1989-01-01,train,4.96
+Lady Welligton School,1989-02-01,train,6.1
+Lady Welligton School,1989-03-01,train,6.15
+Lady Welligton School,1989-04-01,train,6.24
+Lady Welligton School,1989-05-01,train,6.5
+Lady Welligton School,1989-06-01,train,6.53
+Lady Welligton School,1989-07-01,train,6.13
+Lady Welligton School,1989-08-01,train,6.55
+Lady Welligton School,1989-09-01,train,6.2
+Lady Welligton School,1989-10-01,train,5.95
+Lady Welligton School,1989-11-01,train,6.55
+Lady Welligton School,1989-12-01,train,4.1
+Lady Welligton School,1990-01-01,train,5.2
+Lady Welligton School,1990-02-01,train,6.25
+Lady Welligton School,1990-03-01,train,6.3
+Lady Welligton School,1990-04-01,train,6.35
+Lady Welligton School,1990-05-01,train,5.52
+Lady Welligton School,1990-06-01,train,5.5
+Lady Welligton School,1990-07-01,train,5.55
+Lady Welligton School,1990-08-01,train,6.17
+Lady Welligton School,1990-09-01,train,6.25
+Lady Welligton School,1990-10-01,train,6.15
+Lady Welligton School,1990-11-01,train,3.3
+Lady Welligton School,1990-12-01,train,4.15
+Lady Welligton School,1991-01-01,train,3.7
+Lady Welligton School,1991-02-01,train,5.25
+Lady Welligton School,1991-03-01,train,5.3
+Lady Welligton School,1991-04-01,train,6.04
+Lady Welligton School,1991-05-01,train,6.1
+Lady Welligton School,1991-06-01,train,5.8
+Lady Welligton School,1991-07-01,train,5.6
+Lady Welligton School,1991-08-01,train,6.05
+Lady Welligton School,1991-09-01,train,6.15
+Lady Welligton School,1991-10-01,train,5.9
+Lady Welligton School,1991-11-01,train,5.85
+Lady Welligton School,1991-12-01,train,3.6
+Lady Welligton School,1992-01-01,train,4.7
+Lady Welligton School,1992-02-01,train,5.8
+Lady Welligton School,1992-03-01,train,5.85
+Lady Welligton School,1992-04-01,train,8.95
+Lady Welligton School,1992-05-01,train,6.15
+Lady Welligton School,1992-06-01,train,6.05
+Lady Welligton School,1992-07-01,train,6.3
+Lady Welligton School,1992-08-01,train,6.5
+Lady Welligton School,1992-09-01,train,6.45
+Lady Welligton School,1992-10-01,train,5.15
+Lady Welligton School,1992-11-01,train,5.1
+Lady Welligton School,1992-12-01,train,3.55
+Lady Welligton School,1993-01-01,train,3.7
+Lady Welligton School,1993-02-01,train,5.1
+Lady Welligton School,1993-03-01,train,5.4
+Lady Welligton School,1993-04-01,train,5.55
+Lady Welligton School,1993-05-01,train,5.6
+Lady Welligton School,1993-06-01,train,5.65
+Lady Welligton School,1993-07-01,train,5.4
+Lady Welligton School,1993-08-01,train,5.75
+Lady Welligton School,1993-09-01,train,6.2
+Lady Welligton School,1993-10-01,train,6.6
+Lady Welligton School,1993-11-01,train,3.05
+Lady Welligton School,1993-12-01,train,2.95
+Lady Welligton School,1994-01-01,train,4.1
+Lady Welligton School,1994-02-01,train,4.35
+Lady Welligton School,1994-03-01,train,4.9
+Lady Welligton School,1994-04-01,train,5.15
+Lady Welligton School,1994-05-01,train,5.75
+Lady Welligton School,1994-06-01,train,5.35
+Lady Welligton School,1994-07-01,train,6.25
+Lady Welligton School,1994-08-01,train,6.45
+Lady Welligton School,1994-09-01,train,6.75
+Lady Welligton School,1994-10-01,train,6.4
+Lady Welligton School,1994-11-01,train,4.35
+Lady Welligton School,1994-12-01,train,4.05
+Lady Welligton School,1995-01-01,train,3.75
+Lady Welligton School,1995-02-01,train,4.3
+Lady Welligton School,1995-03-01,train,4.65
+Lady Welligton School,1995-04-01,train,5.65
+Lady Welligton School,1995-05-01,train,5.8
+Lady Welligton School,1995-06-01,train,4.75
+Lady Welligton School,1995-07-01,train,5.1
+Lady Welligton School,1995-08-01,train,5.05
+Lady Welligton School,1995-09-01,train,5.1
+Lady Welligton School,1995-10-01,train,4.65
+Lady Welligton School,1995-11-01,train,4.25
+Lady Welligton School,1995-12-01,train,4.3
+Lady Welligton School,1996-01-01,train,4.6
+Lady Welligton School,1996-02-01,train,5.3
+Lady Welligton School,1996-03-01,train,5.55
+Lady Welligton School,1996-04-01,train,5.75
+Lady Welligton School,1996-05-01,train,5.85
+Lady Welligton School,1996-06-01,train,5.95
+Lady Welligton School,1996-07-01,train,3.65
+Lady Welligton School,1996-08-01,train,4.55
+Lady Welligton School,1996-09-01,train,4.6
+Lady Welligton School,1996-10-01,train,4.1
+Lady Welligton School,1996-11-01,train,2.65
+Lady Welligton School,1996-12-01,train,2.6
+Lady Welligton School,1997-01-01,train,2.35
+Lady Welligton School,1997-02-01,train,3.2750000000000004
+Lady Welligton School,1997-03-01,train,4.4
+Lady Welligton School,1997-04-01,train,4.55
+Lady Welligton School,1997-05-01,train,4.55
+Lady Welligton School,1997-06-01,train,5.35
+Lady Welligton School,1997-07-01,train,6.05
+Lady Welligton School,1997-08-01,train,6.35
+Lady Welligton School,1997-09-01,train,6.45
+Lady Welligton School,1997-10-01,train,6.45
+Lady Welligton School,1997-11-01,train,4.45
+Lady Welligton School,1997-12-01,train,4.15
+Lady Welligton School,1998-01-01,train,3.15
+Lady Welligton School,1998-02-01,train,3.9
+Lady Welligton School,1998-03-01,train,4.55
+Lady Welligton School,1998-04-01,train,4.85
+Lady Welligton School,1998-05-01,train,4.95
+Lady Welligton School,1998-06-01,train,5.1
+Lady Welligton School,1998-07-01,train,5.15
+Lady Welligton School,1998-08-01,train,5.8
+Lady Welligton School,1998-09-01,train,6.15
+Lady Welligton School,1998-10-01,train,5.35
+Lady Welligton School,1998-11-01,train,4.55
+Lady Welligton School,1998-12-01,train,4.35
+Lady Welligton School,1999-01-01,train,4.55
+Lady Welligton School,1999-02-01,train,5.35
+Lady Welligton School,1999-03-01,train,5.35
+Lady Welligton School,1999-04-01,train,5.8
+Lady Welligton School,1999-05-01,train,5.85
+Lady Welligton School,1999-06-01,train,5.9
+Lady Welligton School,1999-07-01,train,6.25
+Lady Welligton School,1999-08-01,train,5.65
+Lady Welligton School,1999-09-01,train,5.35
+Lady Welligton School,1999-10-01,train,5.05
+Lady Welligton School,1999-11-01,train,4.45
+Lady Welligton School,1999-12-01,train,4.6
+Lady Welligton School,2000-01-01,train,5.2
+Lady Welligton School,2000-02-01,train,5.55
+Lady Welligton School,2000-03-01,train,5.05
+Lady Welligton School,2000-04-01,train,6.0
+Lady Welligton School,2000-05-01,train,6.05
+Lady Welligton School,2000-06-01,train,6.55
+Lady Welligton School,2000-07-01,train,6.55
+Lady Welligton School,2000-08-01,train,5.8
+Lady Welligton School,2000-09-01,train,6.45
+Lady Welligton School,2000-10-01,train,6.8
+Lady Welligton School,2000-11-01,train,6.6
+Lady Welligton School,2000-12-01,train,6.65
+Lady Welligton School,2001-01-01,train,6.45
+Lady Welligton School,2001-02-01,train,6.5
+Lady Welligton School,2001-03-01,train,6.8
+Lady Welligton School,2001-04-01,train,6.4
+Lady Welligton School,2001-05-01,train,6.6
+Lady Welligton School,2001-06-01,train,6.9
+Lady Welligton School,2001-07-01,train,6.67
+Lady Welligton School,2001-08-01,train,6.6
+Lady Welligton School,2001-09-01,train,6.3
+Lady Welligton School,2001-10-01,train,5.9
+Lady Welligton School,2001-11-01,train,5.85
+Lady Welligton School,2001-12-01,train,4.6
+Lady Welligton School,2002-01-01,train,4.25
+Lady Welligton School,2002-02-01,train,4.6
+Lady Welligton School,2002-03-01,train,5.55
+Lady Welligton School,2002-04-01,train,5.85
+Lady Welligton School,2002-05-01,train,6.15
+Lady Welligton School,2002-06-01,train,6.3
+Lady Welligton School,2002-07-01,train,6.75
+Lady Welligton School,2002-08-01,train,6.7
+Lady Welligton School,2002-09-01,train,6.45
+Lady Welligton School,2002-10-01,train,6.1
+Lady Welligton School,2002-11-01,train,4.15
+Lady Welligton School,2002-12-01,train,4.2
+Lady Welligton School,2003-01-01,train,4.75
+Lady Welligton School,2003-02-01,train,5.35
+Lady Welligton School,2003-03-01,train,5.85
+Lady Welligton School,2003-04-01,train,6.35
+Lady Welligton School,2003-05-01,train,6.4
+Lady Welligton School,2003-06-01,train,7.0
+Lady Welligton School,2003-07-01,train,6.7
+Lady Welligton School,2003-08-01,train,6.95
+Lady Welligton School,2003-09-01,train,7.05
+Lady Welligton School,2003-10-01,train,6.9
+Lady Welligton School,2003-11-01,train,6.75
+Lady Welligton School,2003-12-01,train,6.9
+Lady Welligton School,2004-01-01,train,6.75
+Lady Welligton School,2004-02-01,train,7.1
+Lady Welligton School,2004-03-01,train,7.1
+Lady Welligton School,2004-04-01,train,7.15
+Lady Welligton School,2004-05-01,train,7.05
+Lady Welligton School,2004-06-01,train,6.15
+Lady Welligton School,2004-07-01,train,7.0
+Lady Welligton School,2004-08-01,train,7.1
+Lady Welligton School,2004-09-01,train,7.15
+Lady Welligton School,2004-10-01,train,6.75
+Lady Welligton School,2004-11-01,train,5.25
+Lady Welligton School,2004-12-01,train,5.45
+Lady Welligton School,2005-01-01,train,5.6
+Lady Welligton School,2005-02-01,train,5.75
+Lady Welligton School,2005-03-01,train,6.1
+Lady Welligton School,2005-04-01,train,6.05
+Lady Welligton School,2005-05-01,train,6.6
+Lady Welligton School,2005-06-01,train,6.6
+Lady Welligton School,2005-07-01,train,6.65
+Lady Welligton School,2005-08-01,train,7.0
+Lady Welligton School,2005-09-01,train,6.8
+Lady Welligton School,2005-10-01,train,6.35
+Lady Welligton School,2005-11-01,train,3.9
+Lady Welligton School,2005-12-01,train,2.95
+Lady Welligton School,2006-01-01,train,3.45
+Lady Welligton School,2006-02-01,train,4.2
+Lady Welligton School,2006-03-01,train,4.5
+Lady Welligton School,2006-04-01,train,5.45
+Lady Welligton School,2006-05-01,train,5.5
+Lady Welligton School,2006-06-01,train,5.7
+Lady Welligton School,2006-07-01,train,5.9
+Lady Welligton School,2006-08-01,train,6.0
+Lady Welligton School,2006-09-01,train,6.05
+Lady Welligton School,2006-10-01,train,5.9
+Lady Welligton School,2006-11-01,train,4.1
+Lady Welligton School,2006-12-01,train,4.35
+Lady Welligton School,2007-01-01,train,3.8
+Lady Welligton School,2007-02-01,train,3.95
+Lady Welligton School,2007-03-01,train,4.1
+Lady Welligton School,2007-04-01,train,5.2
+Lady Welligton School,2007-05-01,train,5.35
+Lady Welligton School,2007-06-01,train,4.95
+Lady Welligton School,2007-07-01,train,5.0
+Lady Welligton School,2007-08-01,train,4.8
+Lady Welligton School,2007-09-01,train,4.25
+Lady Welligton School,2007-10-01,train,4.3
+Lady Welligton School,2007-11-01,train,3.61
+Lady Welligton School,2007-12-01,train,3.68
+Lady Welligton School,2008-01-01,train,3.45
+Lady Welligton School,2008-02-01,train,3.42
+Lady Welligton School,2008-03-01,train,4.4
+Lady Welligton School,2008-04-01,train,4.5
+Lady Welligton School,2008-05-01,train,4.8
+Lady Welligton School,2008-06-01,train,4.79
+Lady Welligton School,2008-07-01,train,5.03
+Lady Welligton School,2008-08-01,train,5.37
+Lady Welligton School,2008-09-01,train,5.41
+Lady Welligton School,2008-10-01,train,5.57
+Lady Welligton School,2008-11-01,train,4.9
+Lady Welligton School,2008-12-01,train,3.55
+Lady Welligton School,2009-01-01,train,2.51
+Lady Welligton School,2009-02-01,train,3.9
+Lady Welligton School,2009-03-01,train,4.37
+Lady Welligton School,2009-04-01,train,5.34
+Lady Welligton School,2009-05-01,train,5.51
+Lady Welligton School,2009-06-01,train,5.77
+Lady Welligton School,2009-07-01,train,5.15
+Lady Welligton School,2009-08-01,train,5.6
+Lady Welligton School,2009-09-01,train,5.61
+Lady Welligton School,2009-10-01,train,5.7
+Lady Welligton School,2009-11-01,train,5.33
+Lady Welligton School,2009-12-01,train,4.35
+Lady Welligton School,2010-01-01,train,5.38
+Lady Welligton School,2010-02-01,train,5.03
+Lady Welligton School,2011-03-01,tune,4.56
+Lady Welligton School,2011-04-01,tune,5.0
+Lady Welligton School,2011-05-01,tune,5.35
+Lady Welligton School,2011-06-01,tune,6.01
+Lady Welligton School,2011-07-01,tune,5.62
+Lady Welligton School,2011-08-01,tune,5.4
+Lady Welligton School,2011-09-01,tune,5.24
+Lady Welligton School,2011-10-01,tune,4.25
+Lady Welligton School,2011-11-01,tune,3.79
+Lady Welligton School,2011-12-01,tune,3.11
+Lady Welligton School,2012-01-01,tune,3.15
+Lady Welligton School,2012-02-01,tune,3.89
+Lady Welligton School,2012-03-01,tune,4.02
+Lady Welligton School,2012-04-01,tune,4.45
+Lady Welligton School,2012-05-01,tune,5.12
+Lady Welligton School,2012-06-01,tune,5.21
+Lady Welligton School,2012-07-01,tune,4.89
+Lady Welligton School,2013-08-01,cal,5.55
+Lady Welligton School,2013-09-01,cal,5.65
+Lady Welligton School,2013-10-01,cal,5.25
+Lady Welligton School,2013-11-01,cal,4.75
+Lady Welligton School,2013-12-01,cal,4.35
+Lady Welligton School,2014-01-01,cal,4.81
+Lady Welligton School,2014-02-01,cal,5.65
+Lady Welligton School,2014-03-01,cal,5.87
+Lady Welligton School,2014-04-01,cal,5.75
+Lady Welligton School,2014-05-01,cal,5.15
+Lady Welligton School,2014-06-01,cal,5.21
+Lady Welligton School,2014-07-01,cal,6.05
+Lady Welligton School,2014-08-01,cal,6.25
+Lady Welligton School,2014-09-01,cal,6.09
+Lady Welligton School,2014-10-01,cal,5.9
+Lady Welligton School,2014-11-01,cal,4.88
+Lady Welligton School,2015-12-01,test,2.48
+Lady Welligton School,2016-01-01,test,3.85
+Lady Welligton School,2016-02-01,test,3.52
+Lady Welligton School,2016-03-01,test,4.2
+Lady Welligton School,2016-04-01,test,5.6
+Lady Welligton School,2016-05-01,test,5.65
+Lady Welligton School,2016-06-01,test,5.22
+Lady Welligton School,2016-07-01,test,4.98
+Lady Welligton School,2016-08-01,test,4.79
+Lady Welligton School,2016-09-01,test,5.1
+Lady Welligton School,2016-10-01,test,4.64
+Lady Welligton School,2016-11-01,test,4.77
+Lady Welligton School,2016-12-01,test,4.94
+Lady Welligton School,2017-01-01,test,4.97
+Lady Welligton School,2017-02-01,test,5.0
+Lady Welligton School,2017-03-01,test,5.38
+Lady Welligton School,2017-04-01,test,5.68
+Lady Welligton School,2017-05-01,test,6.1
+Lady Welligton School,2017-06-01,test,6.25
+Lady Welligton School,2017-07-01,test,6.47
+Lady Welligton School,2017-08-01,test,7.23
+Lady Welligton School,2017-09-01,test,6.51
+Lady Welligton School,2017-10-01,test,6.59
+Lady Welligton School,2017-11-01,test,5.0
+Lady Welligton School,2017-12-01,test,4.41
+Lady Welligton School,2018-01-01,test,5.33
+Lady Welligton School,2018-02-01,test,5.41
+Lady Welligton School,2018-03-01,test,5.71
+Lady Welligton School,2018-04-01,test,6.31
+Lady Welligton School,2018-05-01,test,6.46
+Lady Welligton School,2018-06-01,test,6.73
+Lady Welligton School,2018-07-01,test,7.07
+Lady Welligton School,2018-08-01,test,7.21
+Lady Welligton School,2018-09-01,test,7.38
+Lady Welligton School,2018-10-01,test,7.17
+Lady Welligton School,2018-11-01,test,7.3
+Lady Welligton School,2018-12-01,test,7.19
+Lady Welligton School,2019-01-01,test,7.07
+Lady Welligton School,2019-02-01,test,7.35
+Lady Welligton School,2019-03-01,test,7.33
+Lady Welligton School,2019-04-01,test,7.34
+Lady Welligton School,2019-05-01,test,7.51
+Lady Welligton School,2019-06-01,test,7.71
+Lady Welligton School,2019-07-01,test,7.87
+Lady Welligton School,2019-08-01,test,7.84
+Lady Welligton School,2019-09-01,test,8.3
+Lady Welligton School,2019-10-01,test,7.82
+Mylapore,1981-01-01,train,1.75
+Mylapore,1981-02-01,train,2.01
+Mylapore,1981-03-01,train,2.43
+Mylapore,1981-04-01,train,2.9
+Mylapore,1981-05-01,train,2.9
+Mylapore,1981-06-01,train,3.18
+Mylapore,1981-07-01,train,3.4
+Mylapore,1981-08-01,train,3.42
+Mylapore,1981-09-01,train,3.52
+Mylapore,1981-10-01,train,3.39
+Mylapore,1981-11-01,train,3.1
+Mylapore,1981-12-01,train,2.65
+Mylapore,1982-01-01,train,2.54
+Mylapore,1982-02-01,train,2.61
+Mylapore,1982-03-01,train,2.74
+Mylapore,1982-04-01,train,3.21
+Mylapore,1982-05-01,train,3.39
+Mylapore,1982-06-01,train,3.71
+Mylapore,1982-07-01,train,4.1
+Mylapore,1982-08-01,train,4.1
+Mylapore,1982-09-01,train,4.49
+Mylapore,1982-10-01,train,4.78
+Mylapore,1982-11-01,train,4.45
+Mylapore,1982-12-01,train,4.95
+Mylapore,1983-01-01,train,4.31
+Mylapore,1983-02-01,train,5.22
+Mylapore,1983-03-01,train,5.05
+Mylapore,1983-04-01,train,5.3
+Mylapore,1983-05-01,train,5.75
+Mylapore,1983-06-01,train,5.8
+Mylapore,1983-07-01,train,5.8
+Mylapore,1983-08-01,train,5.8
+Mylapore,1983-09-01,train,5.22
+Mylapore,1983-10-01,train,5.25
+Mylapore,1983-11-01,train,5.75
+Mylapore,1983-12-01,train,4.33
+Mylapore,1984-01-01,train,3.27
+Mylapore,1984-02-01,train,3.85
+Mylapore,1984-03-01,train,2.4
+Mylapore,1984-04-01,train,2.72
+Mylapore,1984-05-01,train,3.05
+Mylapore,1984-06-01,train,3.51
+Mylapore,1984-07-01,train,3.75
+Mylapore,1984-08-01,train,3.65
+Mylapore,1984-09-01,train,4.5
+Mylapore,1984-10-01,train,3.6
+Mylapore,1984-11-01,train,3.64
+Mylapore,1984-12-01,train,2.3
+Mylapore,1985-01-01,train,2.15
+Mylapore,1985-02-01,train,2.35
+Mylapore,1985-03-01,train,2.65
+Mylapore,1985-04-01,train,3.05
+Mylapore,1985-05-01,train,3.43
+Mylapore,1985-06-01,train,3.81
+Mylapore,1985-07-01,train,3.88
+Mylapore,1985-08-01,train,4.45
+Mylapore,1985-09-01,train,5.03
+Mylapore,1985-10-01,train,4.3
+Mylapore,1985-11-01,train,4.48
+Mylapore,1985-12-01,train,3.99
+Mylapore,1986-01-01,train,2.23
+Mylapore,1986-02-01,train,2.3
+Mylapore,1986-03-01,train,2.62
+Mylapore,1986-04-01,train,2.64
+Mylapore,1986-05-01,train,3.03
+Mylapore,1986-06-01,train,3.3
+Mylapore,1986-07-01,train,3.58
+Mylapore,1986-08-01,train,4.25
+Mylapore,1986-09-01,train,4.3
+Mylapore,1986-10-01,train,3.9
+Mylapore,1986-11-01,train,3.46
+Mylapore,1986-12-01,train,3.05
+Mylapore,1987-01-01,train,3.05
+Mylapore,1987-02-01,train,3.45
+Mylapore,1987-03-01,train,3.75
+Mylapore,1987-04-01,train,4.12
+Mylapore,1987-05-01,train,4.46
+Mylapore,1987-06-01,train,4.55
+Mylapore,1987-07-01,train,4.7
+Mylapore,1987-08-01,train,4.4
+Mylapore,1987-09-01,train,4.8
+Mylapore,1987-10-01,train,5.26
+Mylapore,1987-11-01,train,4.95
+Mylapore,1987-12-01,train,4.55
+Mylapore,1988-01-01,train,3.77
+Mylapore,1988-02-01,train,3.2
+Mylapore,1988-03-01,train,4.6
+Mylapore,1988-04-01,train,4.65
+Mylapore,1988-05-01,train,4.95
+Mylapore,1988-06-01,train,5.45
+Mylapore,1988-07-01,train,5.35
+Mylapore,1988-08-01,train,5.13
+Mylapore,1988-09-01,train,5.08
+Mylapore,1988-10-01,train,4.95
+Mylapore,1988-11-01,train,4.75
+Mylapore,1988-12-01,train,3.99
+Mylapore,1989-01-01,train,3.97
+Mylapore,1989-02-01,train,4.15
+Mylapore,1989-03-01,train,4.4
+Mylapore,1989-04-01,train,4.65
+Mylapore,1989-05-01,train,4.83
+Mylapore,1989-06-01,train,5.28
+Mylapore,1989-07-01,train,5.32
+Mylapore,1989-08-01,train,5.23
+Mylapore,1989-09-01,train,5.35
+Mylapore,1989-10-01,train,5.33
+Mylapore,1989-11-01,train,5.1
+Mylapore,1989-12-01,train,4.05
+Mylapore,1990-01-01,train,4.02
+Mylapore,1990-02-01,train,4.2
+Mylapore,1990-03-01,train,4.47
+Mylapore,1990-04-01,train,4.79
+Mylapore,1990-05-01,train,4.9
+Mylapore,1990-06-01,train,4.4
+Mylapore,1990-07-01,train,4.6
+Mylapore,1990-08-01,train,5.2
+Mylapore,1990-09-01,train,5.25
+Mylapore,1990-10-01,train,5.55
+Mylapore,1990-11-01,train,2.85
+Mylapore,1990-12-01,train,2.95
+Mylapore,1991-01-01,train,3.25
+Mylapore,1991-02-01,train,3.6
+Mylapore,1991-03-01,train,3.75
+Mylapore,1991-04-01,train,4.55
+Mylapore,1991-05-01,train,4.6
+Mylapore,1991-06-01,train,4.5
+Mylapore,1991-07-01,train,4.55
+Mylapore,1991-08-01,train,4.5
+Mylapore,1991-09-01,train,4.65
+Mylapore,1991-10-01,train,5.35
+Mylapore,1991-11-01,train,4.55
+Mylapore,1991-12-01,train,3.6
+Mylapore,1992-01-01,train,3.75
+Mylapore,1992-02-01,train,3.95
+Mylapore,1992-03-01,train,4.25
+Mylapore,1992-04-01,train,4.65
+Mylapore,1992-05-01,train,4.7
+Mylapore,1992-06-01,train,4.65
+Mylapore,1992-07-01,train,4.8
+Mylapore,1992-08-01,train,5.0
+Mylapore,1992-09-01,train,5.4
+Mylapore,1992-10-01,train,3.9
+Mylapore,1992-11-01,train,4.8
+Mylapore,1992-12-01,train,3.95
+Mylapore,1993-01-01,train,4.65
+Mylapore,1993-02-01,train,4.7
+Mylapore,1993-03-01,train,5.05
+Mylapore,1993-04-01,train,5.45
+Mylapore,1993-05-01,train,5.65
+Mylapore,1993-06-01,train,5.15
+Mylapore,1993-07-01,train,5.25
+Mylapore,1993-08-01,train,5.35
+Mylapore,1993-09-01,train,5.3
+Mylapore,1993-10-01,train,5.4
+Mylapore,1993-11-01,train,3.05
+Mylapore,1993-12-01,train,3.95
+Mylapore,1994-01-01,train,4.05
+Mylapore,1994-02-01,train,4.25
+Mylapore,1994-03-01,train,4.45
+Mylapore,1994-04-01,train,4.5
+Mylapore,1994-05-01,train,5.75
+Mylapore,1994-06-01,train,5.05
+Mylapore,1994-07-01,train,5.45
+Mylapore,1994-08-01,train,5.3
+Mylapore,1994-09-01,train,4.9
+Mylapore,1994-10-01,train,5.25
+Mylapore,1994-11-01,train,3.35
+Mylapore,1994-12-01,train,3.05
+Mylapore,1995-01-01,train,2.8
+Mylapore,1995-02-01,train,2.7
+Mylapore,1995-03-01,train,3.05
+Mylapore,1995-04-01,train,3.45
+Mylapore,1995-05-01,train,3.8
+Mylapore,1995-06-01,train,3.7
+Mylapore,1995-07-01,train,3.85
+Mylapore,1995-08-01,train,3.6
+Mylapore,1995-09-01,train,2.95
+Mylapore,1995-10-01,train,3.55
+Mylapore,1995-11-01,train,2.85
+Mylapore,1995-12-01,train,2.9
+Mylapore,1996-01-01,train,3.1
+Mylapore,1996-02-01,train,3.4
+Mylapore,1996-03-01,train,3.65
+Mylapore,1996-04-01,train,3.85
+Mylapore,1996-05-01,train,4.1
+Mylapore,1996-06-01,train,4.55
+Mylapore,1996-07-01,train,2.55
+Mylapore,1996-08-01,train,3.15
+Mylapore,1996-09-01,train,3.4
+Mylapore,1996-10-01,train,3.0
+Mylapore,1996-11-01,train,1.95
+Mylapore,1996-12-01,train,1.8
+Mylapore,1997-01-01,train,2.05
+Mylapore,1997-02-01,train,2.35
+Mylapore,1997-03-01,train,2.7
+Mylapore,1997-04-01,train,2.75
+Mylapore,1997-05-01,train,3.05
+Mylapore,1997-06-01,train,3.95
+Mylapore,1997-07-01,train,4.25
+Mylapore,1997-08-01,train,4.45
+Mylapore,1997-09-01,train,4.45
+Mylapore,1997-10-01,train,4.6
+Mylapore,1997-11-01,train,2.65
+Mylapore,1997-12-01,train,1.4
+Mylapore,1998-01-01,train,1.8
+Mylapore,1998-02-01,train,2.15
+Mylapore,1998-03-01,train,2.35
+Mylapore,1998-04-01,train,2.9
+Mylapore,1998-05-01,train,3.1
+Mylapore,1998-06-01,train,3.3
+Mylapore,1998-07-01,train,3.45
+Mylapore,1998-08-01,train,3.65
+Mylapore,1998-09-01,train,3.9
+Mylapore,1998-10-01,train,3.45
+Mylapore,1998-11-01,train,2.45
+Mylapore,1998-12-01,train,2.1
+Mylapore,1999-01-01,train,2.25
+Mylapore,1999-02-01,train,2.35
+Mylapore,1999-03-01,train,2.95
+Mylapore,1999-04-01,train,3.15
+Mylapore,1999-05-01,train,3.3
+Mylapore,1999-06-01,train,3.35
+Mylapore,1999-07-01,train,3.4
+Mylapore,1999-08-01,train,3.55
+Mylapore,1999-09-01,train,3.55
+Mylapore,1999-10-01,train,2.25
+Mylapore,1999-11-01,train,2.25
+Mylapore,1999-12-01,train,2.35
+Mylapore,2000-01-01,train,2.5
+Mylapore,2000-02-01,train,3.15
+Mylapore,2000-03-01,train,2.85
+Mylapore,2000-04-01,train,3.3
+Mylapore,2000-05-01,train,3.75
+Mylapore,2000-06-01,train,4.2
+Mylapore,2000-07-01,train,4.25
+Mylapore,2000-08-01,train,4.4
+Mylapore,2000-09-01,train,3.8
+Mylapore,2000-10-01,train,3.95
+Mylapore,2000-11-01,train,3.95
+Mylapore,2000-12-01,train,3.8
+Mylapore,2001-01-01,train,3.95
+Mylapore,2001-02-01,train,4.3
+Mylapore,2001-03-01,train,4.8
+Mylapore,2001-04-01,train,5.05
+Mylapore,2001-05-01,train,5.1
+Mylapore,2001-06-01,train,5.1
+Mylapore,2001-07-01,train,5.35
+Mylapore,2001-08-01,train,5.2
+Mylapore,2001-09-01,train,3.9
+Mylapore,2001-10-01,train,3.85
+Mylapore,2001-11-01,train,3.85
+Mylapore,2001-12-01,train,3.9
+Mylapore,2002-01-01,train,3.55
+Mylapore,2002-02-01,train,3.65
+Mylapore,2002-03-01,train,3.8
+Mylapore,2002-04-01,train,4.05
+Mylapore,2002-05-01,train,4.15
+Mylapore,2002-06-01,train,4.4
+Mylapore,2002-07-01,train,5.05
+Mylapore,2002-08-01,train,5.15
+Mylapore,2002-09-01,train,4.45
+Mylapore,2002-10-01,train,2.15
+Mylapore,2002-11-01,train,2.15
+Mylapore,2002-12-01,train,2.95
+Mylapore,2003-01-01,train,3.5
+Mylapore,2003-02-01,train,3.75
+Mylapore,2003-03-01,train,4.35
+Mylapore,2003-04-01,train,5.0
+Mylapore,2003-05-01,train,5.3
+Mylapore,2003-06-01,train,5.45
+Mylapore,2003-07-01,train,4.6
+Mylapore,2003-08-01,train,5.2
+Mylapore,2003-09-01,train,4.75
+Mylapore,2003-10-01,train,4.55
+Mylapore,2003-11-01,train,4.55
+Mylapore,2003-12-01,train,4.65
+Mylapore,2004-01-01,train,4.65
+Mylapore,2004-02-01,train,5.25
+Mylapore,2004-03-01,train,5.3
+Mylapore,2004-04-01,train,5.3
+Mylapore,2004-05-01,train,5.2
+Mylapore,2004-06-01,train,4.95
+Mylapore,2004-07-01,train,5.1
+Mylapore,2004-08-01,train,5.15
+Mylapore,2004-09-01,train,5.45
+Mylapore,2004-10-01,train,4.4
+Mylapore,2004-11-01,train,3.85
+Mylapore,2004-12-01,train,3.75
+Mylapore,2005-01-01,train,3.9
+Mylapore,2005-02-01,train,4.55
+Mylapore,2005-03-01,train,5.2
+Mylapore,2005-04-01,train,4.9
+Mylapore,2005-05-01,train,4.95
+Mylapore,2005-06-01,train,5.6
+Mylapore,2005-07-01,train,5.65
+Mylapore,2005-08-01,train,4.95
+Mylapore,2005-09-01,train,5.55
+Mylapore,2005-10-01,train,4.3
+Mylapore,2005-11-01,train,2.25
+Mylapore,2005-12-01,train,1.7
+Mylapore,2006-01-01,train,2.3
+Mylapore,2006-02-01,train,3.2
+Mylapore,2006-03-01,train,3.4
+Mylapore,2006-04-01,train,3.45
+Mylapore,2006-05-01,train,3.7
+Mylapore,2006-06-01,train,3.75
+Mylapore,2006-07-01,train,3.8
+Mylapore,2006-08-01,train,3.7
+Mylapore,2006-09-01,train,3.8
+Mylapore,2006-10-01,train,3.4
+Mylapore,2006-11-01,train,1.8
+Mylapore,2006-12-01,train,2.3
+Mylapore,2007-01-01,train,2.15
+Mylapore,2007-02-01,train,2.35
+Mylapore,2007-03-01,train,2.45
+Mylapore,2007-04-01,train,2.65
+Mylapore,2007-05-01,train,2.95
+Mylapore,2007-06-01,train,2.7
+Mylapore,2007-07-01,train,2.75
+Mylapore,2007-08-01,train,2.5
+Mylapore,2007-09-01,train,2.0
+Mylapore,2007-10-01,train,1.85
+Mylapore,2008-11-01,tune,1.89
+Mylapore,2008-12-01,tune,1.25
+Mylapore,2009-01-01,tune,1.91
+Mylapore,2009-02-01,tune,1.96
+Mylapore,2009-03-01,tune,2.16
+Mylapore,2009-04-01,tune,2.47
+Mylapore,2009-05-01,tune,2.62
+Mylapore,2009-06-01,tune,2.88
+Mylapore,2009-07-01,tune,2.86
+Mylapore,2009-08-01,tune,2.84
+Mylapore,2009-09-01,tune,2.87
+Mylapore,2009-10-01,tune,3.08
+Mylapore,2009-11-01,tune,1.51
+Mylapore,2009-12-01,tune,1.46
+Mylapore,2010-01-01,tune,1.72
+Mylapore,2010-02-01,tune,2.28
+Mylapore,2010-03-01,tune,2.37
+Mylapore,2010-04-01,tune,2.48
+Mylapore,2010-05-01,tune,2.78
+Mylapore,2010-06-01,tune,2.47
+Mylapore,2010-07-01,tune,2.34
+Mylapore,2010-08-01,tune,2.24
+Mylapore,2010-09-01,tune,2.07
+Mylapore,2010-10-01,tune,1.72
+Mylapore,2011-11-01,cal,1.3
+Mylapore,2011-12-01,cal,1.46
+Mylapore,2012-01-01,cal,1.3
+Mylapore,2012-02-01,cal,1.94
+Mylapore,2012-03-01,cal,2.28
+Mylapore,2012-04-01,cal,2.39
+Mylapore,2012-05-01,cal,2.47
+Mylapore,2012-06-01,cal,2.75
+Mylapore,2012-07-01,cal,2.85
+Mylapore,2012-08-01,cal,3.0
+Mylapore,2012-09-01,cal,3.15
+Mylapore,2012-10-01,cal,2.85
+Mylapore,2012-11-01,cal,1.75
+Mylapore,2012-12-01,cal,2.15
+Mylapore,2013-01-01,cal,2.45
+Mylapore,2013-02-01,cal,2.98
+Mylapore,2013-03-01,cal,2.95
+Mylapore,2013-04-01,cal,3.15
+Mylapore,2013-05-01,cal,3.35
+Mylapore,2013-06-01,cal,3.55
+Mylapore,2013-07-01,cal,3.75
+Mylapore,2013-08-01,cal,3.55
+Mylapore,2013-09-01,cal,3.35
+Mylapore,2014-10-01,test,3.24
+Mylapore,2014-11-01,test,1.9
+Mylapore,2014-12-01,test,1.85
+Mylapore,2015-01-01,test,1.85
+Mylapore,2015-02-01,test,2.15
+Mylapore,2015-03-01,test,2.26
+Mylapore,2015-04-01,test,2.45
+Mylapore,2015-05-01,test,2.95
+Mylapore,2015-06-01,test,3.45
+Mylapore,2015-07-01,test,3.45
+Mylapore,2015-08-01,test,3.35
+Mylapore,2015-09-01,test,3.19
+Mylapore,2015-10-01,test,3.7
+Mylapore,2015-11-01,test,3.5
+Mylapore,2015-12-01,test,1.0
+Mylapore,2016-01-01,test,1.66
+Mylapore,2016-02-01,test,1.96
+Mylapore,2016-03-01,test,2.1
+Mylapore,2016-04-01,test,2.6
+Mylapore,2016-05-01,test,2.71
+Mylapore,2016-06-01,test,2.8
+Mylapore,2016-07-01,test,2.37
+Mylapore,2016-08-01,test,2.7
+Mylapore,2016-09-01,test,2.8
+Mylapore,2016-10-01,test,2.45
+Mylapore,2016-11-01,test,2.74
+Mylapore,2016-12-01,test,2.75
+Mylapore,2017-01-01,test,2.23
+Mylapore,2017-02-01,test,2.7
+Mylapore,2017-03-01,test,2.94
+Mylapore,2017-04-01,test,4.5
+Mylapore,2017-05-01,test,3.45
+Mylapore,2017-06-01,test,3.71
+Mylapore,2017-07-01,test,3.83
+Mylapore,2017-08-01,test,3.91
+Mylapore,2017-09-01,test,3.68
+Mylapore,2017-10-01,test,3.52
+Mylapore,2017-11-01,test,1.19
+Mylapore,2017-12-01,test,1.25
+Mylapore,2018-01-01,test,2.2
+Mylapore,2018-02-01,test,2.68
+Mylapore,2018-03-01,test,2.98
+Mylapore,2018-04-01,test,3.21
+Mylapore,2018-05-01,test,3.35
+Mylapore,2018-06-01,test,3.86
+Mylapore,2018-07-01,test,3.63
+Mylapore,2018-08-01,test,3.78
+Mylapore,2018-09-01,test,3.75
+Mylapore,2018-10-01,test,3.59
+Mylapore,2018-11-01,test,3.54
+Mylapore,2018-12-01,test,3.38
+Mylapore,2019-01-01,test,3.49
+Mylapore,2019-02-01,test,4.06
+Mylapore,2019-03-01,test,4.26
+Mylapore,2019-04-01,test,4.37
+Mylapore,2019-05-01,test,4.43
+Mylapore,2019-06-01,test,4.88
+Mylapore,2019-07-01,test,4.94
+Mylapore,2019-08-01,test,3.94
+Mylapore,2019-09-01,test,4.13
+Mylapore,2019-10-01,test,3.69
+Nochikuppam,2011-09-01,train,2.84
+Nochikuppam,2011-10-01,train,2.88
+Nochikuppam,2011-11-01,train,2.01
+Nochikuppam,2011-12-01,train,1.64
+Nochikuppam,2012-01-01,train,1.54
+Nochikuppam,2012-02-01,train,2.24
+Nochikuppam,2012-03-01,train,2.46
+Nochikuppam,2012-04-01,train,3.0
+Nochikuppam,2012-05-01,train,3.39
+Nochikuppam,2012-06-01,train,3.77
+Nochikuppam,2012-07-01,train,3.12
+Nochikuppam,2012-08-01,train,3.17
+Nochikuppam,2012-09-01,train,3.27
+Nochikuppam,2012-10-01,train,2.67
+Nochikuppam,2012-11-01,train,2.07
+Nochikuppam,2012-12-01,train,2.22
+Nochikuppam,2013-01-01,train,2.51
+Nochikuppam,2013-02-01,train,2.72
+Nochikuppam,2013-03-01,train,2.97
+Nochikuppam,2013-04-01,train,3.17
+Nochikuppam,2013-05-01,train,3.27
+Nochikuppam,2013-06-01,train,3.47
+Nochikuppam,2013-07-01,train,3.32
+Nochikuppam,2013-08-01,train,3.07
+Nochikuppam,2013-09-01,train,2.81
+Nochikuppam,2013-10-01,train,2.62
+Nochikuppam,2013-11-01,train,2.48
+Nochikuppam,2013-12-01,train,1.82
+Nochikuppam,2014-01-01,train,1.77
+Nochikuppam,2014-02-01,train,3.27
+Nochikuppam,2014-03-01,train,3.42
+Nochikuppam,2014-04-01,train,3.3
+Nochikuppam,2014-05-01,train,3.57
+Nochikuppam,2014-06-01,train,3.65
+Nochikuppam,2014-07-01,train,3.82
+Nochikuppam,2014-08-01,train,3.93
+Nochikuppam,2014-09-01,train,3.87
+Nochikuppam,2014-10-01,train,3.67
+Nochikuppam,2014-11-01,train,1.97
+Nochikuppam,2014-12-01,train,2.02
+Nochikuppam,2015-01-01,train,2.17
+Nochikuppam,2015-02-01,train,2.57
+Nochikuppam,2015-03-01,train,2.85
+Nochikuppam,2015-04-01,train,2.87
+Nochikuppam,2015-05-01,train,3.47
+Nochikuppam,2015-06-01,train,3.32
+Nochikuppam,2015-07-01,train,3.47
+Nochikuppam,2015-08-01,train,3.35
+Nochikuppam,2015-09-01,train,3.27
+Nochikuppam,2015-10-01,train,3.67
+Nochikuppam,2015-11-01,train,2.97
+Nochikuppam,2015-12-01,train,1.57
+Nochikuppam,2016-01-01,train,1.72
+Nochikuppam,2016-02-01,train,2.19
+Nochikuppam,2016-03-01,train,2.56
+Nochikuppam,2016-04-01,train,2.87
+Nochikuppam,2016-05-01,train,3.14
+Nochikuppam,2016-06-01,train,2.4
+Nochikuppam,2016-07-01,train,2.49
+Nochikuppam,2016-08-01,train,2.71
+Nochikuppam,2016-09-01,train,2.71
+Nochikuppam,2016-10-01,train,2.22
+Nochikuppam,2016-11-01,train,2.52
+Nochikuppam,2016-12-01,train,2.57
+Nochikuppam,2017-01-01,train,2.39
+Nochikuppam,2019-06-01,test,4.09
+Nochikuppam,2019-07-01,test,4.23
+Nochikuppam,2019-08-01,test,3.36
+Nochikuppam,2019-09-01,test,3.54
+Nochikuppam,2019-10-01,test,3.33
+Perambur,2011-10-01,train,7.17
+Perambur,2011-11-01,train,6.68
+Perambur,2011-12-01,train,3.61
+Perambur,2012-01-01,train,3.49
+Perambur,2012-02-01,train,3.96
+Perambur,2012-03-01,train,4.6
+Perambur,2012-04-01,train,5.2
+Perambur,2012-05-01,train,6.17
+Perambur,2012-06-01,train,7.01
+Perambur,2012-07-01,train,7.39
+Perambur,2012-08-01,train,7.89
+Perambur,2012-09-01,train,8.0
+Perambur,2012-10-01,train,8.25
+Perambur,2012-11-01,train,7.05
+Perambur,2012-12-01,train,7.51
+Perambur,2013-01-01,train,7.8
+Perambur,2013-02-01,train,7.65
+Perambur,2013-03-01,train,7.39
+Perambur,2013-04-01,train,7.75
+Perambur,2013-05-01,train,7.85
+Perambur,2013-06-01,train,8.95
+Perambur,2013-07-01,train,-0.35
+Perambur,2013-11-01,train,6.45
+Perambur,2013-12-01,train,6.17
+Perambur,2014-03-01,train,6.17
+Perambur,2016-01-01,train,10.93
+Perambur,2016-02-01,train,10.95
+Perambur,2016-03-01,train,11.61
+Perambur,2016-04-01,train,11.05
+Perambur,2016-06-01,train,10.37
+Perambur,2016-07-01,train,11.85
+Perambur,2016-08-01,train,11.87
+Perambur,2016-09-01,train,11.23
+Perambur,2016-10-01,train,12.29
+Perambur,2016-11-01,train,12.33
+Perambur,2016-12-01,train,11.68
+Perambur,2017-01-01,train,11.72
+Perambur,2019-06-01,test,15.55
+Perambur,2019-07-01,test,16.01
+Perambur,2019-08-01,test,15.85
+Perambur,2019-09-01,test,15.82
+Perambur,2019-10-01,test,15.75
+Rayapuram,2009-01-01,train,3.6
+Rayapuram,2009-02-01,train,3.91
+Rayapuram,2009-03-01,train,4.26
+Rayapuram,2009-04-01,train,4.72
+Rayapuram,2009-05-01,train,4.87
+Rayapuram,2009-06-01,train,5.06
+Rayapuram,2009-07-01,train,5.53
+Rayapuram,2009-08-01,train,5.48
+Rayapuram,2009-09-01,train,5.63
+Rayapuram,2009-10-01,train,5.7
+Rayapuram,2009-11-01,train,4.7
+Rayapuram,2009-12-01,train,4.77
+Rayapuram,2010-01-01,train,5.26
+Rayapuram,2010-02-01,train,4.82
+Rayapuram,2010-03-01,train,5.37
+Rayapuram,2010-04-01,train,5.53
+Rayapuram,2010-05-01,train,5.61
+Rayapuram,2010-06-01,train,5.62
+Rayapuram,2010-07-01,train,5.55
+Rayapuram,2010-08-01,train,5.47
+Rayapuram,2010-09-01,train,5.09
+Rayapuram,2010-10-01,train,5.41
+Rayapuram,2010-11-01,train,4.76
+Rayapuram,2010-12-01,train,3.64
+Rayapuram,2011-01-01,train,3.99
+Rayapuram,2011-02-01,train,4.47
+Rayapuram,2011-03-01,train,4.54
+Rayapuram,2011-04-01,train,5.25
+Rayapuram,2011-05-01,train,5.67
+Rayapuram,2011-06-01,train,6.22
+Rayapuram,2011-07-01,train,5.71
+Rayapuram,2011-08-01,train,5.6
+Rayapuram,2011-09-01,train,5.7
+Rayapuram,2011-10-01,train,5.3
+Rayapuram,2011-11-01,train,5.19
+Rayapuram,2011-12-01,train,3.72
+Rayapuram,2012-01-01,train,4.08
+Rayapuram,2012-02-01,train,4.81
+Rayapuram,2012-03-01,train,5.49
+Rayapuram,2012-04-01,train,5.5
+Rayapuram,2012-05-01,train,5.65
+Rayapuram,2012-06-01,train,5.67
+Rayapuram,2012-07-01,train,6.17
+Rayapuram,2012-08-01,train,6.38
+Rayapuram,2012-09-01,train,6.35
+Rayapuram,2012-10-01,train,6.05
+Rayapuram,2012-11-01,train,5.55
+Rayapuram,2012-12-01,train,5.72
+Rayapuram,2013-01-01,train,6.55
+Rayapuram,2013-02-01,train,6.25
+Rayapuram,2013-03-01,train,5.81
+Rayapuram,2013-04-01,train,6.0
+Rayapuram,2013-05-01,train,6.25
+Rayapuram,2013-06-01,train,6.45
+Rayapuram,2013-07-01,train,7.15
+Rayapuram,2013-08-01,train,6.65
+Rayapuram,2013-09-01,train,6.85
+Rayapuram,2013-10-01,train,6.55
+Rayapuram,2013-11-01,train,6.55
+Rayapuram,2013-12-01,train,6.34
+Rayapuram,2014-01-01,train,6.85
+Rayapuram,2014-02-01,train,6.65
+Rayapuram,2014-03-01,train,7.11
+Rayapuram,2014-04-01,train,6.95
+Rayapuram,2015-11-01,train,7.55
+Rayapuram,2015-12-01,train,3.05
+Rayapuram,2016-01-01,train,3.62
+Rayapuram,2016-02-01,train,3.86
+Rayapuram,2016-03-01,train,4.17
+Rayapuram,2019-01-01,test,6.71
+Rayapuram,2019-02-01,test,6.8
+Rayapuram,2019-03-01,test,6.91
+Rayapuram,2019-04-01,test,7.26
+Rayapuram,2019-05-01,test,7.77
+Rayapuram,2019-06-01,test,7.43
+Rayapuram,2019-07-01,test,7.69
+Rayapuram,2019-08-01,test,7.33
+Rayapuram,2019-10-01,test,7.67
+Saidapet_1,1981-01-01,train,1.15
+Saidapet_1,1981-02-01,train,1.25
+Saidapet_1,1981-03-01,train,1.62
+Saidapet_1,1981-04-01,train,2.4
+Saidapet_1,1981-05-01,train,3.05
+Saidapet_1,1981-06-01,train,3.45
+Saidapet_1,1981-07-01,train,3.85
+Saidapet_1,1981-08-01,train,3.15
+Saidapet_1,1981-09-01,train,3.15
+Saidapet_1,1981-10-01,train,2.25
+Saidapet_1,1981-11-01,train,1.0
+Saidapet_1,1981-12-01,train,1.12
+Saidapet_1,1982-01-01,train,1.6
+Saidapet_1,1982-02-01,train,1.64
+Saidapet_1,1982-03-01,train,1.68
+Saidapet_1,1982-04-01,train,1.72
+Saidapet_1,1982-05-01,train,1.74
+Saidapet_1,1982-06-01,train,3.95
+Saidapet_1,1982-07-01,train,4.33
+Saidapet_1,1982-08-01,train,3.68
+Saidapet_1,1982-09-01,train,3.04
+Saidapet_1,1982-10-01,train,3.65
+Saidapet_1,1982-11-01,train,2.95
+Saidapet_1,1982-12-01,train,0.52
+Saidapet_1,1983-01-01,train,3.6
+Saidapet_1,1983-02-01,train,4.37
+Saidapet_1,1983-03-01,train,5.04
+Saidapet_1,1983-04-01,train,6.15
+Saidapet_1,1983-05-01,train,6.45
+Saidapet_1,1983-06-01,train,7.21
+Saidapet_1,1983-07-01,train,7.21
+Saidapet_1,1983-08-01,train,7.25
+Saidapet_1,1983-09-01,train,6.64
+Saidapet_1,1983-10-01,train,4.8
+Saidapet_1,1983-11-01,train,1.48
+Saidapet_1,1983-12-01,train,1.9
+Saidapet_1,1984-01-01,train,1.2
+Saidapet_1,1984-02-01,train,1.6
+Saidapet_1,1984-03-01,train,1.33
+Saidapet_1,1984-04-01,train,2.02
+Saidapet_1,1984-05-01,train,2.47
+Saidapet_1,1984-06-01,train,3.11
+Saidapet_1,1984-07-01,train,3.46
+Saidapet_1,1984-08-01,train,2.34
+Saidapet_1,1984-09-01,train,3.16
+Saidapet_1,1984-10-01,train,1.23
+Saidapet_1,1984-11-01,train,2.73
+Saidapet_1,1984-12-01,train,1.39
+Saidapet_1,1985-01-01,train,0.84
+Saidapet_1,1985-02-01,train,1.52
+Saidapet_1,1985-03-01,train,1.93
+Saidapet_1,1985-04-01,train,2.4
+Saidapet_1,1985-05-01,train,2.91
+Saidapet_1,1985-06-01,train,3.34
+Saidapet_1,1985-07-01,train,3.42
+Saidapet_1,1985-08-01,train,2.9
+Saidapet_1,1985-09-01,train,3.03
+Saidapet_1,1985-10-01,train,1.78
+Saidapet_1,1985-11-01,train,1.24
+Saidapet_1,1985-12-01,train,0.94
+Saidapet_1,1986-01-01,train,1.22
+Saidapet_1,1986-02-01,train,1.06
+Saidapet_1,1986-03-01,train,1.4
+Saidapet_1,1986-04-01,train,2.01
+Saidapet_1,1986-05-01,train,2.55
+Saidapet_1,1986-06-01,train,2.96
+Saidapet_1,1986-07-01,train,3.45
+Saidapet_1,1986-08-01,train,3.55
+Saidapet_1,1986-09-01,train,3.93
+Saidapet_1,1986-10-01,train,3.8
+Saidapet_1,1986-11-01,train,0.6
+Saidapet_1,1986-12-01,train,1.0
+Saidapet_1,1987-01-01,train,1.65
+Saidapet_1,1987-02-01,train,2.05
+Saidapet_1,1987-03-01,train,2.35
+Saidapet_1,1987-04-01,train,3.36
+Saidapet_1,1987-05-01,train,3.7
+Saidapet_1,1987-06-01,train,4.45
+Saidapet_1,1987-07-01,train,5.05
+Saidapet_1,1987-08-01,train,4.95
+Saidapet_1,1987-09-01,train,5.5
+Saidapet_1,1987-10-01,train,6.08
+Saidapet_1,1987-11-01,train,3.85
+Saidapet_1,1987-12-01,train,2.42
+Saidapet_1,1988-01-01,train,1.5
+Saidapet_1,1988-02-01,train,2.4
+Saidapet_1,1988-03-01,train,3.3
+Saidapet_1,1988-04-01,train,3.9
+Saidapet_1,1988-05-01,train,4.75
+Saidapet_1,1988-06-01,train,5.44
+Saidapet_1,1988-07-01,train,5.15
+Saidapet_1,1988-08-01,train,5.38
+Saidapet_1,1988-09-01,train,2.72
+Saidapet_1,1988-10-01,train,2.24
+Saidapet_1,1988-11-01,train,2.9
+Saidapet_1,1988-12-01,train,1.56
+Saidapet_1,1989-01-01,train,1.95
+Saidapet_1,1989-02-01,train,2.64
+Saidapet_1,1989-03-01,train,3.31
+Saidapet_1,1989-04-01,train,3.65
+Saidapet_1,1989-05-01,train,4.65
+Saidapet_1,1989-06-01,train,5.32
+Saidapet_1,1989-07-01,train,5.38
+Saidapet_1,1989-08-01,train,4.7
+Saidapet_1,1989-09-01,train,5.3
+Saidapet_1,1989-10-01,train,5.15
+Saidapet_1,1989-11-01,train,4.85
+Saidapet_1,1989-12-01,train,1.3
+Saidapet_1,1990-01-01,train,1.91
+Saidapet_1,1990-02-01,train,2.77
+Saidapet_1,1990-03-01,train,3.15
+Saidapet_1,1990-04-01,train,4.1
+Saidapet_1,1990-05-01,train,4.87
+Saidapet_1,1990-06-01,train,3.01
+Saidapet_1,1990-07-01,train,3.49
+Saidapet_1,1990-08-01,train,4.37
+Saidapet_1,1990-09-01,train,4.85
+Saidapet_1,1990-10-01,train,4.2
+Saidapet_1,1990-11-01,train,0.4
+Saidapet_1,1990-12-01,train,1.35
+Saidapet_1,1991-01-01,train,1.65
+Saidapet_1,1991-02-01,train,2.4
+Saidapet_1,1991-03-01,train,2.5
+Saidapet_1,1991-04-01,train,3.85
+Saidapet_1,1991-05-01,train,4.35
+Saidapet_1,1991-06-01,train,4.5
+Saidapet_1,1991-07-01,train,4.65
+Saidapet_1,1991-08-01,train,4.35
+Saidapet_1,1991-09-01,train,5.0
+Saidapet_1,1991-10-01,train,5.1
+Saidapet_1,1991-11-01,train,3.25
+Saidapet_1,1991-12-01,train,2.95
+Saidapet_1,1992-01-01,train,3.05
+Saidapet_1,1992-02-01,train,3.1
+Saidapet_1,1992-03-01,train,3.6
+Saidapet_1,1992-04-01,train,4.3
+Saidapet_1,1992-05-01,train,5.25
+Saidapet_1,1992-06-01,train,5.35
+Saidapet_1,1992-07-01,train,5.8
+Saidapet_1,1992-08-01,train,5.5
+Saidapet_1,1992-09-01,train,5.4
+Saidapet_1,1992-10-01,train,5.85
+Saidapet_1,1992-11-01,train,4.5
+Saidapet_1,1992-12-01,train,1.8
+Saidapet_1,1993-01-01,train,2.6
+Saidapet_1,1993-02-01,train,3.25
+Saidapet_1,1993-03-01,train,3.35
+Saidapet_1,1993-04-01,train,5.15
+Saidapet_1,1993-05-01,train,5.55
+Saidapet_1,1993-06-01,train,5.95
+Saidapet_1,1993-07-01,train,6.4
+Saidapet_1,1993-08-01,train,6.65
+Saidapet_1,1993-09-01,train,6.65
+Saidapet_1,1993-10-01,train,7.0
+Saidapet_1,1993-11-01,train,2.15
+Saidapet_1,1993-12-01,train,1.1
+Saidapet_1,1994-01-01,train,2.1
+Saidapet_1,1994-02-01,train,2.95
+Saidapet_1,1994-03-01,train,3.7
+Saidapet_1,1994-04-01,train,4.45
+Saidapet_1,1994-05-01,train,4.9
+Saidapet_1,1994-06-01,train,5.1
+Saidapet_1,1994-07-01,train,5.75
+Saidapet_1,1994-08-01,train,6.05
+Saidapet_1,1994-09-01,train,6.35
+Saidapet_1,1994-10-01,train,6.4
+Saidapet_1,1994-11-01,train,1.6
+Saidapet_1,1994-12-01,train,1.85
+Saidapet_1,1995-01-01,train,1.7
+Saidapet_1,1995-02-01,train,2.1
+Saidapet_1,1995-03-01,train,2.6
+Saidapet_1,1995-04-01,train,3.2
+Saidapet_1,1995-05-01,train,3.65
+Saidapet_1,1995-06-01,train,2.85
+Saidapet_1,1995-07-01,train,3.75
+Saidapet_1,1995-08-01,train,2.55
+Saidapet_1,1995-09-01,train,2.2
+Saidapet_1,1995-10-01,train,1.65
+Saidapet_1,1995-11-01,train,1.1
+Saidapet_1,1995-12-01,train,1.85
+Saidapet_1,1996-01-01,train,3.35
+Saidapet_1,1996-02-01,train,3.4
+Saidapet_1,1996-03-01,train,3.55
+Saidapet_1,1996-04-01,train,3.6
+Saidapet_1,1996-05-01,train,3.9
+Saidapet_1,1996-06-01,train,4.6
+Saidapet_1,1996-07-01,train,1.85
+Saidapet_1,1996-08-01,train,2.9
+Saidapet_1,1996-09-01,train,3.1
+Saidapet_1,1996-10-01,train,1.75
+Saidapet_1,1996-11-01,train,1.6
+Saidapet_1,1996-12-01,train,1.15
+Saidapet_1,1997-01-01,train,1.75
+Saidapet_1,1997-02-01,train,2.45
+Saidapet_1,1997-03-01,train,2.65
+Saidapet_1,1997-04-01,train,3.2
+Saidapet_1,1997-05-01,train,3.4
+Saidapet_1,1997-06-01,train,4.2
+Saidapet_1,1997-07-01,train,5.05
+Saidapet_1,1997-08-01,train,5.65
+Saidapet_1,1997-09-01,train,5.9
+Saidapet_1,1997-10-01,train,5.65
+Saidapet_1,1997-11-01,train,3.15
+Saidapet_1,1997-12-01,train,1.05
+Saidapet_1,1998-01-01,train,1.5
+Saidapet_1,1998-02-01,train,2.25
+Saidapet_1,1998-03-01,train,2.65
+Saidapet_1,1998-04-01,train,3.55
+Saidapet_1,1998-05-01,train,3.95
+Saidapet_1,1998-06-01,train,4.6
+Saidapet_1,1998-07-01,train,3.95
+Saidapet_1,1998-08-01,train,4.7
+Saidapet_1,1998-09-01,train,5.15
+Saidapet_1,1998-10-01,train,4.1
+Saidapet_1,1998-11-01,train,1.25
+Saidapet_1,1998-12-01,train,1.16
+Saidapet_1,1999-01-01,train,1.9
+Saidapet_1,1999-02-01,train,2.65
+Saidapet_1,1999-03-01,train,3.25
+Saidapet_1,1999-04-01,train,4.0
+Saidapet_1,1999-05-01,train,4.65
+Saidapet_1,1999-06-01,train,4.65
+Saidapet_1,1999-07-01,train,5.05
+Saidapet_1,1999-08-01,train,5.35
+Saidapet_1,1999-09-01,train,4.1
+Saidapet_1,1999-10-01,train,2.55
+Saidapet_1,1999-11-01,train,3.6
+Saidapet_1,1999-12-01,train,3.7
+Saidapet_1,2000-01-01,train,3.8
+Saidapet_1,2000-02-01,train,5.3
+Saidapet_1,2000-03-01,train,3.25
+Saidapet_1,2000-04-01,train,4.8
+Saidapet_1,2000-05-01,train,5.7
+Saidapet_1,2000-06-01,train,6.6
+Saidapet_1,2000-07-01,train,6.65
+Saidapet_1,2000-08-01,train,6.8
+Saidapet_1,2000-09-01,train,7.2
+Saidapet_1,2000-10-01,train,6.2
+Saidapet_1,2000-11-01,train,5.9
+Saidapet_1,2000-12-01,train,5.55
+Saidapet_1,2001-01-01,train,6.15
+Saidapet_1,2001-02-01,train,6.75
+Saidapet_1,2001-03-01,train,6.95
+Saidapet_1,2001-04-01,train,7.15
+Saidapet_1,2001-05-01,train,7.15
+Saidapet_1,2001-06-01,train,7.3
+Saidapet_1,2001-07-01,train,7.35
+Saidapet_1,2001-08-01,train,7.4
+Saidapet_1,2001-09-01,train,7.3
+Saidapet_1,2001-10-01,train,6.15
+Saidapet_1,2001-11-01,train,2.75
+Saidapet_1,2001-12-01,train,2.9
+Saidapet_1,2002-01-01,train,2.4
+Saidapet_1,2002-02-01,train,2.85
+Saidapet_1,2002-03-01,train,3.9
+Saidapet_1,2002-04-01,train,5.25
+Saidapet_1,2002-05-01,train,5.5
+Saidapet_1,2002-06-01,train,7.15
+Saidapet_1,2002-07-01,train,7.3
+Saidapet_1,2002-08-01,train,7.3
+Saidapet_1,2002-09-01,train,7.3
+Saidapet_1,2002-10-01,train,7.3
+Saidapet_1,2002-11-01,train,1.15
+Saidapet_1,2002-12-01,train,2.65
+Saidapet_1,2003-01-01,train,3.75
+Saidapet_1,2003-02-01,train,4.0
+Saidapet_1,2003-03-01,train,5.7
+Saidapet_1,2003-04-01,train,6.95
+Saidapet_1,2003-05-01,train,7.4
+Saidapet_1,2003-06-01,train,7.4
+Saidapet_1,2003-07-01,train,7.4
+Saidapet_1,2003-08-01,train,7.4
+Saidapet_1,2003-09-01,train,7.4
+Saidapet_1,2003-10-01,train,7.4
+Saidapet_1,2003-11-01,train,7.4
+Saidapet_1,2003-12-01,train,7.4
+Saidapet_1,2004-01-01,train,7.4
+Saidapet_1,2004-02-01,train,7.4
+Saidapet_1,2004-03-01,train,7.4
+Saidapet_1,2004-04-01,train,7.4
+Saidapet_1,2004-05-01,train,7.4
+Saidapet_1,2004-06-01,train,7.4
+Saidapet_1,2004-07-01,train,7.4
+Saidapet_1,2004-08-01,train,7.4
+Saidapet_1,2004-09-01,train,7.4
+Saidapet_1,2004-10-01,train,7.4
+Saidapet_1,2004-11-01,train,5.65
+Saidapet_1,2004-12-01,train,5.85
+Saidapet_1,2005-01-01,train,5.9
+Saidapet_1,2005-02-01,train,7.95
+Saidapet_1,2005-03-01,train,8.3
+Saidapet_1,2005-04-01,train,8.45
+Saidapet_1,2005-05-01,train,8.25
+Saidapet_1,2005-06-01,train,8.65
+Saidapet_1,2005-07-01,train,8.65
+Saidapet_1,2005-08-01,train,8.65
+Saidapet_1,2005-09-01,train,8.65
+Saidapet_1,2005-10-01,train,8.65
+Saidapet_1,2005-11-01,train,2.9
+Saidapet_1,2005-12-01,train,1.8
+Saidapet_1,2006-01-01,train,2.95
+Saidapet_1,2006-02-01,train,3.7
+Saidapet_1,2006-03-01,train,4.05
+Saidapet_1,2006-04-01,train,4.7
+Saidapet_1,2006-05-01,train,5.7
+Saidapet_1,2006-06-01,train,6.2
+Saidapet_1,2006-07-01,train,6.65
+Saidapet_1,2006-08-01,train,6.75
+Saidapet_1,2006-09-01,train,7.0
+Saidapet_1,2006-10-01,train,6.85
+Saidapet_1,2006-11-01,train,2.4
+Saidapet_1,2006-12-01,train,3.15
+Saidapet_1,2007-01-01,train,2.75
+Saidapet_1,2007-02-01,train,3.3
+Saidapet_1,2007-03-01,train,3.5
+Saidapet_1,2007-04-01,train,4.45
+Saidapet_1,2007-05-01,train,5.2
+Saidapet_1,2007-06-01,train,5.6
+Saidapet_1,2007-07-01,train,5.65
+Saidapet_1,2007-08-01,train,5.25
+Saidapet_1,2008-09-01,tune,5.65
+Saidapet_1,2008-10-01,tune,5.6
+Saidapet_1,2008-11-01,tune,5.12
+Saidapet_1,2008-12-01,tune,5.12
+Saidapet_1,2009-01-01,tune,2.6
+Saidapet_1,2009-02-01,tune,3.13
+Saidapet_1,2009-03-01,tune,4.04
+Saidapet_1,2009-04-01,tune,4.87
+Saidapet_1,2009-05-01,tune,5.0
+Saidapet_1,2009-06-01,tune,5.29
+Saidapet_1,2009-07-01,tune,6.76
+Saidapet_1,2009-08-01,tune,7.26
+Saidapet_1,2009-09-01,tune,7.24
+Saidapet_1,2009-10-01,tune,7.17
+Saidapet_1,2009-11-01,tune,3.91
+Saidapet_1,2009-12-01,tune,2.14
+Saidapet_1,2010-01-01,tune,2.26
+Saidapet_1,2010-02-01,tune,3.42
+Saidapet_1,2010-03-01,tune,3.47
+Saidapet_1,2010-04-01,tune,4.34
+Saidapet_1,2010-05-01,tune,5.87
+Saidapet_1,2010-06-01,tune,5.72
+Saidapet_1,2010-07-01,tune,5.87
+Saidapet_1,2010-08-01,tune,4.32
+Saidapet_1,2011-09-01,cal,5.9
+Saidapet_1,2011-10-01,cal,4.62
+Saidapet_1,2011-11-01,cal,3.3
+Saidapet_1,2011-12-01,cal,2.0
+Saidapet_1,2012-01-01,cal,1.73
+Saidapet_1,2012-02-01,cal,2.45
+Saidapet_1,2012-03-01,cal,3.97
+Saidapet_1,2012-04-01,cal,2.36
+Saidapet_1,2012-05-01,cal,5.05
+Saidapet_1,2012-06-01,cal,5.75
+Saidapet_1,2012-07-01,cal,3.27
+Saidapet_1,2012-08-01,cal,6.9
+Saidapet_1,2012-09-01,cal,3.4
+Saidapet_1,2012-10-01,cal,3.25
+Saidapet_1,2012-11-01,cal,2.15
+Saidapet_1,2012-12-01,cal,2.33
+Saidapet_1,2013-01-01,cal,2.45
+Saidapet_1,2013-02-01,cal,2.82
+Saidapet_1,2013-03-01,cal,2.73
+Saidapet_1,2013-04-01,cal,2.95
+Saidapet_1,2013-05-01,cal,3.55
+Saidapet_1,2013-06-01,cal,3.85
+Saidapet_1,2013-07-01,cal,-0.85
+Saidapet_1,2015-12-01,test,1.45
+Saidapet_1,2016-01-01,test,2.43
+Saidapet_1,2016-02-01,test,3.22
+Saidapet_1,2016-03-01,test,4.15
+Saidapet_1,2016-04-01,test,4.75
+Saidapet_1,2016-05-01,test,5.83
+Saidapet_1,2016-06-01,test,4.54
+Saidapet_1,2016-07-01,test,5.15
+Saidapet_1,2016-08-01,test,6.01
+Saidapet_1,2016-09-01,test,6.62
+Saidapet_1,2016-10-01,test,5.55
+Saidapet_1,2016-11-01,test,6.29
+Saidapet_1,2016-12-01,test,6.8
+Saidapet_1,2017-01-01,test,4.55
+Saidapet_1,2017-02-01,test,5.55
+Saidapet_1,2017-03-01,test,6.77
+Saidapet_1,2017-04-01,test,7.67
+Secretariat,1988-10-01,train,4.13
+Secretariat,1988-11-01,train,5.0
+Secretariat,1989-01-01,train,5.0
+Secretariat,1989-02-01,train,5.3
+Secretariat,1989-03-01,train,5.35
+Secretariat,1989-04-01,train,5.4
+Secretariat,1989-05-01,train,5.28
+Secretariat,1989-06-01,train,5.4
+Secretariat,1989-07-01,train,5.3
+Secretariat,1989-08-01,train,4.85
+Secretariat,1989-09-01,train,5.68
+Secretariat,1989-10-01,train,4.9
+Secretariat,1989-11-01,train,4.86
+Secretariat,1989-12-01,train,3.42
+Secretariat,1990-01-01,train,3.8
+Secretariat,1990-02-01,train,4.11
+Secretariat,1990-03-01,train,4.48
+Secretariat,1990-04-01,train,4.9
+Secretariat,1990-05-01,train,4.8
+Secretariat,1990-06-01,train,3.9
+Secretariat,1990-07-01,train,4.7
+Secretariat,1990-08-01,train,5.05
+Secretariat,1990-09-01,train,6.0
+Secretariat,1990-10-01,train,3.95
+Secretariat,1990-11-01,train,3.0
+Secretariat,1990-12-01,train,3.25
+Secretariat,1991-01-01,train,3.75
+Secretariat,1991-02-01,train,4.15
+Secretariat,1991-03-01,train,4.2
+Secretariat,1991-04-01,train,5.26
+Secretariat,1991-05-01,train,6.0
+Secretariat,1991-06-01,train,5.1
+Secretariat,1991-07-01,train,4.6
+Secretariat,1991-08-01,train,4.8
+Secretariat,1991-09-01,train,4.85
+Secretariat,1991-10-01,train,5.0
+Secretariat,1991-11-01,train,4.9
+Secretariat,1991-12-01,train,4.35
+Secretariat,1992-01-01,train,5.0
+Secretariat,1992-02-01,train,5.3
+Secretariat,1992-03-01,train,5.35
+Secretariat,1992-04-01,train,5.45
+Secretariat,1992-05-01,train,5.55
+Secretariat,1992-06-01,train,5.05
+Secretariat,1992-07-01,train,5.35
+Secretariat,1992-08-01,train,5.15
+Secretariat,1992-09-01,train,5.15
+Secretariat,1992-10-01,train,4.4
+Secretariat,1992-11-01,train,4.15
+Secretariat,1992-12-01,train,3.85
+Secretariat,1993-01-01,train,3.4
+Secretariat,1993-02-01,train,3.95
+Secretariat,1993-03-01,train,4.8
+Secretariat,1993-04-01,train,4.9
+Secretariat,1993-05-01,train,5.0
+Secretariat,1993-06-01,train,5.25
+Secretariat,1993-07-01,train,5.4
+Secretariat,1993-08-01,train,5.45
+Secretariat,1993-09-01,train,5.3
+Secretariat,1993-10-01,train,5.35
+Secretariat,1993-11-01,train,4.2
+Secretariat,1993-12-01,train,3.8
+Secretariat,1994-01-01,train,3.75
+Secretariat,1994-02-01,train,4.85
+Secretariat,1994-03-01,train,5.05
+Secretariat,1994-04-01,train,5.15
+Secretariat,1994-05-01,train,5.2
+Secretariat,1994-06-01,train,5.35
+Secretariat,1994-07-01,train,5.4
+Secretariat,1994-08-01,train,5.3
+Secretariat,1994-09-01,train,5.1
+Secretariat,1994-10-01,train,5.3
+Secretariat,1994-11-01,train,4.35
+Secretariat,1994-12-01,train,3.3
+Secretariat,1995-01-01,train,4.9
+Secretariat,1995-02-01,train,4.8
+Secretariat,1995-03-01,train,4.9
+Secretariat,1995-04-01,train,4.95
+Secretariat,1995-05-01,train,5.0
+Secretariat,1995-06-01,train,7.85
+Secretariat,1995-07-01,train,5.4
+Secretariat,1995-08-01,train,4.25
+Secretariat,1995-09-01,train,4.4
+Secretariat,1995-10-01,train,3.9
+Secretariat,1995-11-01,train,2.5
+Secretariat,1995-12-01,train,3.65
+Secretariat,1996-01-01,train,4.45
+Secretariat,1996-02-01,train,4.9
+Secretariat,1996-03-01,train,5.05
+Secretariat,1996-04-01,train,5.15
+Secretariat,1996-05-01,train,5.15
+Secretariat,1996-06-01,train,5.15
+Secretariat,1996-07-01,train,4.0
+Secretariat,1996-08-01,train,4.4
+Secretariat,1996-09-01,train,4.5
+Secretariat,1996-10-01,train,4.25
+Secretariat,1996-11-01,train,4.16
+Secretariat,1996-12-01,train,3.3
+Secretariat,1997-01-01,train,3.8
+Secretariat,1997-02-01,train,4.3
+Secretariat,1997-03-01,train,4.4
+Secretariat,1997-04-01,train,5.1
+Secretariat,1997-05-01,train,5.15
+Secretariat,1997-06-01,train,5.2
+Secretariat,1997-07-01,train,5.9
+Secretariat,1997-08-01,train,6.15
+Secretariat,1997-09-01,train,6.4
+Secretariat,1997-10-01,train,5.95
+Secretariat,1997-11-01,train,4.2
+Secretariat,1997-12-01,train,3.15
+Secretariat,1998-01-01,train,3.75
+Secretariat,1998-02-01,train,4.35
+Secretariat,1998-03-01,train,4.45
+Secretariat,1998-04-01,train,5.2
+Secretariat,1998-05-01,train,5.25
+Secretariat,1998-06-01,train,5.3
+Secretariat,1998-07-01,train,5.6
+Secretariat,1998-08-01,train,4.7
+Secretariat,1998-09-01,train,5.8
+Secretariat,1998-10-01,train,5.15
+Secretariat,1998-11-01,train,3.55
+Secretariat,1998-12-01,train,3.5
+Secretariat,1999-01-01,train,4.35
+Secretariat,1999-02-01,train,4.4
+Secretariat,1999-03-01,train,4.5
+Secretariat,1999-04-01,train,5.55
+Secretariat,1999-05-01,train,5.8
+Secretariat,1999-06-01,train,5.85
+Secretariat,1999-07-01,train,4.5
+Secretariat,1999-08-01,train,5.4
+Secretariat,1999-09-01,train,5.15
+Secretariat,1999-10-01,train,3.9
+Secretariat,1999-11-01,train,4.1
+Secretariat,1999-12-01,train,4.1
+Secretariat,2000-01-01,train,4.6
+Secretariat,2000-02-01,train,5.1
+Secretariat,2000-03-01,train,4.7
+Secretariat,2000-04-01,train,5.15
+Secretariat,2000-05-01,train,5.35
+Secretariat,2000-06-01,train,5.65
+Secretariat,2000-07-01,train,5.0
+Secretariat,2000-08-01,train,4.9
+Secretariat,2000-09-01,train,5.1
+Secretariat,2000-10-01,train,3.25
+Secretariat,2000-11-01,train,3.1
+Secretariat,2000-12-01,train,4.15
+Secretariat,2001-01-01,train,4.8
+Secretariat,2001-02-01,train,5.0
+Secretariat,2001-03-01,train,5.05
+Secretariat,2001-04-01,train,5.0
+Secretariat,2001-05-01,train,5.1
+Secretariat,2001-06-01,train,5.75
+Secretariat,2001-07-01,train,5.8
+Secretariat,2001-08-01,train,5.7
+Secretariat,2001-09-01,train,5.0
+Secretariat,2001-10-01,train,4.9
+Secretariat,2001-11-01,train,3.2
+Secretariat,2001-12-01,train,3.3
+Secretariat,2002-01-01,train,3.65
+Secretariat,2002-02-01,train,3.7
+Secretariat,2002-03-01,train,4.4
+Secretariat,2002-04-01,train,5.0
+Secretariat,2002-05-01,train,5.25
+Secretariat,2002-06-01,train,5.45
+Secretariat,2002-07-01,train,5.6
+Secretariat,2002-08-01,train,4.95
+Secretariat,2002-09-01,train,4.75
+Secretariat,2002-10-01,train,4.55
+Secretariat,2002-11-01,train,2.4
+Secretariat,2002-12-01,train,3.4
+Secretariat,2003-01-01,train,3.5
+Secretariat,2003-02-01,train,3.8
+Secretariat,2003-03-01,train,4.3
+Secretariat,2003-04-01,train,4.45
+Secretariat,2003-05-01,train,4.65
+Secretariat,2003-06-01,train,4.95
+Secretariat,2003-07-01,train,5.15
+Secretariat,2003-08-01,train,5.25
+Secretariat,2003-09-01,train,5.5
+Secretariat,2003-10-01,train,5.55
+Secretariat,2003-11-01,train,5.0
+Secretariat,2003-12-01,train,5.25
+Secretariat,2004-01-01,train,5.35
+Secretariat,2004-02-01,train,5.35
+Secretariat,2004-03-01,train,5.35
+Secretariat,2004-04-01,train,5.8
+Secretariat,2004-05-01,train,5.2
+Secretariat,2004-06-01,train,5.7
+Secretariat,2004-07-01,train,6.2
+Secretariat,2004-08-01,train,6.3
+Secretariat,2004-09-01,train,6.4
+Secretariat,2004-10-01,train,6.25
+Secretariat,2004-11-01,train,4.65
+Secretariat,2004-12-01,train,4.9
+Secretariat,2005-01-01,train,5.35
+Secretariat,2005-02-01,train,5.5
+Secretariat,2005-03-01,train,5.5
+Secretariat,2005-04-01,train,5.45
+Secretariat,2005-05-01,train,6.0
+Secretariat,2005-06-01,train,6.15
+Secretariat,2005-07-01,train,6.2
+Secretariat,2005-08-01,train,5.85
+Secretariat,2005-09-01,train,6.15
+Secretariat,2005-10-01,train,3.95
+Secretariat,2005-11-01,train,4.2
+Secretariat,2005-12-01,train,3.75
+Secretariat,2006-01-01,train,4.9
+Secretariat,2006-02-01,train,5.2
+Secretariat,2006-03-01,train,5.3
+Secretariat,2006-04-01,train,5.35
+Secretariat,2006-05-01,train,6.25
+Secretariat,2006-06-01,train,6.8
+Secretariat,2006-07-01,train,6.25
+Secretariat,2006-08-01,train,6.35
+Secretariat,2006-09-01,train,5.65
+Secretariat,2006-10-01,train,5.7
+Secretariat,2006-11-01,train,5.0
+Secretariat,2006-12-01,train,4.8
+Secretariat,2007-01-01,train,4.2
+Secretariat,2007-02-01,train,4.75
+Secretariat,2007-03-01,train,4.85
+Secretariat,2007-04-01,train,5.2
+Secretariat,2007-05-01,train,5.2
+Secretariat,2007-06-01,train,5.5
+Secretariat,2007-07-01,train,4.8
+Secretariat,2007-08-01,train,5.15
+Secretariat,2007-09-01,train,4.55
+Secretariat,2007-10-01,train,4.34
+Secretariat,2007-11-01,train,3.74
+Secretariat,2007-12-01,train,5.02
+Secretariat,2008-01-01,train,3.77
+Secretariat,2008-02-01,train,3.9
+Secretariat,2008-03-01,train,4.22
+Secretariat,2008-04-01,train,4.75
+Secretariat,2008-05-01,train,4.91
+Secretariat,2008-06-01,train,5.26
+Secretariat,2008-07-01,train,5.44
+Secretariat,2008-08-01,train,5.72
+Secretariat,2008-09-01,train,5.92
+Secretariat,2008-10-01,train,4.82
+Secretariat,2008-11-01,train,5.25
+Secretariat,2008-12-01,train,3.61
+Secretariat,2009-01-01,train,3.74
+Secretariat,2009-02-01,train,3.75
+Secretariat,2009-03-01,train,4.51
+Secretariat,2009-04-01,train,5.34
+Secretariat,2009-05-01,train,5.68
+Secretariat,2009-06-01,train,5.82
+Secretariat,2009-07-01,train,6.21
+Secretariat,2009-08-01,train,6.28
+Secretariat,2009-09-01,train,6.12
+Secretariat,2009-10-01,train,5.86
+Secretariat,2009-11-01,train,3.69
+Secretariat,2009-12-01,train,4.26
+Secretariat,2010-01-01,train,3.54
+Secretariat,2010-02-01,train,3.32
+Secretariat,2011-03-01,tune,5.11
+Secretariat,2011-04-01,tune,5.12
+Secretariat,2011-05-01,tune,5.2
+Secretariat,2011-06-01,tune,5.5
+Secretariat,2011-07-01,tune,5.17
+Secretariat,2011-08-01,tune,5.6
+Secretariat,2011-09-01,tune,4.8
+Secretariat,2011-10-01,tune,4.6
+Secretariat,2011-11-01,tune,3.8
+Secretariat,2011-12-01,tune,3.76
+Secretariat,2012-01-01,tune,3.11
+Secretariat,2012-02-01,tune,4.1
+Secretariat,2012-03-01,tune,4.28
+Secretariat,2012-04-01,tune,4.83
+Secretariat,2012-05-01,tune,5.47
+Secretariat,2012-06-01,tune,5.6
+Secretariat,2012-07-01,tune,6.02
+Secretariat,2013-08-01,cal,5.5
+Secretariat,2013-09-01,cal,5.9
+Secretariat,2013-10-01,cal,4.3
+Secretariat,2013-11-01,cal,5.9
+Secretariat,2013-12-01,cal,5.3
+Secretariat,2014-01-01,cal,5.2
+Secretariat,2014-02-01,cal,3.94
+Secretariat,2014-03-01,cal,4.1
+Secretariat,2014-04-01,cal,3.94
+Secretariat,2014-05-01,cal,6.1
+Secretariat,2014-06-01,cal,6.28
+Secretariat,2014-07-01,cal,11.9
+Secretariat,2014-08-01,cal,11.85
+Secretariat,2014-09-01,cal,10.6
+Secretariat,2014-10-01,cal,10.3
+Secretariat,2014-11-01,cal,3.42
+Secretariat,2015-12-01,test,3.2
+Secretariat,2016-01-01,test,3.57
+Secretariat,2016-02-01,test,5.05
+Secretariat,2016-03-01,test,5.42
+Secretariat,2016-04-01,test,5.66
+Secretariat,2016-05-01,test,5.7
+Secretariat,2016-06-01,test,5.75
+Secretariat,2016-07-01,test,5.62
+Secretariat,2016-08-01,test,6.4
+Secretariat,2016-09-01,test,5.45
+Secretariat,2016-10-01,test,5.75
+Secretariat,2016-11-01,test,6.11
+Secretariat,2016-12-01,test,6.14
+Secretariat,2017-01-01,test,5.7
+Secretariat,2017-02-01,test,6.15
+Secretariat,2017-03-01,test,5.38
+Secretariat,2017-04-01,test,6.42
+Secretariat,2017-05-01,test,6.45
+Secretariat,2017-06-01,test,6.45
+Secretariat,2017-07-01,test,6.61
+Secretariat,2017-08-01,test,6.45
+Secretariat,2017-09-01,test,5.88
+Secretariat,2017-10-01,test,6.33
+Secretariat,2017-11-01,test,4.18
+Secretariat,2017-12-01,test,5.3
+Secretariat,2018-01-01,test,5.19
+Secretariat,2018-02-01,test,5.78
+Secretariat,2018-03-01,test,5.93
+Secretariat,2018-04-01,test,6.13
+Secretariat,2018-05-01,test,6.13
+Secretariat,2018-06-01,test,6.5
+Secretariat,2018-07-01,test,5.56
+Secretariat,2018-08-01,test,6.41
+Secretariat,2018-09-01,test,6.18
+Secretariat,2018-10-01,test,6.36
+Secretariat,2018-11-01,test,6.32
+Secretariat,2018-12-01,test,5.0
+Secretariat,2019-01-01,test,5.81
+Secretariat,2019-02-01,test,6.17
+Secretariat,2019-03-01,test,6.23
+Secretariat,2019-04-01,test,6.38
+Secretariat,2019-05-01,test,6.66
+Secretariat,2019-06-01,test,6.2
+Secretariat,2019-07-01,test,6.18
+Secretariat,2019-08-01,test,5.92
+Secretariat,2019-09-01,test,6.23
+Secretariat,2019-10-01,test,6.02
+T.s.campus,1981-01-01,train,0.91
+T.s.campus,1981-02-01,train,1.14
+T.s.campus,1981-03-01,train,1.29
+T.s.campus,1981-04-01,train,1.41
+T.s.campus,1981-05-01,train,1.41
+T.s.campus,1981-06-01,train,1.36
+T.s.campus,1981-07-01,train,1.29
+T.s.campus,1981-08-01,train,1.42
+T.s.campus,1981-09-01,train,1.16
+T.s.campus,1981-10-01,train,0.81
+T.s.campus,1981-11-01,train,0.91
+T.s.campus,1981-12-01,train,1.13
+T.s.campus,1982-01-01,train,1.66
+T.s.campus,1982-02-01,train,1.78
+T.s.campus,1982-03-01,train,2.0
+T.s.campus,1982-04-01,train,2.3
+T.s.campus,1982-05-01,train,2.59
+T.s.campus,1982-06-01,train,1.66
+T.s.campus,1982-07-01,train,1.56
+T.s.campus,1982-08-01,train,1.6
+T.s.campus,1982-09-01,train,1.62
+T.s.campus,1982-10-01,train,1.02
+T.s.campus,1982-11-01,train,1.51
+T.s.campus,1982-12-01,train,1.56
+T.s.campus,1983-01-01,train,1.7
+T.s.campus,1983-02-01,train,1.74
+T.s.campus,1983-03-01,train,1.77
+T.s.campus,1983-04-01,train,1.89
+T.s.campus,1983-05-01,train,1.94
+T.s.campus,1983-06-01,train,1.78
+T.s.campus,1983-07-01,train,1.6
+T.s.campus,1983-08-01,train,1.56
+T.s.campus,1983-09-01,train,1.19
+T.s.campus,1983-10-01,train,0.74
+T.s.campus,1983-11-01,train,0.91
+T.s.campus,1983-12-01,train,1.2
+T.s.campus,1984-01-01,train,0.29
+T.s.campus,1984-02-01,train,1.58
+T.s.campus,1984-03-01,train,1.3
+T.s.campus,1984-04-01,train,1.76
+T.s.campus,1984-05-01,train,1.73
+T.s.campus,1984-06-01,train,1.94
+T.s.campus,1984-07-01,train,1.72
+T.s.campus,1984-08-01,train,1.96
+T.s.campus,1984-09-01,train,2.02
+T.s.campus,1984-10-01,train,1.47
+T.s.campus,1984-11-01,train,1.83
+T.s.campus,1984-12-01,train,0.98
+T.s.campus,1985-01-01,train,1.29
+T.s.campus,1985-02-01,train,1.59
+T.s.campus,1985-03-01,train,1.73
+T.s.campus,1985-04-01,train,1.91
+T.s.campus,1985-05-01,train,2.08
+T.s.campus,1985-06-01,train,2.11
+T.s.campus,1985-07-01,train,2.15
+T.s.campus,1985-08-01,train,2.08
+T.s.campus,1985-09-01,train,2.07
+T.s.campus,1985-10-01,train,1.83
+T.s.campus,1985-11-01,train,1.78
+T.s.campus,1985-12-01,train,0.76
+T.s.campus,1986-01-01,train,1.28
+T.s.campus,1986-02-01,train,1.33
+T.s.campus,1986-03-01,train,1.65
+T.s.campus,1986-04-01,train,1.94
+T.s.campus,1986-05-01,train,1.92
+T.s.campus,1986-06-01,train,1.93
+T.s.campus,1986-07-01,train,1.95
+T.s.campus,1986-08-01,train,1.92
+T.s.campus,1986-09-01,train,2.13
+T.s.campus,1986-10-01,train,1.6
+T.s.campus,1986-11-01,train,0.46
+T.s.campus,1986-12-01,train,1.44
+T.s.campus,1987-01-01,train,1.85
+T.s.campus,1987-02-01,train,2.06
+T.s.campus,1987-03-01,train,2.19
+T.s.campus,1987-04-01,train,2.36
+T.s.campus,1987-05-01,train,2.38
+T.s.campus,1987-06-01,train,2.38
+T.s.campus,1987-07-01,train,2.53
+T.s.campus,1987-08-01,train,2.33
+T.s.campus,1987-09-01,train,1.58
+T.s.campus,1987-10-01,train,2.0
+T.s.campus,1987-11-01,train,2.08
+T.s.campus,1987-12-01,train,1.97
+T.s.campus,1988-01-01,train,1.74
+T.s.campus,1988-02-01,train,2.02
+T.s.campus,1988-03-01,train,2.2
+T.s.campus,1988-04-01,train,2.23
+T.s.campus,1988-05-01,train,2.25
+T.s.campus,1988-06-01,train,2.33
+T.s.campus,1988-07-01,train,1.91
+T.s.campus,1988-08-01,train,1.98
+T.s.campus,1988-09-01,train,2.23
+T.s.campus,1988-10-01,train,2.18
+T.s.campus,1988-11-01,train,1.95
+T.s.campus,1988-12-01,train,0.93
+T.s.campus,1989-01-01,train,1.74
+T.s.campus,1989-02-01,train,2.02
+T.s.campus,1989-03-01,train,2.2
+T.s.campus,1989-04-01,train,2.23
+T.s.campus,1989-05-01,train,2.26
+T.s.campus,1989-06-01,train,2.33
+T.s.campus,1989-07-01,train,2.4
+T.s.campus,1989-08-01,train,2.28
+T.s.campus,1989-09-01,train,2.48
+T.s.campus,1989-10-01,train,2.33
+T.s.campus,1989-11-01,train,2.08
+T.s.campus,1989-12-01,train,1.28
+T.s.campus,1990-01-01,train,1.75
+T.s.campus,1990-02-01,train,2.03
+T.s.campus,1990-03-01,train,2.23
+T.s.campus,1990-04-01,train,2.25
+T.s.campus,1990-05-01,train,2.33
+T.s.campus,1990-06-01,train,1.91
+T.s.campus,1990-07-01,train,1.98
+T.s.campus,1990-08-01,train,2.23
+T.s.campus,1990-09-01,train,2.18
+T.s.campus,1990-10-01,train,1.95
+T.s.campus,1990-11-01,train,0.93
+T.s.campus,1990-12-01,train,1.2
+T.s.campus,1991-01-01,train,1.43
+T.s.campus,1991-02-01,train,1.88
+T.s.campus,1991-03-01,train,1.98
+T.s.campus,1991-04-01,train,2.11
+T.s.campus,1991-05-01,train,2.13
+T.s.campus,1991-06-01,train,2.33
+T.s.campus,1991-07-01,train,2.33
+T.s.campus,1991-08-01,train,2.13
+T.s.campus,1991-09-01,train,2.33
+T.s.campus,1991-10-01,train,2.33
+T.s.campus,1991-11-01,train,1.33
+T.s.campus,1991-12-01,train,1.28
+T.s.campus,1992-01-01,train,1.98
+T.s.campus,1992-02-01,train,2.28
+T.s.campus,1992-03-01,train,2.43
+T.s.campus,1992-04-01,train,2.53
+T.s.campus,1992-05-01,train,2.58
+T.s.campus,1992-06-01,train,2.43
+T.s.campus,1992-07-01,train,2.43
+T.s.campus,1992-08-01,train,2.48
+T.s.campus,1992-09-01,train,2.33
+T.s.campus,1992-10-01,train,2.48
+T.s.campus,1992-11-01,train,2.08
+T.s.campus,1992-12-01,train,1.68
+T.s.campus,1993-01-01,train,1.88
+T.s.campus,1993-02-01,train,1.93
+T.s.campus,1993-03-01,train,2.28
+T.s.campus,1993-04-01,train,2.38
+T.s.campus,1993-05-01,train,2.43
+T.s.campus,1993-06-01,train,2.53
+T.s.campus,1993-07-01,train,2.53
+T.s.campus,1993-08-01,train,2.63
+T.s.campus,1993-09-01,train,2.68
+T.s.campus,1993-10-01,train,0.73
+T.s.campus,1993-11-01,train,1.58
+T.s.campus,1993-12-01,train,1.69
+T.s.campus,1994-01-01,train,1.83
+T.s.campus,1994-02-01,train,1.93
+T.s.campus,1994-03-01,train,2.28
+T.s.campus,1994-04-01,train,2.38
+T.s.campus,1994-05-01,train,2.43
+T.s.campus,1994-06-01,train,2.53
+T.s.campus,1994-07-01,train,2.63
+T.s.campus,1994-08-01,train,2.63
+T.s.campus,1994-09-01,train,2.63
+T.s.campus,1994-10-01,train,2.68
+T.s.campus,1994-11-01,train,0.73
+T.s.campus,1994-12-01,train,1.58
+T.s.campus,1995-01-01,train,1.58
+T.s.campus,1995-02-01,train,1.73
+T.s.campus,1995-03-01,train,1.98
+T.s.campus,1995-04-01,train,2.18
+T.s.campus,1995-05-01,train,2.18
+T.s.campus,1995-06-01,train,2.28
+T.s.campus,1995-07-01,train,2.18
+T.s.campus,1995-08-01,train,2.03
+T.s.campus,1995-09-01,train,2.18
+T.s.campus,1995-10-01,train,2.03
+T.s.campus,1995-11-01,train,1.63
+T.s.campus,1995-12-01,train,1.88
+T.s.campus,1996-01-01,train,2.03
+T.s.campus,1996-02-01,train,2.23
+T.s.campus,1996-03-01,train,2.43
+T.s.campus,1996-04-01,train,2.48
+T.s.campus,1996-05-01,train,2.53
+T.s.campus,1996-06-01,train,2.58
+T.s.campus,1996-07-01,train,1.88
+T.s.campus,1996-08-01,train,2.08
+T.s.campus,1996-09-01,train,2.23
+T.s.campus,1996-10-01,train,1.98
+T.s.campus,1996-11-01,train,1.43
+T.s.campus,1996-12-01,train,1.23
+T.s.campus,1997-01-01,train,1.33
+T.s.campus,1997-02-01,train,1.83
+T.s.campus,1997-03-01,train,1.98
+T.s.campus,1997-04-01,train,2.13
+T.s.campus,1997-05-01,train,2.33
+T.s.campus,1997-06-01,train,2.33
+T.s.campus,1997-07-01,train,3.38
+T.s.campus,1997-08-01,train,3.48
+T.s.campus,1997-09-01,train,3.43
+T.s.campus,1997-10-01,train,3.23
+T.s.campus,1997-11-01,train,2.03
+T.s.campus,1997-12-01,train,0.88
+T.s.campus,1998-01-01,train,1.28
+T.s.campus,1998-02-01,train,1.68
+T.s.campus,1998-03-01,train,1.93
+T.s.campus,1998-04-01,train,2.18
+T.s.campus,1998-05-01,train,2.28
+T.s.campus,1998-06-01,train,2.28
+T.s.campus,1998-07-01,train,2.13
+T.s.campus,1998-08-01,train,2.23
+T.s.campus,1998-09-01,train,2.43
+T.s.campus,1998-10-01,train,2.13
+T.s.campus,1998-11-01,train,1.73
+T.s.campus,1998-12-01,train,1.63
+T.s.campus,1999-01-01,train,2.03
+T.s.campus,1999-02-01,train,2.28
+T.s.campus,1999-03-01,train,2.33
+T.s.campus,1999-04-01,train,2.53
+T.s.campus,1999-05-01,train,2.53
+T.s.campus,1999-06-01,train,2.53
+T.s.campus,1999-07-01,train,2.53
+T.s.campus,1999-08-01,train,2.58
+T.s.campus,1999-09-01,train,2.48
+T.s.campus,1999-10-01,train,2.13
+T.s.campus,1999-11-01,train,2.23
+T.s.campus,1999-12-01,train,2.28
+T.s.campus,2000-01-01,train,2.48
+T.s.campus,2000-02-01,train,2.58
+T.s.campus,2000-03-01,train,1.93
+T.s.campus,2000-04-01,train,2.58
+T.s.campus,2000-05-01,train,2.63
+T.s.campus,2000-06-01,train,2.73
+T.s.campus,2000-07-01,train,2.63
+T.s.campus,2000-08-01,train,2.73
+T.s.campus,2000-09-01,train,2.33
+T.s.campus,2000-10-01,train,2.18
+T.s.campus,2000-11-01,train,1.58
+T.s.campus,2000-12-01,train,2.48
+T.s.campus,2001-01-01,train,2.63
+T.s.campus,2001-02-01,train,2.73
+T.s.campus,2001-03-01,train,2.83
+T.s.campus,2001-04-01,train,2.73
+T.s.campus,2001-05-01,train,2.83
+T.s.campus,2001-06-01,train,2.73
+T.s.campus,2001-07-01,train,2.83
+T.s.campus,2001-08-01,train,2.68
+T.s.campus,2001-09-01,train,2.43
+T.s.campus,2001-10-01,train,2.03
+T.s.campus,2001-11-01,train,1.23
+T.s.campus,2001-12-01,train,1.98
+T.s.campus,2002-01-01,train,1.88
+T.s.campus,2002-02-01,train,2.18
+T.s.campus,2002-03-01,train,2.38
+T.s.campus,2002-04-01,train,2.43
+T.s.campus,2002-05-01,train,2.63
+T.s.campus,2002-06-01,train,2.73
+T.s.campus,2002-07-01,train,2.78
+T.s.campus,2002-08-01,train,3.08
+T.s.campus,2002-09-01,train,2.69
+T.s.campus,2002-10-01,train,2.58
+T.s.campus,2002-11-01,train,0.48
+T.s.campus,2002-12-01,train,1.73
+T.s.campus,2003-01-01,train,2.08
+T.s.campus,2003-02-01,train,2.33
+T.s.campus,2003-03-01,train,2.48
+T.s.campus,2003-04-01,train,2.63
+T.s.campus,2003-05-01,train,2.68
+T.s.campus,2003-06-01,train,2.73
+T.s.campus,2003-07-01,train,2.53
+T.s.campus,2003-08-01,train,2.58
+T.s.campus,2003-09-01,train,2.63
+T.s.campus,2003-10-01,train,2.68
+T.s.campus,2003-11-01,train,2.53
+T.s.campus,2003-12-01,train,2.68
+T.s.campus,2004-01-01,train,2.73
+T.s.campus,2004-02-01,train,2.88
+T.s.campus,2004-03-01,train,2.93
+T.s.campus,2004-04-01,train,3.48
+T.s.campus,2004-05-01,train,2.63
+T.s.campus,2004-06-01,train,2.13
+T.s.campus,2004-07-01,train,2.73
+T.s.campus,2004-08-01,train,2.88
+T.s.campus,2004-09-01,train,2.88
+T.s.campus,2004-10-01,train,2.33
+T.s.campus,2004-11-01,train,2.23
+T.s.campus,2004-12-01,train,2.13
+T.s.campus,2005-01-01,train,2.48
+T.s.campus,2005-02-01,train,3.2
+T.s.campus,2005-03-01,train,3.3
+T.s.campus,2005-04-01,train,3.25
+T.s.campus,2005-05-01,train,3.15
+T.s.campus,2005-06-01,train,3.25
+T.s.campus,2005-07-01,train,3.35
+T.s.campus,2005-08-01,train,3.2
+T.s.campus,2005-09-01,train,3.3
+T.s.campus,2005-10-01,train,2.6
+T.s.campus,2005-11-01,train,1.8
+T.s.campus,2005-12-01,train,1.2
+T.s.campus,2006-01-01,train,1.65
+T.s.campus,2006-02-01,train,1.6
+T.s.campus,2006-03-01,train,1.7
+T.s.campus,2006-04-01,train,1.9
+T.s.campus,2006-05-01,train,2.55
+T.s.campus,2006-06-01,train,2.5
+T.s.campus,2006-07-01,train,2.45
+T.s.campus,2006-08-01,train,2.45
+T.s.campus,2006-09-01,train,2.8
+T.s.campus,2006-10-01,train,2.0
+T.s.campus,2006-11-01,train,1.3
+T.s.campus,2006-12-01,train,2.0
+T.s.campus,2007-01-01,train,1.58
+T.s.campus,2007-02-01,train,1.78
+T.s.campus,2007-03-01,train,1.88
+T.s.campus,2007-04-01,train,2.03
+T.s.campus,2007-05-01,train,2.13
+T.s.campus,2007-06-01,train,1.83
+T.s.campus,2007-07-01,train,1.93
+T.s.campus,2007-08-01,train,1.98
+T.s.campus,2007-09-01,train,1.33
+T.s.campus,2007-10-01,train,1.73
+T.s.campus,2008-11-01,tune,1.44
+T.s.campus,2008-12-01,tune,0.81
+T.s.campus,2009-01-01,tune,1.39
+T.s.campus,2009-02-01,tune,1.71
+T.s.campus,2009-03-01,tune,1.76
+T.s.campus,2009-04-01,tune,1.88
+T.s.campus,2009-05-01,tune,2.0
+T.s.campus,2009-06-01,tune,2.29
+T.s.campus,2009-07-01,tune,2.08
+T.s.campus,2009-08-01,tune,1.96
+T.s.campus,2009-09-01,tune,1.96
+T.s.campus,2009-10-01,tune,1.97
+T.s.campus,2009-11-01,tune,0.62
+T.s.campus,2009-12-01,tune,1.1
+T.s.campus,2010-01-01,tune,1.36
+T.s.campus,2010-02-01,tune,1.8
+T.s.campus,2010-03-01,tune,1.85
+T.s.campus,2010-04-01,tune,1.92
+T.s.campus,2010-05-01,tune,1.96
+T.s.campus,2010-06-01,tune,1.67
+T.s.campus,2010-07-01,tune,1.63
+T.s.campus,2010-08-01,tune,1.74
+T.s.campus,2010-09-01,tune,1.73
+T.s.campus,2010-10-01,tune,1.62
+T.s.campus,2011-11-01,cal,1.24
+T.s.campus,2011-12-01,cal,0.98
+T.s.campus,2012-01-01,cal,1.09
+T.s.campus,2012-02-01,cal,1.55
+T.s.campus,2012-03-01,cal,1.88
+T.s.campus,2012-04-01,cal,1.9
+T.s.campus,2012-05-01,cal,1.95
+T.s.campus,2012-06-01,cal,2.07
+T.s.campus,2012-07-01,cal,1.74
+T.s.campus,2012-08-01,cal,1.92
+T.s.campus,2012-09-01,cal,1.83
+T.s.campus,2012-10-01,cal,1.8
+T.s.campus,2012-11-01,cal,1.3
+T.s.campus,2012-12-01,cal,1.35
+T.s.campus,2013-01-01,cal,1.6
+T.s.campus,2013-02-01,cal,1.68
+T.s.campus,2013-03-01,cal,2.02
+T.s.campus,2013-04-01,cal,2.06
+T.s.campus,2013-05-01,cal,1.99
+T.s.campus,2013-06-01,cal,1.8
+T.s.campus,2013-07-01,cal,1.82
+T.s.campus,2013-08-01,cal,1.8
+T.s.campus,2013-09-01,cal,1.56
+T.s.campus,2014-10-01,test,1.96
+T.s.campus,2014-11-01,test,1.4
+T.s.campus,2014-12-01,test,1.5
+T.s.campus,2015-01-01,test,1.3
+T.s.campus,2015-02-01,test,1.45
+T.s.campus,2015-03-01,test,1.5
+T.s.campus,2015-04-01,test,1.68
+T.s.campus,2015-05-01,test,2.0
+T.s.campus,2015-06-01,test,2.0
+T.s.campus,2015-07-01,test,2.4
+T.s.campus,2015-08-01,test,3.65
+T.s.campus,2015-09-01,test,3.58
+T.s.campus,2015-10-01,test,3.2
+T.s.campus,2015-11-01,test,1.95
+T.s.campus,2015-12-01,test,0.47
+T.s.campus,2016-01-01,test,1.15
+T.s.campus,2016-02-01,test,1.52
+T.s.campus,2016-03-01,test,1.63
+T.s.campus,2016-04-01,test,1.78
+T.s.campus,2016-05-01,test,1.85
+T.s.campus,2016-06-01,test,1.3
+T.s.campus,2016-07-01,test,1.44
+T.s.campus,2016-08-01,test,1.62
+T.s.campus,2016-09-01,test,1.62
+T.s.campus,2016-10-01,test,1.3
+T.s.campus,2016-11-01,test,1.56
+T.s.campus,2016-12-01,test,1.49
+T.s.campus,2017-01-01,test,1.43
+T.s.campus,2017-02-01,test,1.69
+T.s.campus,2017-03-01,test,1.9
+T.s.campus,2017-04-01,test,2.0
+T.s.campus,2017-05-01,test,1.96
+T.s.campus,2017-06-01,test,2.1
+T.s.campus,2017-07-01,test,2.0
+T.s.campus,2017-08-01,test,2.1
+T.s.campus,2017-09-01,test,2.06
+T.s.campus,2017-10-01,test,2.04
+T.s.campus,2017-11-01,test,0.03999998
+T.s.campus,2017-12-01,test,0.6799999
+T.s.campus,2018-01-01,test,1.89
+T.s.campus,2018-02-01,test,2.09
+T.s.campus,2018-03-01,test,2.36
+T.s.campus,2018-04-01,test,2.41
+T.s.campus,2018-05-01,test,2.43
+T.s.campus,2018-06-01,test,2.54
+T.s.campus,2018-07-01,test,2.28
+T.s.campus,2018-08-01,test,2.56
+T.s.campus,2018-09-01,test,2.52
+T.s.campus,2018-10-01,test,2.8
+T.s.campus,2018-11-01,test,2.64
+T.s.campus,2018-12-01,test,2.42
+T.s.campus,2019-01-01,test,2.53
+T.s.campus,2019-02-01,test,2.75
+T.s.campus,2019-03-01,test,2.84
+T.s.campus,2019-04-01,test,2.71
+T.s.campus,2019-05-01,test,2.92
+T.s.campus,2019-06-01,test,2.87
+T.s.campus,2019-07-01,test,2.91
+T.s.campus,2019-08-01,test,2.67
+T.s.campus,2019-09-01,test,2.52
+T.s.campus,2019-10-01,test,2.75
+Tharamani,2001-10-01,train,1.9
+Tharamani,2001-11-01,train,2.05
+Tharamani,2001-12-01,train,2.15
+Tharamani,2002-01-01,train,2.5
+Tharamani,2002-02-01,train,2.65
+Tharamani,2002-03-01,train,2.9
+Tharamani,2002-04-01,train,2.95
+Tharamani,2002-05-01,train,3.2
+Tharamani,2002-06-01,train,3.4
+Tharamani,2002-07-01,train,3.5
+Tharamani,2002-08-01,train,2.9
+Tharamani,2002-09-01,train,1.95
+Tharamani,2002-10-01,train,1.9
+Tharamani,2002-11-01,train,1.3
+Tharamani,2002-12-01,train,1.45
+Tharamani,2003-01-01,train,1.75
+Tharamani,2003-02-01,train,1.9
+Tharamani,2003-03-01,train,2.8
+Tharamani,2003-04-01,train,3.0
+Tharamani,2003-05-01,train,3.05
+Tharamani,2003-06-01,train,3.1
+Tharamani,2003-07-01,train,3.05
+Tharamani,2003-08-01,train,3.0
+Tharamani,2003-09-01,train,3.05
+Tharamani,2003-10-01,train,2.6
+Tharamani,2003-11-01,train,2.25
+Tharamani,2003-12-01,train,2.3
+Tharamani,2004-01-01,train,2.45
+Tharamani,2004-02-01,train,2.65
+Tharamani,2004-03-01,train,3.5
+Tharamani,2004-04-01,train,4.15
+Tharamani,2004-05-01,train,4.25
+Tharamani,2004-06-01,train,4.3
+Tharamani,2004-07-01,train,4.45
+Tharamani,2004-08-01,train,4.55
+Tharamani,2004-09-01,train,4.8
+Tharamani,2004-10-01,train,4.6
+Tharamani,2004-11-01,train,4.1
+Tharamani,2004-12-01,train,3.4
+Tharamani,2005-01-01,train,2.1
+Tharamani,2005-02-01,train,2.25
+Tharamani,2005-03-01,train,2.4
+Tharamani,2005-04-01,train,1.85
+Tharamani,2005-05-01,train,2.55
+Tharamani,2005-06-01,train,3.05
+Tharamani,2005-07-01,train,3.15
+Tharamani,2005-08-01,train,2.85
+Tharamani,2005-09-01,train,2.5
+Tharamani,2005-10-01,train,1.85
+Tharamani,2005-11-01,train,1.75
+Tharamani,2005-12-01,train,1.5
+Tharamani,2006-01-01,train,1.65
+Tharamani,2006-02-01,train,2.0
+Tharamani,2006-03-01,train,2.15
+Tharamani,2006-04-01,train,2.45
+Tharamani,2006-05-01,train,2.7
+Tharamani,2006-06-01,train,2.9
+Tharamani,2006-07-01,train,3.1
+Tharamani,2006-08-01,train,2.55
+Tharamani,2006-09-01,train,2.25
+Tharamani,2006-10-01,train,1.8
+Tharamani,2006-11-01,train,1.0
+Tharamani,2006-12-01,train,1.2
+Tharamani,2007-01-01,train,1.8
+Tharamani,2007-02-01,train,1.95
+Tharamani,2007-03-01,train,2.1
+Tharamani,2007-04-01,train,2.4
+Tharamani,2007-05-01,train,2.1
+Tharamani,2007-06-01,train,2.15
+Tharamani,2007-07-01,train,2.0
+Tharamani,2007-08-01,train,1.55
+Tharamani,2007-09-01,train,1.0
+Tharamani,2007-10-01,train,0.9
+Tharamani,2007-11-01,train,1.03
+Tharamani,2007-12-01,train,1.05
+Tharamani,2008-01-01,train,0.77
+Tharamani,2008-02-01,train,1.26
+Tharamani,2008-03-01,train,1.34
+Tharamani,2008-04-01,train,1.4
+Tharamani,2008-05-01,train,1.8
+Tharamani,2008-06-01,train,1.83
+Tharamani,2008-07-01,train,1.75
+Tharamani,2008-08-01,train,1.73
+Tharamani,2008-09-01,train,1.7
+Tharamani,2008-10-01,train,1.4
+Tharamani,2008-11-01,train,1.12
+Tharamani,2008-12-01,train,0.86
+Tharamani,2009-01-01,train,2.25
+Tharamani,2009-02-01,train,1.44
+Tharamani,2009-03-01,train,1.82
+Tharamani,2009-04-01,train,2.19
+Tharamani,2009-05-01,train,2.21
+Tharamani,2009-06-01,train,2.47
+Tharamani,2009-07-01,train,2.65
+Tharamani,2009-08-01,train,1.8
+Tharamani,2009-09-01,train,2.28
+Tharamani,2009-10-01,train,2.65
+Tharamani,2009-11-01,train,0.9
+Tharamani,2009-12-01,train,0.92
+Tharamani,2010-01-01,train,1.6
+Tharamani,2010-02-01,train,1.49
+Tharamani,2010-03-01,train,1.61
+Tharamani,2010-04-01,train,1.82
+Tharamani,2010-05-01,train,2.0
+Tharamani,2010-06-01,train,1.6
+Tharamani,2010-07-01,train,1.6
+Tharamani,2010-08-01,train,1.39
+Tharamani,2010-09-01,train,1.06
+Tharamani,2010-10-01,train,1.32
+Tharamani,2010-11-01,train,0.67
+Tharamani,2010-12-01,train,0.6
+Tharamani,2011-01-01,train,1.2
+Tharamani,2011-02-01,train,1.41
+Tharamani,2011-03-01,train,1.52
+Tharamani,2011-04-01,train,1.65
+Tharamani,2011-05-01,train,1.8
+Tharamani,2011-06-01,train,2.15
+Tharamani,2011-07-01,train,1.6
+Tharamani,2011-08-01,train,1.6
+Tharamani,2011-09-01,train,1.07
+Tharamani,2011-10-01,train,0.86
+Tharamani,2011-11-01,train,0.75
+Tharamani,2011-12-01,train,0.7
+Tharamani,2012-01-01,train,0.7
+Tharamani,2012-02-01,train,1.0
+Tharamani,2012-03-01,train,1.0
+Tharamani,2012-04-01,train,1.6
+Tharamani,2012-05-01,train,1.8
+Tharamani,2012-06-01,train,1.98
+Tharamani,2012-07-01,train,2.1
+Tharamani,2012-08-01,train,1.75
+Tharamani,2012-09-01,train,0.92
+Tharamani,2012-10-01,train,1.04
+Tharamani,2012-11-01,train,0.7
+Tharamani,2012-12-01,train,0.68
+Tharamani,2013-01-01,train,0.95
+Tharamani,2013-02-01,train,1.0
+Tharamani,2013-03-01,train,1.37
+Tharamani,2013-04-01,train,1.6
+Tharamani,2013-05-01,train,1.8
+Tharamani,2013-06-01,train,1.92
+Tharamani,2013-07-01,train,2.06
+Tharamani,2014-08-01,tune,1.74
+Tharamani,2014-09-01,tune,1.5
+Tharamani,2014-10-01,tune,1.42
+Tharamani,2014-11-01,tune,0.8
+Tharamani,2014-12-01,tune,0.8
+Tharamani,2016-01-01,cal,0.75
+Tharamani,2016-02-01,cal,0.79
+Tharamani,2016-03-01,cal,1.22
+Tharamani,2016-04-01,cal,1.45
+Tharamani,2017-05-01,test,1.94
+Tharamani,2017-06-01,test,2.55
+Tharamani,2017-07-01,test,2.34
+Tharamani,2017-08-01,test,2.26
+Tharamani,2017-09-01,test,1.36
+Tharamani,2017-10-01,test,1.34
+Tharamani,2017-11-01,test,0.41
+Tharamani,2017-12-01,test,0.45
+Tharamani,2018-01-01,test,0.96
+Tharamani,2018-02-01,test,1.05
+Tharamani,2018-03-01,test,1.41
+Tharamani,2018-04-01,test,2.0
+Tharamani,2018-05-01,test,2.15
+Tharamani,2018-06-01,test,2.57
+Tharamani,2018-07-01,test,2.34
+Tharamani,2018-08-01,test,2.94
+Tharamani,2018-09-01,test,1.68
+Tharamani,2018-10-01,test,2.15
+Tharamani,2018-11-01,test,1.76
+Tharamani,2018-12-01,test,1.16
+Tharamani,2019-01-01,test,1.42
+Vepery,1981-01-01,train,2.4
+Vepery,1981-02-01,train,2.87
+Vepery,1981-03-01,train,3.48
+Vepery,1981-04-01,train,4.7
+Vepery,1981-05-01,train,4.85
+Vepery,1981-06-01,train,4.9
+Vepery,1981-07-01,train,2.03
+Vepery,1981-08-01,train,1.04
+Vepery,1981-09-01,train,4.95
+Vepery,1981-10-01,train,2.79
+Vepery,1981-11-01,train,1.35
+Vepery,1981-12-01,train,0.55
+Vepery,1982-01-01,train,2.05
+Vepery,1982-02-01,train,2.18
+Vepery,1982-03-01,train,2.42
+Vepery,1982-04-01,train,2.73
+Vepery,1982-05-01,train,2.88
+Vepery,1982-06-01,train,3.29
+Vepery,1982-07-01,train,4.5
+Vepery,1982-08-01,train,3.53
+Vepery,1982-09-01,train,4.85
+Vepery,1982-10-01,train,4.3
+Vepery,1982-11-01,train,0.28
+Vepery,1982-12-01,train,2.98
+Vepery,1983-01-01,train,5.35
+Vepery,1983-02-01,train,4.77
+Vepery,1983-03-01,train,3.15
+Vepery,1983-04-01,train,4.75
+Vepery,1983-05-01,train,5.01
+Vepery,1983-06-01,train,5.65
+Vepery,1983-07-01,train,5.0
+Vepery,1983-08-01,train,5.36
+Vepery,1983-09-01,train,2.4
+Vepery,1983-10-01,train,1.25
+Vepery,1983-11-01,train,3.05
+Vepery,1983-12-01,train,0.87
+Vepery,1984-01-01,train,0.65
+Vepery,1984-02-01,train,3.05
+Vepery,1984-03-01,train,3.3
+Vepery,1984-04-01,train,4.55
+Vepery,1984-05-01,train,3.47
+Vepery,1984-06-01,train,4.25
+Vepery,1984-07-01,train,4.9
+Vepery,1984-08-01,train,5.0
+Vepery,1984-09-01,train,5.11
+Vepery,1984-10-01,train,1.25
+Vepery,1984-11-01,train,5.2
+Vepery,1984-12-01,train,2.73
+Vepery,1985-01-01,train,2.07
+Vepery,1985-02-01,train,2.55
+Vepery,1985-03-01,train,2.9
+Vepery,1985-04-01,train,4.2
+Vepery,1985-05-01,train,4.49
+Vepery,1985-06-01,train,4.9
+Vepery,1985-07-01,train,5.1
+Vepery,1985-08-01,train,4.3
+Vepery,1985-09-01,train,5.55
+Vepery,1985-10-01,train,5.65
+Vepery,1985-11-01,train,6.04
+Vepery,1985-12-01,train,3.8
+Vepery,1986-01-01,train,2.15
+Vepery,1986-02-01,train,3.54
+Vepery,1986-03-01,train,4.92
+Vepery,1986-04-01,train,6.55
+Vepery,1986-05-01,train,6.74
+Vepery,1986-06-01,train,6.05
+Vepery,1986-07-01,train,7.25
+Vepery,1986-08-01,train,6.08
+Vepery,1986-09-01,train,7.31
+Vepery,1986-10-01,train,6.41
+Vepery,1986-11-01,train,7.32
+Vepery,1986-12-01,train,5.99
+Vepery,1987-01-01,train,5.99
+Vepery,1987-02-01,train,6.0
+Vepery,1987-03-01,train,6.7
+Vepery,1987-04-01,train,6.75
+Vepery,1987-05-01,train,6.85
+Vepery,1987-06-01,train,7.35
+Vepery,1987-07-01,train,6.56
+Vepery,1987-08-01,train,5.95
+Vepery,1987-09-01,train,7.13
+Vepery,1987-10-01,train,7.26
+Vepery,1987-11-01,train,6.0
+Vepery,1987-12-01,train,6.8
+Vepery,1988-01-01,train,5.3
+Vepery,1988-02-01,train,6.01
+Vepery,1988-03-01,train,6.5
+Vepery,1988-04-01,train,6.45
+Vepery,1988-05-01,train,7.0
+Vepery,1988-06-01,train,7.05
+Vepery,1988-07-01,train,7.0
+Vepery,1988-08-01,train,5.0
+Vepery,1988-09-01,train,4.98
+Vepery,1988-10-01,train,6.37
+Vepery,1988-11-01,train,6.81
+Vepery,1988-12-01,train,5.32
+Vepery,1989-01-01,train,5.25
+Vepery,1989-02-01,train,4.95
+Vepery,1989-03-01,train,4.97
+Vepery,1989-04-01,train,5.55
+Vepery,1989-05-01,train,6.63
+Vepery,1989-06-01,train,6.45
+Vepery,1989-07-01,train,6.7
+Vepery,1989-08-01,train,6.75
+Vepery,1989-09-01,train,5.9
+Vepery,1989-10-01,train,6.75
+Vepery,1989-11-01,train,4.05
+Vepery,1989-12-01,train,1.63
+Vepery,1990-01-01,train,3.8
+Vepery,1990-02-01,train,3.85
+Vepery,1990-03-01,train,6.97
+Vepery,1990-04-01,train,7.0
+Vepery,1990-05-01,train,6.7
+Vepery,1990-06-01,train,6.13
+Vepery,1990-07-01,train,6.15
+Vepery,1990-08-01,train,6.05
+Vepery,1990-09-01,train,6.07
+Vepery,1990-10-01,train,5.7
+Vepery,1990-11-01,train,2.3
+Vepery,1990-12-01,train,4.65
+Vepery,1991-01-01,train,4.26
+Vepery,1991-02-01,train,6.15
+Vepery,1991-03-01,train,6.2
+Vepery,1991-04-01,train,6.25
+Vepery,1991-05-01,train,6.3
+Vepery,1991-06-01,train,5.2
+Vepery,1991-07-01,train,2.2
+Vepery,1991-08-01,train,2.85
+Vepery,1991-09-01,train,4.77
+Vepery,1991-10-01,train,5.25
+Vepery,1991-11-01,train,4.35
+Vepery,1991-12-01,train,2.1
+Vepery,1992-01-01,train,3.55
+Vepery,1992-02-01,train,4.45
+Vepery,1992-03-01,train,4.503
+Vepery,1992-04-01,train,4.55
+Vepery,1992-05-01,train,4.95
+Vepery,1992-06-01,train,6.203
+Vepery,1992-07-01,train,5.6
+Vepery,1992-08-01,train,5.4
+Vepery,1992-09-01,train,2.65
+Vepery,1992-10-01,train,3.55
+Vepery,1992-11-01,train,2.65
+Vepery,1992-12-01,train,3.55
+Vepery,1993-01-01,train,1.5
+Vepery,1993-02-01,train,5.95
+Vepery,1993-03-01,train,6.1
+Vepery,1993-04-01,train,6.2
+Vepery,1993-05-01,train,6.75
+Vepery,1993-06-01,train,7.1
+Vepery,1993-07-01,train,7.15
+Vepery,1993-08-01,train,7.15
+Vepery,1993-09-01,train,6.35
+Vepery,1993-10-01,train,5.8
+Vepery,1993-11-01,train,0.95
+Vepery,1993-12-01,train,2.05
+Vepery,1994-01-01,train,1.6
+Vepery,1994-02-01,train,4.05
+Vepery,1994-03-01,train,4.1
+Vepery,1994-04-01,train,4.2
+Vepery,1994-05-01,train,4.25
+Vepery,1994-06-01,train,3.4
+Vepery,1994-07-01,train,3.85
+Vepery,1994-08-01,train,3.95
+Vepery,1994-09-01,train,3.9
+Vepery,1994-10-01,train,4.1
+Vepery,1994-11-01,train,5.05
+Vepery,1994-12-01,train,1.15
+Vepery,1995-01-01,train,0.8
+Vepery,1995-02-01,train,1.05
+Vepery,1995-03-01,train,1.5
+Vepery,1995-04-01,train,1.6
+Vepery,1995-05-01,train,2.4
+Vepery,1995-06-01,train,1.7
+Vepery,1995-07-01,train,2.5
+Vepery,1995-08-01,train,1.35
+Vepery,1995-09-01,train,1.2
+Vepery,1995-10-01,train,0.7
+Vepery,1995-11-01,train,0.45
+Vepery,1995-12-01,train,1.35
+Vepery,1996-01-01,train,1.9
+Vepery,1996-02-01,train,2.35
+Vepery,1996-03-01,train,2.7
+Vepery,1996-04-01,train,3.1
+Vepery,1996-05-01,train,3.25
+Vepery,1996-06-01,train,5.85
+Vepery,1996-07-01,train,1.95
+Vepery,1996-08-01,train,2.15
+Vepery,1996-09-01,train,2.6
+Vepery,1996-10-01,train,1.45
+Vepery,1996-11-01,train,1.05
+Vepery,1996-12-01,train,0.9
+Vepery,1997-01-01,train,1.15
+Vepery,1997-02-01,train,1.75
+Vepery,1997-03-01,train,2.25
+Vepery,1997-04-01,train,4.15
+Vepery,1997-05-01,train,4.3
+Vepery,1997-06-01,train,4.65
+Vepery,1997-07-01,train,7.3
+Vepery,1997-08-01,train,7.2
+Vepery,1997-09-01,train,7.45
+Vepery,1997-10-01,train,5.15
+Vepery,1997-11-01,train,2.25
+Vepery,1997-12-01,train,1.2
+Vepery,1998-01-01,train,1.35
+Vepery,1998-02-01,train,2.85
+Vepery,1998-03-01,train,4.35
+Vepery,1998-04-01,train,5.05
+Vepery,1998-05-01,train,5.65
+Vepery,1998-06-01,train,5.7
+Vepery,1998-07-01,train,5.2
+Vepery,1998-08-01,train,6.45
+Vepery,1998-09-01,train,6.05
+Vepery,1998-10-01,train,6.3
+Vepery,1998-11-01,train,1.65
+Vepery,1998-12-01,train,1.55
+Vepery,1999-01-01,train,2.5
+Vepery,1999-02-01,train,2.9
+Vepery,1999-03-01,train,2.9
+Vepery,1999-04-01,train,3.2
+Vepery,1999-05-01,train,3.65
+Vepery,1999-06-01,train,3.7
+Vepery,1999-07-01,train,3.35
+Vepery,1999-08-01,train,3.35
+Vepery,1999-09-01,train,3.3
+Vepery,1999-10-01,train,1.35
+Vepery,1999-11-01,train,1.95
+Vepery,1999-12-01,train,1.95
+Vepery,2000-01-01,train,2.6
+Vepery,2000-02-01,train,3.05
+Vepery,2000-03-01,train,1.55
+Vepery,2000-04-01,train,2.75
+Vepery,2000-05-01,train,4.7
+Vepery,2000-06-01,train,7.0
+Vepery,2000-07-01,train,6.6
+Vepery,2000-08-01,train,6.55
+Vepery,2000-09-01,train,5.7
+Vepery,2000-10-01,train,5.85
+Vepery,2000-11-01,train,4.19
+Vepery,2000-12-01,train,6.55
+Vepery,2001-01-01,train,6.75
+Vepery,2001-02-01,train,6.9
+Vepery,2001-03-01,train,6.95
+Vepery,2001-04-01,train,7.05
+Vepery,2001-05-01,train,7.25
+Vepery,2001-06-01,train,7.25
+Vepery,2001-07-01,train,7.25
+Vepery,2001-08-01,train,7.2
+Vepery,2001-09-01,train,7.1
+Vepery,2001-10-01,train,6.55
+Vepery,2001-11-01,train,4.25
+Vepery,2001-12-01,train,6.1
+Vepery,2002-01-01,train,2.25
+Vepery,2002-02-01,train,2.35
+Vepery,2002-03-01,train,2.55
+Vepery,2002-04-01,train,2.8
+Vepery,2002-05-01,train,5.05
+Vepery,2002-06-01,train,5.35
+Vepery,2002-07-01,train,5.45
+Vepery,2002-08-01,train,5.5
+Vepery,2002-09-01,train,3.75
+Vepery,2002-10-01,train,2.6
+Vepery,2002-11-01,train,0.45
+Vepery,2002-12-01,train,1.2
+Vepery,2003-01-01,train,2.95
+Vepery,2003-02-01,train,3.25
+Vepery,2003-03-01,train,3.3
+Vepery,2003-04-01,train,3.4
+Vepery,2003-05-01,train,3.55
+Vepery,2003-06-01,train,4.5
+Vepery,2003-07-01,train,4.5
+Vepery,2003-08-01,train,4.15
+Vepery,2003-09-01,train,3.9
+Vepery,2003-10-01,train,3.7
+Vepery,2003-11-01,train,3.35
+Vepery,2003-12-01,train,3.65
+Vepery,2004-01-01,train,3.95
+Vepery,2004-02-01,train,5.3
+Vepery,2004-03-01,train,5.35
+Vepery,2004-04-01,train,7.0
+Vepery,2004-05-01,train,6.6
+Vepery,2004-06-01,train,5.45
+Vepery,2004-07-01,train,6.25
+Vepery,2004-08-01,train,6.55
+Vepery,2004-09-01,train,6.55
+Vepery,2004-10-01,train,6.75
+Vepery,2004-11-01,train,5.95
+Vepery,2004-12-01,train,5.95
+Vepery,2005-01-01,train,6.75
+Vepery,2005-02-01,train,7.4
+Vepery,2005-03-01,train,7.4
+Vepery,2005-04-01,train,6.7
+Vepery,2005-05-01,train,6.95
+Vepery,2005-06-01,train,7.5
+Vepery,2005-07-01,train,7.5
+Vepery,2005-08-01,train,7.5
+Vepery,2005-09-01,train,7.5
+Vepery,2005-10-01,train,6.0
+Vepery,2005-11-01,train,2.45
+Vepery,2005-12-01,train,1.45
+Vepery,2006-01-01,train,1.45
+Vepery,2006-02-01,train,1.9
+Vepery,2006-03-01,train,3.0
+Vepery,2006-04-01,train,4.35
+Vepery,2006-05-01,train,6.6
+Vepery,2006-06-01,train,7.65
+Vepery,2006-07-01,train,7.7
+Vepery,2006-08-01,train,7.4
+Vepery,2006-09-01,train,7.85
+Vepery,2006-10-01,train,7.1
+Vepery,2006-11-01,train,3.55
+Vepery,2006-12-01,train,4.9
+Vepery,2007-01-01,train,6.95
+Vepery,2007-02-01,train,7.05
+Vepery,2007-03-01,train,7.1
+Vepery,2007-04-01,train,7.1
+Vepery,2007-05-01,train,7.65
+Vepery,2007-06-01,train,7.65
+Vepery,2007-07-01,train,6.5
+Vepery,2007-08-01,train,3.95
+Vepery,2007-09-01,train,3.05
+Vepery,2007-10-01,train,2.83
+Vepery,2008-11-01,tune,4.61
+Vepery,2008-12-01,tune,5.65
+Vepery,2009-01-01,tune,3.65
+Vepery,2009-02-01,tune,5.6
+Vepery,2009-03-01,tune,5.96
+Vepery,2009-04-01,tune,6.55
+Vepery,2009-05-01,tune,6.57
+Vepery,2009-06-01,tune,6.87
+Vepery,2009-07-01,tune,7.44
+Vepery,2009-08-01,tune,7.37
+Vepery,2009-09-01,tune,7.43
+Vepery,2009-10-01,tune,7.54
+Vepery,2009-11-01,tune,5.17
+Vepery,2009-12-01,tune,4.85
+Vepery,2010-01-01,tune,6.23
+Vepery,2010-02-01,tune,6.46
+Vepery,2010-03-01,tune,6.58
+Vepery,2010-04-01,tune,6.83
+Vepery,2010-06-01,tune,6.68
+Vepery,2010-07-01,tune,6.24
+Vepery,2010-08-01,tune,5.92
+Vepery,2010-09-01,tune,6.1
+Vepery,2010-10-01,tune,6.55
+Vepery,2011-11-01,cal,5.4
+Vepery,2011-12-01,cal,5.46
+Vepery,2012-01-01,cal,6.88
+Vepery,2012-02-01,cal,6.55
+Vepery,2012-03-01,cal,6.74
+Vepery,2012-04-01,cal,6.78
+Vepery,2012-05-01,cal,8.69
+Vepery,2012-06-01,cal,8.71
+Vepery,2012-07-01,cal,7.67
+Vepery,2012-08-01,cal,8.95
+Vepery,2012-09-01,cal,6.95
+Vepery,2012-10-01,cal,7.55
+Vepery,2012-11-01,cal,5.35
+Vepery,2012-12-01,cal,4.53
+Vepery,2013-01-01,cal,7.2
+Vepery,2013-02-01,cal,7.45
+Vepery,2013-03-01,cal,5.11
+Vepery,2013-04-01,cal,5.35
+Vepery,2013-05-01,cal,5.51
+Vepery,2013-06-01,cal,4.85
+Vepery,2013-07-01,cal,7.33
+Vepery,2013-08-01,cal,8.05
+Vepery,2013-09-01,cal,7.39
+Vepery,2014-10-01,test,7.03
+Vepery,2014-11-01,test,2.25
+Vepery,2014-12-01,test,2.62
+Vepery,2015-01-01,test,2.35
+Vepery,2015-02-01,test,2.55
+Vepery,2015-03-01,test,2.79
+Vepery,2015-04-01,test,3.6
+Vepery,2015-05-01,test,3.65
+Vepery,2015-06-01,test,5.55
+Vepery,2015-07-01,test,7.45
+Vepery,2015-08-01,test,7.2
+Vepery,2015-09-01,test,7.1
+Vepery,2015-10-01,test,6.75
+Vepery,2015-11-01,test,7.65
+Vepery,2015-12-01,test,5.75
+Vepery,2016-01-01,test,6.29
+Vepery,2016-02-01,test,6.77
+Vepery,2016-03-01,test,7.22
+Vepery,2016-04-01,test,7.81
+Vepery,2016-05-01,test,7.9
+Vepery,2016-06-01,test,7.05
+Vepery,2016-07-01,test,7.58
+Vepery,2016-08-01,test,7.83
+Vepery,2016-09-01,test,7.95
+Vepery,2016-10-01,test,7.14
+Vepery,2016-11-01,test,4.55
+Vepery,2016-12-01,test,7.85
+Vepery,2017-01-01,test,7.57
+Vepery,2017-02-01,test,7.84
+Vepery,2017-03-01,test,7.95
+Vepery,2017-04-01,test,7.92
+Vepery,2017-05-01,test,7.96
+Vepery,2017-06-01,test,8.43
+Vepery,2017-07-01,test,8.56
+Vepery,2017-08-01,test,8.8
+Vepery,2017-09-01,test,7.45
+Vepery,2017-10-01,test,7.61
+Vepery,2017-11-01,test,5.35
+Vepery,2017-12-01,test,5.83
+Vepery,2018-01-01,test,3.49
+Vepery,2018-02-01,test,5.13
+Vepery,2018-03-01,test,4.45
+Vepery,2018-04-01,test,4.63
+Vepery,2018-05-01,test,5.53
+Vepery,2018-06-01,test,7.34
+Vepery,2018-07-01,test,6.96
+Vepery,2018-08-01,test,7.75
+Vepery,2018-09-01,test,5.15
+Vepery,2018-10-01,test,6.47
+Vepery,2018-11-01,test,6.36
+Vepery,2018-12-01,test,6.3
+Vepery,2019-01-01,test,4.04
+Vepery,2019-02-01,test,4.01
+Vepery,2019-03-01,test,4.18
+Vepery,2019-04-01,test,4.25
+Vepery,2019-05-01,test,7.06
+Vepery,2019-06-01,test,7.35
+Vepery,2019-07-01,test,7.92
+Vepery,2019-08-01,test,7.18
+Vepery,2019-09-01,test,7.68
+Vepery,2019-10-01,test,7.4

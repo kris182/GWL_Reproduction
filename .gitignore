@@ -1,0 +1,12 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+gwl_manual_quarterly_tamil-nadu-sw-gw_tn_1991_2020 (1).csv
+gwl_manual_quarterly_tamil-nadu-sw-gw_tn_1950_1990.csv
+
+*.pyc
+__pycache__/
+*.log

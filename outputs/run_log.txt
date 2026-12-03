@@ -1,0 +1,28 @@
+VERSIONS python 3.10.0 numpy 2.2.6 pandas 2.3.3 scipy 1.15.3 sklearn 1.7.2 xgboost 2.1.4 lightgbm 4.7.0 shap 0.49.1 matplotlib 3.10.9
+SENTINEL EVIDENCE {'n_exact_999.0': 95, 'max_value_below_999': 16.65, 'n_values_between_50_and_998.99': 0, 'n_negative': 5, 'min': -0.85, 'n_nan_raw': 0}
+INTERP HOLDOUT MAE 0.3552397342995169 n 276
+LINEAGE {"raw_rows_file_a": 175788, "raw_rows_file_b": 917463, "raw_rows_total": 1093251, "chennai_rows": 6714, "chennai_stations_raw": 31, "stations_after_saidapet_split": 32, "sentinel_evidence": {"n_exact_999.0": 95, "max_value_below_999": 16.65, "n_values_between_50_and_998.99": 0, "n_negative": 5, "min": -0.85, "n_nan_raw": 0}, "min_obs_rule": "records>=100 per station (counted BEFORE sentinel->NaN, after Saidapet split)", "stations_kept": 18, "stations_kept_names": ["Adayar", "Adayar Sports Club", "Andra Hopital", "Broad Way", "Chepauk", "Chepauk Pwd", "Govt. Estate", "Kotturpuram", "Lady Welligton School", "Mylapore", "Nochikuppam", "Perambur", "Rayapuram", "Saidapet_1", "Secretariat", "T.s.campus", "Tharamani", "Vepery"], "stations_dropped": {"Ayanavaram": 99, "Greenways Road": 99, "Koyambedu": 52, "Mint Work Shop": 65, "Mint-stanley Medical College": 90, "Nungambakkam": 52, "Peravallur": 52, "Pursawakkam": 52, "Saidapet_2": 96, "Salligramam": 52, "T.nagar": 52, "Thiruvotriyur Cyclone She": 1, "Tondiarpet": 52, "Velachery": 99}, "records_kept_stations": 5801, "sentinel_999_in_kept": 67, "nan_after_sentinel": 67, "duplicate_station_month_records": 7, "monthly_rows_after_dedup": 5794, "monthly_rows_nan": 66, "median_gap_days": 30.0, "monthly_grid_rows": 5803, "interpolated_cells(gap<=3)": 28, "cells_left_NaN(gap>3)": 47, "interp_holdout_n": 276, "interp_holdout_MAE_m": 0.3552397342995169, "windows_valid_before_boundary_drop": 5454, "windows_dropped_boundary_crossing": 601, "windows_final": 4853, "feature_columns": 78, "split_counts": {"train": 3770, "test": 618, "tune": 238, "cal": 227}}
+LEAKAGE ASSERTS PASSED: per-station chronological order train<tune<cal<test; masks disjoint
+SPLIT SIZES train/tune/cal/test 3770 238 227 618
+FIXED PARAMS RandomForest {'max_depth': None, 'min_samples_leaf': 1, 'max_features': 'sqrt'}
+FIXED PARAMS XGBoost {'max_depth': 5, 'learning_rate': 0.1, 'n_estimators': 200}
+FIXED PARAMS LightGBM {'max_depth': -1, 'learning_rate': 0.05, 'n_estimators': 100}
+TDSE run: RandomForest retrain_train+tune (13s)
+{"RMSE": 0.8650625266602352, "MAE": 0.5643606474271847, "R2": 0.8501592032371148} {"tau": 0.5311, "qhat": 1.7319, "w_max_cal": 8.8198, "eta": 2.2528, "PICP": 0.9595, "MPIW": 2.8769, "ECE_calibrated_conf": 0.2857, "ECE_raw_conf": 0.7102, "NRS": 0.3339, "naive_PICP": 0.9693, "naive_MPIW": 3.2559, "width_gain_vs_naive_pct": 11.6402, "tau_low": 0.1594, "tau_high": 0.266, "rho": 0.5583, "L_thresh": 0.6125}
+TDSE run: RandomForest train_only (17s)
+{"RMSE": 0.8661339718950244, "MAE": 0.5629609710517802, "R2": 0.8497877950972039} {"tau": 0.5317, "qhat": 1.8788, "w_max_cal": 10.1228, "eta": 2.4715, "PICP": 0.9644, "MPIW": 3.0998, "ECE_calibrated_conf": 0.2706, "ECE_raw_conf": 0.7113, "NRS": 0.3612, "naive_PICP": 0.9676, "naive_MPIW": 3.2338, "width_gain_vs_naive_pct": 4.1428, "tau_low": 0.2036, "tau_high": 0.2974, "rho": 0.4706, "L_thresh": 0.6722}
+TDSE run: XGBoost retrain_train+tune (19s)
+WARNING XGBoost/retrain_train+tune: ensemble sigma ~ 0 (max 5.33e-07); seeds give identical models -> TDSE not applicable
+{"RMSE": 0.828611683187483, "MAE": 0.5003944487006046, "R2": 0.8625207419052763} DEGENERATE_SIGMA
+TDSE run: XGBoost train_only (25s)
+WARNING XGBoost/train_only: ensemble sigma ~ 0 (max 5.33e-07); seeds give identical models -> TDSE not applicable
+{"RMSE": 0.8395725555979372, "MAE": 0.5051876856352417, "R2": 0.8588595355214617} DEGENERATE_SIGMA
+TDSE run: LightGBM retrain_train+tune (29s)
+WARNING LightGBM/retrain_train+tune: ensemble sigma ~ 0 (max 9.93e-16); seeds give identical models -> TDSE not applicable
+{"RMSE": 0.8156718974520291, "MAE": 0.5058484124468371, "R2": 0.8667810291326143} DEGENERATE_SIGMA
+TDSE run: LightGBM train_only (33s)
+WARNING LightGBM/train_only: ensemble sigma ~ 0 (max 9.93e-16); seeds give identical models -> TDSE not applicable
+{"RMSE": 0.8154683106006855, "MAE": 0.501981608624714, "R2": 0.8668475221580674} DEGENERATE_SIGMA
+SHAP top5 RandomForest [('gwl_t11', 0.41764513933033703), ('gwl_t10', 0.2463165249617442), ('gwl_t9', 0.197581033209105), ('gwl_t2', 0.14681441212588137), ('gwl_t0', 0.1257362718365398)]
+SHAP top5 XGBoost [('gwl_t11', 1.394914984703064), ('mcos_t0', 0.10944759100675583), ('gwl_t10', 0.08336911350488663), ('gwl_t1', 0.0773545578122139), ('monsoon_t0', 0.0625261589884758)]
+SHAP top5 LightGBM [('gwl_t11', 1.4077228113723537), ('mcos_t0', 0.1118870533405866), ('monsoon_t0', 0.07864773205680571), ('gwl_t1', 0.06895147241715201), ('gwl_t10', 0.05365186473478528)]

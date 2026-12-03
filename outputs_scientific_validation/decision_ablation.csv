@@ -1,0 +1,619 @@
+sid,date,risk_level,reliability_score,depletion_component,decision,decision_reason,ood_flag,decision_risk_only,reliability_informed_changed,ood_override_decision,ood_override_changed
+Adayar,2014-10-01,HIGH,0.43789385053005403,0.33832317073170753,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2014-11-01,HIGH,0.03108227080449228,0.19701219512195092,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2014-12-01,MODERATE,0.22611609399090965,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2015-01-01,MODERATE,0.3896973852315926,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2015-02-01,MODERATE,0.38984841982864976,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2015-03-01,LOW,0.4495932694912737,0.012621951219512024,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2015-04-01,MODERATE,0.4320856335201013,0.18887195121951245,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2015-05-01,MODERATE,0.440167122777045,0.1976219512195121,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2015-06-01,MODERATE,0.48075703750332954,0.24801829268292655,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2015-07-01,MODERATE,0.47461964472800194,0.32974695121951186,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2015-08-01,HIGH,0.4501446005019163,0.35582317073170683,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Adayar,2015-09-01,HIGH,0.36860412920326524,0.3323628048780493,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Adayar,2015-10-01,HIGH,0.34742424637962277,0.23219512195121955,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Adayar,2015-11-01,HIGH,0.34690082529034544,0.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2015-12-01,HIGH,0.3487024646912668,0.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2016-01-01,LOW,0.45141069550306495,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2016-02-01,MODERATE,0.4086935666920795,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2016-03-01,LOW,0.4560831823428216,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2016-04-01,LOW,0.4485771446800389,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2016-05-01,LOW,0.48755665863861464,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2016-06-01,LOW,0.4602110428290572,0.0374999999999998,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2016-07-01,LOW,0.48486545431914463,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2016-08-01,MODERATE,0.42323466617740296,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2016-09-01,MODERATE,0.4078909787482236,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2016-10-01,MODERATE,0.40212945384483684,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2016-11-01,MODERATE,0.41100281274124745,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2016-12-01,LOW,0.4722550202318492,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2017-01-01,LOW,0.48172472136207345,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2017-02-01,LOW,0.5275296752826363,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2017-03-01,LOW,0.5462733788145104,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2017-04-01,LOW,0.5276700959744177,0.013810975609756405,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2017-05-01,LOW,0.48319065524640425,0.05487804878048772,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2017-06-01,MODERATE,0.4466235372613354,0.2116158536585369,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2017-07-01,HIGH,0.41758521875323223,0.24274390243902474,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2017-08-01,HIGH,0.4299471192032792,0.30597560975609706,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2017-09-01,HIGH,0.45057597999534743,0.3967774390243906,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2017-10-01,HIGH,0.45084774079507267,0.3644817073170731,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2017-11-01,HIGH,0.3973540078241661,0.179420731707317,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2017-12-01,MODERATE,0.42969851677817145,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2018-01-01,LOW,0.46080380179524694,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2018-02-01,LOW,0.5280540720851356,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2018-03-01,LOW,0.5206110311469033,0.061920731707317093,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2018-04-01,LOW,0.5703533563785235,0.23155487804878067,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Adayar,2018-05-01,MODERATE,0.5669173699915235,0.30506097560975554,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2018-06-01,MODERATE,0.6208421550498945,0.38121951219512235,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2018-07-01,MODERATE,0.615300191491761,0.37341463414634163,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2018-08-01,MODERATE,0.584740394147952,0.4304573170731709,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2018-09-01,MODERATE,0.5044886888644463,0.3932621951219517,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2018-10-01,HIGH,0.48820526037672063,0.3990243902439025,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Adayar,2018-11-01,MODERATE,0.4057443402080304,0.16307926829268252,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Adayar,2018-12-01,HIGH,0.33181218799592005,0.13158536585365882,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2019-01-01,HIGH,0.39331629618521124,0.2550304878048782,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2019-02-01,HIGH,0.4258143777300666,0.4243597560975613,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2019-03-01,HIGH,0.4843255612775957,0.5659298780487813,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Adayar,2019-04-01,HIGH,0.6576276911671307,0.6837499999999991,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Adayar,2019-05-01,HIGH,0.6309034569048383,0.7059298780487796,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Adayar,2019-06-01,HIGH,0.6017397197156973,0.8029573170731702,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Adayar,2019-07-01,HIGH,0.44120914951926876,0.7161280487804873,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar,2019-08-01,HIGH,0.5572572870894525,0.840609756097561,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Adayar,2019-09-01,HIGH,0.5719126221420012,0.8549085365853655,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Adayar,2019-10-01,HIGH,0.4797892844608034,0.8347378048780479,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Adayar Sports Club,2019-08-01,HIGH,0.4316325801349229,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Adayar Sports Club,2019-09-01,HIGH,0.5274742687329718,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Adayar Sports Club,2019-10-01,HIGH,0.48819754169483226,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Andra Hopital,2015-12-01,MODERATE,0.46834362956878856,0.12635964912280762,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2016-01-01,LOW,0.5319092092571471,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2016-02-01,MODERATE,0.5161606312393516,0.1726754385964914,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2016-03-01,MODERATE,0.5254180188588307,0.36061403508771933,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2016-04-01,HIGH,0.48113656550662914,0.4815789473684222,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2016-05-01,HIGH,0.5190215777665,0.5799780701754387,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2016-06-01,HIGH,0.25151571254643595,0.6115570175438599,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2016-07-01,HIGH,0.4929135862706904,0.4299122807017546,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2016-08-01,MODERATE,0.4631841070160979,0.3192982456140352,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2016-09-01,MODERATE,0.47605429481134587,0.27960526315789463,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2016-10-01,LOW,0.48998798952953504,0.05574561403508752,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2016-11-01,LOW,0.5257880091961882,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2016-12-01,LOW,0.5278278606776313,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2017-01-01,LOW,0.5958770466956864,0.04179824561403409,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2017-02-01,LOW,0.5909528194147974,0.2535087719298247,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2017-03-01,MODERATE,0.4887270353539074,0.33557017543859685,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2017-04-01,MODERATE,0.6234563910814939,0.4009649122807024,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2017-05-01,HIGH,0.45943579878639984,0.5983333333333333,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2017-06-01,HIGH,0.42518573168231466,0.6250877192982461,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2017-07-01,HIGH,0.4369026305637391,0.6627192982456144,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2017-09-01,HIGH,0.45010603390783177,0.681228070175439,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2017-10-01,HIGH,0.4710780330146403,0.4331578947368412,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2017-11-01,HIGH,0.4152213749455637,0.27771929824561326,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2017-12-01,LOW,0.4891243245268865,0.024210526315789342,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2018-01-01,MODERATE,0.5017128743738318,0.16017543859649153,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2018-02-01,LOW,0.5820109727910375,0.20039473684210513,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2018-03-01,HIGH,0.5103994159140629,0.4580263157894744,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2018-04-01,HIGH,0.48748290151369167,0.7088377192982458,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Andra Hopital,2018-05-01,HIGH,0.5452191284444569,0.7726754385964905,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Andra Hopital,2018-07-01,HIGH,0.5087174558495725,0.7018859649122807,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Andra Hopital,2018-08-01,HIGH,0.476784647928859,0.6154385964912279,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2018-09-01,HIGH,0.4514620167180488,0.49736842105263157,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2018-10-01,HIGH,0.47546409413364765,0.3579385964912285,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2018-11-01,LOW,0.47072647806174234,0.02017543859649076,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2018-12-01,LOW,0.47716628832571184,0.03907894736842075,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Andra Hopital,2019-01-01,MODERATE,0.4879012233350615,0.19600877192982433,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2019-02-01,MODERATE,0.5463683448346897,0.42802631578947403,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Andra Hopital,2019-03-01,HIGH,0.5356632254959635,0.5692324561403509,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Andra Hopital,2019-04-01,HIGH,0.5370684391588156,0.8447587719298256,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Andra Hopital,2019-05-01,HIGH,0.5218336619747634,0.9169736842105269,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Andra Hopital,2019-06-01,HIGH,0.4307742468814712,0.9384210526315795,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2019-07-01,HIGH,0.38577539704766445,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2019-08-01,HIGH,0.4376348241872721,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2019-09-01,HIGH,0.4327468539590662,0.8596052631578951,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Andra Hopital,2019-10-01,HIGH,0.44313932461716105,0.5073245614035088,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2014-10-01,HIGH,0.3521770032473067,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2014-11-01,HIGH,0.396729159916635,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2014-12-01,HIGH,0.37598377315374704,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-01-01,HIGH,0.3954775860382219,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-02-01,HIGH,0.4139162706451937,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-03-01,HIGH,0.39331713552571984,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-04-01,HIGH,0.42332409959581785,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-05-01,HIGH,0.4074781933253988,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-06-01,HIGH,0.4846426972633442,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2015-07-01,HIGH,0.5081718102918419,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2015-08-01,HIGH,0.44881844478277744,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-09-01,HIGH,0.4516497362744266,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-10-01,HIGH,0.43522419791465433,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2015-11-01,HIGH,0.47397245380609304,0.4251923076923078,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2015-12-01,HIGH,0.4421882631663133,0.3421153846153841,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2016-01-01,MODERATE,0.556369597526626,0.4102884615384614,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Broad Way,2016-02-01,HIGH,0.5283303215629226,0.45788461538461533,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2016-03-01,HIGH,0.5787275112363389,0.5735576923076923,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2016-04-01,HIGH,0.5527550047418567,0.7952884615384612,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2016-05-01,HIGH,0.5504506319338218,0.9923076923076923,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2016-06-01,HIGH,0.4927603126829633,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2016-07-01,HIGH,0.5172668407570856,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2016-08-01,HIGH,0.5143361457646812,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2016-09-01,HIGH,0.55314302435494,0.7338461538461533,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2016-10-01,HIGH,0.48269198218304293,0.3966346153846157,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2016-11-01,LOW,0.5298963764983867,0.06884615384615331,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Broad Way,2016-12-01,LOW,0.5036010999751477,0.11355769230769197,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Broad Way,2017-01-01,HIGH,0.4784765012616029,0.5128846153846148,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2017-02-01,HIGH,0.5275300525514415,0.6399038461538465,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2017-03-01,HIGH,0.5148871168085011,0.7720192307692307,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-04-01,HIGH,0.55080749055696,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-05-01,HIGH,0.5360762426070477,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-06-01,HIGH,0.4880617951477387,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-07-01,HIGH,0.6248401149607334,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-08-01,HIGH,0.554858839257504,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-09-01,HIGH,0.5693958274874354,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-10-01,HIGH,0.5644031865167374,0.8401923076923076,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2017-11-01,HIGH,0.2702197131680015,0.567307692307692,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2017-12-01,MODERATE,0.06870099773411893,0.4685576923076928,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Broad Way,2018-01-01,HIGH,0.5342205440007146,0.5896153846153848,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2018-02-01,HIGH,0.4714618852729322,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2018-03-01,HIGH,0.5095556171770197,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2018-04-01,HIGH,0.5109950876119717,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2018-05-01,HIGH,0.5529922235818805,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2018-06-01,HIGH,0.5125848305310415,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2018-07-01,HIGH,0.4198335693062762,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Broad Way,2018-08-01,HIGH,0.46600000509114214,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Broad Way,2018-09-01,HIGH,0.5037446465162473,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2018-10-01,HIGH,0.49627212468009013,0.6497115384615388,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2018-11-01,MODERATE,0.5220747951234221,0.36269230769230787,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Broad Way,2018-12-01,HIGH,0.516837072655873,0.5796153846153849,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Broad Way,2019-01-01,HIGH,0.48370805938751155,0.9557692307692314,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2019-02-01,HIGH,0.5482683405854015,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Broad Way,2019-03-01,HIGH,0.48981784546396934,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk,2017-02-01,MODERATE,0.5437129673953663,0.42519130434782615,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2017-03-01,MODERATE,0.5703270152611796,0.47558260869565194,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2017-04-01,HIGH,0.5518930357358283,0.5366666666666668,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk,2017-05-01,HIGH,0.5959377345638726,0.5685304347826085,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk,2017-06-01,MODERATE,0.6333855150094282,0.5385855072463759,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2017-07-01,MODERATE,0.6410034106706896,0.542715942028985,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2017-08-01,MODERATE,0.6026275374546659,0.5025072463768115,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2017-09-01,MODERATE,0.6160559730462682,0.5059652173913047,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2017-10-01,HIGH,0.4574017714364173,0.3631884057971015,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk,2017-11-01,MODERATE,0.34087576666801506,0.2114985507246373,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2017-12-01,LOW,0.48321245205404,0.046924637681159315,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Chepauk,2018-01-01,LOW,0.4784742300647466,0.06156811594202891,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Chepauk,2018-02-01,MODERATE,0.5895829629750107,0.32248115942028915,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2018-03-01,MODERATE,0.5852208963430274,0.42561739130434695,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2018-04-01,MODERATE,0.5758992112494071,0.4621391304347826,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2018-05-01,MODERATE,0.6112532636722555,0.5655188405797098,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2018-06-01,HIGH,0.5843317085269689,0.580878260869565,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk,2018-07-01,HIGH,0.5428576738952698,0.5445217391304347,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk,2018-08-01,HIGH,0.5566190819798513,0.5220956521739131,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk,2018-09-01,HIGH,0.5436232456116824,0.49394492753623237,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk,2018-10-01,HIGH,0.48933008728588656,0.418330434782608,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk,2018-11-01,MODERATE,0.42639567956168944,0.19706666666666584,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2018-12-01,MODERATE,0.5007453548580576,0.1476057971014493,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk,2019-01-01,MODERATE,0.4800865714394375,0.32215072463768035,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk Pwd,2015-12-01,MODERATE,0.06355348141121227,0.416370656370657,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk Pwd,2016-01-01,HIGH,0.44307911310501885,0.3076100386100385,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2016-02-01,HIGH,0.4592047094824289,0.47277992277992276,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2016-03-01,HIGH,0.4503349874162873,0.6507490347490351,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2016-04-01,HIGH,0.5004646078654341,0.8248069498069504,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2016-05-01,HIGH,0.6029204725923134,0.82030888030888,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2016-06-01,HIGH,0.5296749894584486,0.9360849420849418,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2016-07-01,HIGH,0.4617272404303977,0.8957799227799226,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2016-08-01,HIGH,0.5401762407138593,0.7866409266409273,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2016-09-01,HIGH,0.481992896098504,0.681544401544402,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2016-10-01,HIGH,0.4817811693275112,0.6387644787644794,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk Pwd,2016-11-01,HIGH,0.3754563172967577,0.08498069498069497,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2016-12-01,HIGH,0.40502763909371287,0.3111583011583011,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2017-01-01,HIGH,0.47357757078767015,0.5683745173745173,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk Pwd,2017-02-01,HIGH,0.4736013391533715,0.6021042471042471,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk Pwd,2017-03-01,HIGH,0.534300743300865,0.6582355212355214,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk Pwd,2017-04-01,HIGH,0.5927841776781463,0.7911583011583015,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2017-05-01,HIGH,0.6193028822184258,0.8801930501930493,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2017-06-01,HIGH,0.5728584971813029,0.8534749034749037,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2017-07-01,HIGH,0.45983187792003716,0.9742857142857149,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2017-08-01,HIGH,0.49307986520551716,0.8653667953667961,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2017-09-01,HIGH,0.4805743903973245,0.9668725868725873,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2017-10-01,HIGH,0.3656707740386805,0.5929343629343631,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2017-11-01,HIGH,0.3692322227181098,0.4155598455598445,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2017-12-01,MODERATE,0.4115457628457978,0.16520463320463358,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk Pwd,2018-01-01,MODERATE,0.4539620556416713,0.19544015444015467,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Chepauk Pwd,2018-02-01,HIGH,0.48188928476654713,0.5663127413127418,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Chepauk Pwd,2018-03-01,HIGH,0.4831628473979358,0.7050308880308882,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2018-04-01,HIGH,0.5268784522179529,0.7929729729729733,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2018-05-01,HIGH,0.5594602965472263,0.8395752895752897,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2018-06-01,HIGH,0.4168636928165092,0.9309652509652511,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2018-07-01,HIGH,0.4564375283957562,0.9632818532818541,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2018-08-01,HIGH,0.4485111206347004,0.9537490347490354,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2018-09-01,HIGH,0.3717731120212378,0.8279266409266414,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2018-10-01,HIGH,0.3420243082115019,0.5573976833976833,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2018-11-01,HIGH,0.34835439774820637,0.2629729729729729,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2018-12-01,HIGH,0.4466292441784808,0.40186100386100376,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2019-01-01,HIGH,0.4454510515139303,0.4916872586872591,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2019-02-01,HIGH,0.5385230203185365,0.716583011583012,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2019-03-01,HIGH,0.5241764430980848,0.9329459459459472,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2019-04-01,HIGH,0.5020898099705035,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2019-05-01,HIGH,0.5363490908264721,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2019-06-01,HIGH,0.4951428434952911,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2019-07-01,HIGH,0.4178018087352084,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Chepauk Pwd,2019-08-01,HIGH,0.47077075662240286,0.9637528957528959,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2019-09-01,HIGH,0.47955374567695586,0.8563436293436291,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Chepauk Pwd,2019-10-01,HIGH,0.4314946859709479,0.7652123552123551,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2015-12-01,HIGH,0.03302093558720637,0.6398759689922485,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-01-01,HIGH,0.31650439979020467,0.18094883720930185,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-02-01,HIGH,0.3754280472297807,0.23165581395348825,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-03-01,HIGH,0.3788745552834918,0.34200930232558086,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-04-01,HIGH,0.4249978248422682,0.5429333333333326,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-05-01,HIGH,0.48802340310950465,0.6284496124031003,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Govt. Estate,2016-06-01,HIGH,0.4528546350343138,0.6411534883720927,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-07-01,HIGH,0.43149969237994856,0.5214604651162791,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-08-01,HIGH,0.48075318757262453,0.4613333333333335,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Govt. Estate,2016-09-01,HIGH,0.4806424314918224,0.4912403100775198,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Govt. Estate,2016-10-01,HIGH,0.4011293582471697,0.4295503875968988,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2016-11-01,HIGH,0.32936368152058026,0.13953488372093,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Govt. Estate,2016-12-01,HIGH,0.3945682247700907,0.18418294573643432,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2017-01-01,HIGH,0.4701989569975388,0.3863875968992247,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2017-02-01,HIGH,0.49710053816301025,0.5502635658914723,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Govt. Estate,2017-03-01,HIGH,0.5736163874503764,0.6576744186046514,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Govt. Estate,2017-04-01,HIGH,0.47749156791398445,0.845503875968991,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2017-05-01,HIGH,0.5179094739242271,0.8241860465116271,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2017-06-01,HIGH,0.46751214216573717,0.8885364341085271,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2017-07-01,HIGH,0.4423833156849786,0.9218914728682163,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2017-08-01,HIGH,0.45797308590409597,0.9752248062015495,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2017-09-01,HIGH,0.4513266181261263,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2017-10-01,HIGH,0.47363785022767746,0.9953488372093021,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2017-11-01,HIGH,0.3236214338844219,0.7158945736434108,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2017-12-01,HIGH,0.3247648227525273,0.5997209302325582,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2018-01-01,HIGH,0.3322354125743051,0.4269860465116271,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2018-02-01,HIGH,0.36161787946689783,0.5973953488372088,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2018-03-01,HIGH,0.4584786163609344,0.7582945736434124,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2018-04-01,HIGH,0.51416777140755,0.925953488372094,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2018-05-01,HIGH,0.541003993148551,0.9902015503875963,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2018-06-01,HIGH,0.4922556596843342,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2018-07-01,HIGH,0.5255949011299567,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2018-08-01,HIGH,0.49363081614471793,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2018-09-01,HIGH,0.48287962902438164,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Govt. Estate,2018-10-01,HIGH,0.4513671513484466,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Govt. Estate,2018-11-01,HIGH,0.2728708749429839,0.6710480620155037,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2018-12-01,HIGH,0.3009380205429561,0.8461395348837198,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2019-01-01,HIGH,0.3135218091021131,0.8823968992248057,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2019-02-01,HIGH,0.40765523614269084,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2019-03-01,HIGH,0.42142494285505744,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2019-04-01,HIGH,0.40668245107856027,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Govt. Estate,2019-05-01,HIGH,0.47976000872557184,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Govt. Estate,2019-06-01,HIGH,0.430180820281554,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Govt. Estate,2019-07-01,HIGH,0.426448578867811,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Govt. Estate,2019-08-01,HIGH,0.40640730548358084,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Govt. Estate,2019-09-01,HIGH,0.35366222198165836,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Govt. Estate,2019-10-01,HIGH,0.33292416764817273,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Kotturpuram,2019-08-01,HIGH,0.2581526085205697,0.5548395061728386,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Kotturpuram,2019-09-01,HIGH,0.27772947792410596,0.4294074074074069,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Kotturpuram,2019-10-01,HIGH,0.26228214357455654,0.24162962962962967,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Lady Welligton School,2015-12-01,HIGH,0.343970998040999,0.20367684478371526,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2016-01-01,MODERATE,0.379583915761024,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2016-02-01,HIGH,0.3772611224858438,0.10984223918575099,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2016-03-01,MODERATE,0.39916125410630227,0.14662849872773523,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2016-04-01,HIGH,0.41691296110501824,0.2408015267175564,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Lady Welligton School,2016-05-01,HIGH,0.44757863484684535,0.40304834605597917,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Lady Welligton School,2016-06-01,HIGH,0.4248016560533911,0.4630916030534351,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2016-07-01,HIGH,0.45215633490412,0.4274961832061061,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2016-08-01,HIGH,0.42296803460893245,0.3215445292620865,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2016-09-01,HIGH,0.3930182993619269,0.26828244274809177,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2016-10-01,HIGH,0.4341716802450679,0.30840966921119684,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Lady Welligton School,2016-11-01,HIGH,0.33065184055055785,0.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2016-12-01,MODERATE,0.41652854994189303,0.006463104325699937,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2017-01-01,MODERATE,0.42216467835455124,0.13073791348600491,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2017-02-01,MODERATE,0.4665271897777854,0.24168447837150112,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2017-03-01,MODERATE,0.5735555286732632,0.3297964376590339,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2017-04-01,MODERATE,0.5375983679319365,0.38353435114503787,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2017-05-01,MODERATE,0.6455436003008415,0.4309923664122135,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2017-06-01,MODERATE,0.5779765996340054,0.468226463104325,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Lady Welligton School,2017-07-01,HIGH,0.421377681593592,0.43368956743002435,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2017-08-01,HIGH,0.36938906589005693,0.5215521628498728,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2017-09-01,HIGH,0.4729014961374321,0.5524173027989817,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Lady Welligton School,2017-10-01,HIGH,0.46343501695996736,0.542396946564886,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2017-11-01,HIGH,0.35781222687261577,0.3938167938931292,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2017-12-01,HIGH,0.36524284038117383,0.20986005089058463,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2018-01-01,HIGH,0.35524121444560564,0.10925445292620843,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2018-02-01,HIGH,0.3977052223820162,0.37464376590330833,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2018-03-01,HIGH,0.43014967801542237,0.41788804071246866,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2018-04-01,HIGH,0.4955457905747286,0.520776081424937,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Lady Welligton School,2018-05-01,HIGH,0.5862595286297675,0.585852417302798,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Lady Welligton School,2018-06-01,HIGH,0.5641111913727065,0.6681679389312974,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Lady Welligton School,2018-07-01,HIGH,0.5700565570663515,0.6785496183206096,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Lady Welligton School,2018-08-01,HIGH,0.5109941924687991,0.7076335877862588,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Lady Welligton School,2018-09-01,HIGH,0.5719774438395007,0.7232061068702291,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Lady Welligton School,2018-10-01,HIGH,0.5035977356948858,0.6862849872773527,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Lady Welligton School,2018-11-01,HIGH,0.3176948611445501,0.44142493638676783,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2018-12-01,HIGH,0.31643535064717904,0.45732824427480856,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2019-01-01,HIGH,0.3436254090225573,0.550592875318066,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2019-02-01,HIGH,0.4617358502872822,0.7481424936386765,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Lady Welligton School,2019-03-01,HIGH,0.5681821866788501,0.8116284987277361,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Lady Welligton School,2019-04-01,HIGH,0.6006336816824027,0.8429516539440183,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Lady Welligton School,2019-05-01,HIGH,0.5660733898364131,0.8291094147582682,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Lady Welligton School,2019-06-01,HIGH,0.5876217010921548,0.8441475826971993,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Lady Welligton School,2019-07-01,HIGH,0.5075789253701745,0.8818575063613217,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Lady Welligton School,2019-08-01,HIGH,0.41346052788050996,0.8929770992366398,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Lady Welligton School,2019-09-01,HIGH,0.4639017569375944,0.9192366412213732,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Lady Welligton School,2019-10-01,HIGH,0.3851977466652856,0.8874045801526718,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Mylapore,2014-10-01,MODERATE,0.4602081947761593,0.16699958385351624,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2014-11-01,LOW,0.4819563079716171,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2014-12-01,LOW,0.5194968195445048,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2015-01-01,LOW,0.5804763826680845,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2015-02-01,LOW,0.6015456074194017,0.020224719101123955,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2015-03-01,LOW,0.6114487506681712,0.0847690387016226,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2015-04-01,LOW,0.6089243690452009,0.15389096962130658,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2015-05-01,LOW,0.5531030224579458,0.18285476487723587,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2015-06-01,MODERATE,0.5309207696723556,0.28135663753641205,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2015-07-01,MODERATE,0.5619340217936015,0.42875572201414935,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2015-08-01,MODERATE,0.5532089295422602,0.4051186017478149,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2015-09-01,MODERATE,0.5422509728474542,0.375738660008323,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2015-10-01,MODERATE,0.48757702357467236,0.13478984602580074,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2015-11-01,MODERATE,0.41995852653585397,0.03803578859758567,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2015-12-01,MODERATE,0.42655634084417277,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2016-01-01,LOW,0.5459993436369736,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2016-02-01,LOW,0.5684055010256069,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2016-03-01,LOW,0.5131522887928746,0.012205576362879859,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2016-04-01,LOW,0.5742708430870179,0.11131918435289224,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2016-05-01,MODERATE,0.5644301019953041,0.24523512276321252,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2016-06-01,MODERATE,0.5359949891357627,0.2640865584685799,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2016-07-01,MODERATE,0.5379556343217847,0.25734498543487316,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2016-08-01,MODERATE,0.5242067773680724,0.19180191427382387,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2016-09-01,MODERATE,0.46915688472335304,0.2012484394506872,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2016-10-01,LOW,0.46031290904239774,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2016-11-01,MODERATE,0.43475992103618194,0.0,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2016-12-01,LOW,0.49983437673316833,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2017-01-01,LOW,0.5518077009999534,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2017-02-01,LOW,0.6109037568971195,0.035289221806076285,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2017-03-01,LOW,0.521504950964097,0.14531835205992516,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2017-04-01,MODERATE,0.1190716713383551,0.29234290470245533,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2017-05-01,HIGH,0.40131747290069314,0.5656263004577615,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2017-06-01,HIGH,0.373867260702176,0.5073657927590515,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2017-07-01,HIGH,0.40000467875172974,0.523761964211402,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2017-08-01,HIGH,0.4179628568173449,0.5653349979192679,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2017-09-01,HIGH,0.39975346967694253,0.5835622138992931,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2017-10-01,HIGH,0.4129567239892707,0.4022055763628795,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2017-11-01,HIGH,0.4068018851021775,0.24203079483978318,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2017-12-01,LOW,0.47626435440089626,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2018-01-01,LOW,0.4984195785799811,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Mylapore,2018-02-01,MODERATE,0.4901372252882545,0.13670411985018707,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2018-03-01,MODERATE,0.5278240465399302,0.27032875572201415,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2018-04-01,HIGH,0.48825700830985297,0.43718268830628415,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Mylapore,2018-05-01,HIGH,0.5073892431925846,0.4682480233042029,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Mylapore,2018-06-01,HIGH,0.5384079360885837,0.5423304203079484,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Mylapore,2018-07-01,HIGH,0.5258685525022123,0.5389929255097794,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Mylapore,2018-08-01,HIGH,0.47707898972158097,0.496962130669996,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Mylapore,2018-09-01,HIGH,0.48143541170160126,0.5188930503537243,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Mylapore,2018-10-01,HIGH,0.4377088166627919,0.4217644610903029,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2018-11-01,MODERATE,0.4090304727008088,0.07457344985434827,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2018-12-01,MODERATE,0.44640871306681107,0.080274656679151,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2019-01-01,MODERATE,0.4502858459919314,0.17032875572201378,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Mylapore,2019-02-01,HIGH,0.4759755917435301,0.44719101123595495,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Mylapore,2019-03-01,HIGH,0.45745058081899087,0.641281731169371,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2019-04-01,HIGH,0.45065901935856095,0.7773200166458605,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2019-05-01,HIGH,0.5102829538312118,0.8460258010819812,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Mylapore,2019-06-01,HIGH,0.5354265017846154,0.8920099875156062,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Mylapore,2019-07-01,HIGH,0.5152922963447815,0.930004161464835,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Mylapore,2019-08-01,HIGH,0.5189835792427688,0.9757386600083222,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Mylapore,2019-09-01,HIGH,0.44529095671368907,0.7085726175613811,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Mylapore,2019-10-01,HIGH,0.45233846238029596,0.5287973366625055,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Nochikuppam,2019-06-01,HIGH,0.5686531219421617,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Nochikuppam,2019-07-01,HIGH,0.44699848279726073,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Nochikuppam,2019-08-01,HIGH,0.4998055901358721,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Nochikuppam,2019-09-01,HIGH,0.5223742450551694,0.8591641490433024,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Nochikuppam,2019-10-01,HIGH,0.4628311568384543,0.7654582074521658,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Perambur,2019-06-01,HIGH,0.018278434131051607,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Perambur,2019-07-01,HIGH,0.02697496586506514,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Perambur,2019-08-01,HIGH,0.028660174586320218,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Perambur,2019-09-01,HIGH,0.03378324929646605,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Perambur,2019-10-01,HIGH,0.052767621090655345,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Rayapuram,2019-01-01,HIGH,0.4062845931938056,0.5708102667337694,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Rayapuram,2019-02-01,HIGH,0.5045802491196746,0.7178158027176643,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Rayapuram,2019-03-01,HIGH,0.5276113944186428,0.7317815802717662,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Rayapuram,2019-04-01,HIGH,0.5910870735962647,0.7322848515349766,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Rayapuram,2019-05-01,HIGH,0.6159342511579398,0.7876446904881723,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Rayapuram,2019-06-01,HIGH,0.48760307615722254,0.8327881227981873,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Rayapuram,2019-07-01,HIGH,0.4948901712546286,0.8134625062908895,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Rayapuram,2019-08-01,HIGH,0.46308630052725036,0.8889028686461995,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Rayapuram,2019-10-01,HIGH,0.33704879095416906,0.7654755913437342,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2015-12-01,HIGH,0.27462733140937967,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-01-01,HIGH,0.3030682714228518,0.8528822055137835,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-02-01,HIGH,0.34914081675702757,0.9997619047619046,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-03-01,HIGH,0.38340083165099237,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Saidapet_1,2016-04-01,HIGH,0.40820968060901813,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-05-01,HIGH,0.4380479804009531,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-06-01,HIGH,0.41982902311499376,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-07-01,HIGH,0.37266987321677897,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-08-01,HIGH,0.34890118713868407,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-09-01,HIGH,0.3810546716613825,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-10-01,HIGH,0.35940366335651647,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-11-01,HIGH,0.1817189950446839,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Saidapet_1,2016-12-01,HIGH,0.27712820478640143,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Saidapet_1,2017-01-01,HIGH,0.308985753625875,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Saidapet_1,2017-02-01,HIGH,0.3211362566215163,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Saidapet_1,2017-03-01,HIGH,0.33693979362341286,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Saidapet_1,2017-04-01,HIGH,0.33589345863265363,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2015-12-01,HIGH,0.3772614385387267,0.3422937249666226,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2016-01-01,MODERATE,0.47150854209432785,0.06679305740987973,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Secretariat,2016-02-01,MODERATE,0.44494449712047723,0.16571962616822447,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Secretariat,2016-03-01,MODERATE,0.48301866687185047,0.35889185580774274,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Secretariat,2016-04-01,HIGH,0.47817656033365763,0.4576448598130838,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2016-05-01,HIGH,0.5220302070073709,0.5190093457943923,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2016-06-01,HIGH,0.5636748229005429,0.5490841121495323,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2016-07-01,HIGH,0.5267463929059427,0.5523524699599462,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2016-08-01,MODERATE,0.5698837569131605,0.5137943925233639,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Secretariat,2016-09-01,HIGH,0.5898211780004062,0.622098798397863,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2016-10-01,HIGH,0.43330104307377093,0.42612016021361787,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2016-11-01,HIGH,0.3447114143701248,0.17377570093457936,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2016-12-01,HIGH,0.3448673659290691,0.19026168224299114,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2017-01-01,HIGH,0.38498641418423474,0.4714018691588784,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2017-02-01,HIGH,0.43316244927049613,0.5076368491321763,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2017-03-01,HIGH,0.42889852127222616,0.5913217623497988,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2017-04-01,HIGH,0.4776047174730798,0.5727503337783708,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2017-05-01,HIGH,0.48829825160403134,0.6139385847797058,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2017-06-01,HIGH,0.5056989408006547,0.7013885180240321,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Secretariat,2017-07-01,HIGH,0.3604268624154605,0.685046728971962,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Secretariat,2017-08-01,HIGH,0.49139135376119114,0.7208277703604798,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Secretariat,2017-09-01,HIGH,0.5177932093794358,0.7074766355140182,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Secretariat,2017-10-01,HIGH,0.4482558503840081,0.6162082777036046,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2017-11-01,HIGH,0.36091412242443505,0.48434712950600806,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2017-12-01,HIGH,0.364154329733678,0.15751668891855763,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2018-01-01,HIGH,0.341983350284771,0.28662216288384523,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2018-02-01,HIGH,0.43079623160748215,0.38232309746328486,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2018-03-01,HIGH,0.4128084358535796,0.5987983978638183,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2018-04-01,HIGH,0.5596694013930426,0.6112950600801063,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",True,Collect More Data,True,Verify OOD,True
+Secretariat,2018-05-01,HIGH,0.5864447252690045,0.6508678237650188,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2018-06-01,HIGH,0.5682197184183877,0.6548464619492659,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2018-07-01,HIGH,0.527820530652704,0.7090253671562089,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Secretariat,2018-08-01,HIGH,0.40964750929596416,0.5279839786381848,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2018-09-01,HIGH,0.49038169832236783,0.6262483311081429,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",True,Collect More Data,True,Verify OOD,True
+Secretariat,2018-10-01,HIGH,0.4263178221547449,0.5769612817089451,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2018-11-01,HIGH,0.3426779073333045,0.45490520694258935,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2018-12-01,HIGH,0.3774329575190637,0.48082777036048063,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2019-01-01,HIGH,0.4173057442039516,0.3332176234979965,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2019-02-01,HIGH,0.45143496216960544,0.5574899866488653,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2019-03-01,HIGH,0.47276201059708445,0.6318558077436581,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2019-04-01,HIGH,0.4126672116736348,0.7068357810413882,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Secretariat,2019-05-01,HIGH,0.5178874368622983,0.6620293724966613,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",True,Collect More Data,True,Verify OOD,True
+Secretariat,2019-06-01,HIGH,0.5546646267079894,0.7359679572763682,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Secretariat,2019-07-01,HIGH,0.4879177443529339,0.7113484646194923,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Secretariat,2019-08-01,HIGH,0.5505716425094397,0.6738317757009349,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Secretariat,2019-09-01,HIGH,0.57634300529965,0.6598291054739651,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Secretariat,2019-10-01,HIGH,0.46929895825687973,0.6334846461949255,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+T.s.campus,2014-10-01,MODERATE,0.5577095522668352,0.37346153846153846,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2014-11-01,LOW,0.5707406130347747,0.15138461538461545,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2014-12-01,LOW,0.5786921917893492,0.04561538461538472,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2015-01-01,MODERATE,0.5456880937871668,0.38538461538461544,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2015-02-01,MODERATE,0.611932751601726,0.40115384615384725,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2015-03-01,MODERATE,0.6607954587155233,0.37392307692307725,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2015-04-01,MODERATE,0.681824041884628,0.42300000000000004,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2015-05-01,MODERATE,0.7374716603207302,0.4812307692307697,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2015-06-01,MODERATE,0.6898290299540051,0.5570000000000005,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2015-07-01,MODERATE,0.69609081831703,0.580384615384616,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2015-08-01,HIGH,0.07968780081551954,0.6391538461538467,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+T.s.campus,2015-09-01,HIGH,0.4425373611449814,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+T.s.campus,2015-10-01,HIGH,0.3978676158415176,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+T.s.campus,2015-11-01,HIGH,0.3789460942898966,0.3993846153846148,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+T.s.campus,2015-12-01,LOW,0.45811213419559466,0.024076923076922985,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2016-01-01,MODERATE,0.4812688199405896,0.24523076923077006,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2016-02-01,MODERATE,0.5006737338116198,0.3295384615384621,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",True,Cautious Monitoring,False,Verify OOD,True
+T.s.campus,2016-03-01,MODERATE,0.5398695510206623,0.3956153846153846,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",True,Cautious Monitoring,False,Verify OOD,True
+T.s.campus,2016-04-01,HIGH,0.5164853916573486,0.5766153846153859,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+T.s.campus,2016-05-01,HIGH,0.4797622018654432,0.7843846153846153,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2016-06-01,HIGH,0.504921575349142,0.7966923076923067,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2016-07-01,HIGH,0.4486190404863756,0.8146153846153839,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+T.s.campus,2016-08-01,HIGH,0.47218413431764517,0.576384615384615,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+T.s.campus,2016-09-01,HIGH,0.5034421612397959,0.4579999999999996,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",True,Collect More Data,True,Verify OOD,True
+T.s.campus,2016-10-01,LOW,0.5391070151549444,0.017923076923076486,Continue Normal Pumping,LOW risk,True,Continue Normal Pumping,False,Verify OOD,True
+T.s.campus,2016-11-01,LOW,0.6323568187391326,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2016-12-01,LOW,0.619075750444856,0.0,Continue Normal Pumping,LOW risk,True,Continue Normal Pumping,False,Verify OOD,True
+T.s.campus,2017-01-01,LOW,0.5481491784602045,0.08800000000000022,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2017-02-01,LOW,0.6179295062504971,0.22415384615384623,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2017-03-01,LOW,0.6156341479458137,0.2598461538461532,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2017-04-01,MODERATE,0.621754022617189,0.4302307692307688,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2017-05-01,MODERATE,0.6596508515465103,0.5240769230769231,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2017-06-01,MODERATE,0.6163855970873711,0.43876923076923025,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2017-07-01,MODERATE,0.6690232765667925,0.4729999999999998,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2017-08-01,LOW,0.6723612660564325,0.3666923076923076,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2017-09-01,MODERATE,0.5846845491552835,0.4678461538461539,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+T.s.campus,2017-10-01,LOW,0.5513925732162663,0.1940000000000003,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2017-11-01,LOW,0.08439917130251395,0.16399999999999954,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2017-12-01,LOW,0.6042519727815064,0.0,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2018-01-01,LOW,0.5469838289964878,0.1399230769230767,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+T.s.campus,2018-02-01,MODERATE,0.5764301073965885,0.35761538461538467,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",True,Cautious Monitoring,False,Verify OOD,True
+T.s.campus,2018-03-01,HIGH,0.5864068046118481,0.6313846153846147,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+T.s.campus,2018-04-01,HIGH,0.5588706505505296,0.7596923076923079,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2018-05-01,HIGH,0.638430367314746,0.8770000000000004,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2018-06-01,HIGH,0.491993154458046,0.9316923076923094,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2018-07-01,HIGH,0.6294141314488972,0.8036923076923081,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2018-08-01,HIGH,0.5352957054765761,0.7830769230769238,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2018-09-01,HIGH,0.6088724248085979,0.7558461538461541,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+T.s.campus,2018-10-01,HIGH,0.5276060222892234,0.5668461538461539,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+T.s.campus,2018-11-01,HIGH,0.4312498186515001,0.28630769230769304,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+T.s.campus,2018-12-01,HIGH,0.5192586618876822,0.45684615384615407,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+T.s.campus,2019-01-01,HIGH,0.5454340584868846,0.7306153846153846,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-02-01,HIGH,0.6158548549000651,0.9307692307692316,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-03-01,HIGH,0.6040485395051906,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-04-01,HIGH,0.5411765687282383,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-05-01,HIGH,0.584516100123137,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-06-01,HIGH,0.5924985953826429,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-07-01,HIGH,0.5866802910486922,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-08-01,HIGH,0.6096347416799595,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-09-01,HIGH,0.611959115860953,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+T.s.campus,2019-10-01,HIGH,0.5141172556838353,0.7672307692307703,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Tharamani,2017-05-01,HIGH,0.6271431924590021,0.7546596858638742,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Tharamani,2017-06-01,HIGH,0.5508509653481458,0.9558115183246071,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Tharamani,2017-07-01,HIGH,0.528178398203912,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Tharamani,2017-08-01,HIGH,0.48753059209474503,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Tharamani,2017-09-01,HIGH,0.45172432398006396,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Tharamani,2017-10-01,HIGH,0.46503974935153003,0.5626178010471204,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Tharamani,2017-11-01,LOW,0.5997997682198618,0.09759162303664916,Continue Normal Pumping,LOW risk,False,Continue Normal Pumping,False,Continue Normal Pumping,False
+Tharamani,2017-12-01,MODERATE,0.5473044205401307,0.2189528795811519,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Tharamani,2018-01-01,MODERATE,0.5193937273473114,0.3698429319371734,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Tharamani,2018-02-01,MODERATE,0.5930850738209154,0.455183246073298,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Tharamani,2018-03-01,HIGH,0.5928551433304439,0.615811518324608,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Tharamani,2018-04-01,HIGH,0.6426773352889075,0.7729842931937163,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Tharamani,2018-05-01,HIGH,0.5190272412333159,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Tharamani,2018-06-01,HIGH,0.47443425221712965,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Tharamani,2018-07-01,HIGH,0.483375393602463,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Tharamani,2018-08-01,HIGH,0.49614650282541184,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,True,Collect More Data,True,Verify OOD,True
+Tharamani,2018-09-01,HIGH,0.4274284612238468,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Tharamani,2018-10-01,HIGH,0.4701209307938745,0.779371727748691,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Tharamani,2018-11-01,MODERATE,0.498675991947671,0.3715183246073296,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Cautious Monitoring,False,Cautious Monitoring,False
+Tharamani,2018-12-01,HIGH,0.5107819073947568,0.45570680628272253,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Tharamani,2019-01-01,HIGH,0.5033690651262298,0.5694240837696324,Cautious Monitoring,"MODERATE risk, or HIGH risk without the stated delay condition",False,Collect More Data,True,Cautious Monitoring,False
+Vepery,2014-10-01,HIGH,0.3022141327092872,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2014-11-01,HIGH,0.1439348301224899,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2014-12-01,HIGH,0.26186872234006964,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-01-01,HIGH,0.32147494699883106,0.9218124999999988,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-02-01,HIGH,0.3436687515763856,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-03-01,HIGH,0.3198226662980501,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-04-01,HIGH,0.3701874260486668,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-05-01,HIGH,0.3672293291742433,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-06-01,HIGH,0.3656861099278428,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-07-01,HIGH,0.356731137251665,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Vepery,2015-08-01,HIGH,0.3244622023314924,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-09-01,HIGH,0.3193439115702405,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-10-01,HIGH,0.3395587993547489,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-11-01,HIGH,0.041570749961674654,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2015-12-01,HIGH,0.24208783085263172,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-01-01,HIGH,0.22859178399461935,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-02-01,HIGH,0.2903159995657536,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-03-01,HIGH,0.323836510356631,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Vepery,2016-04-01,HIGH,0.47103245734933114,1.0,Delay Pumping Decision,HIGH risk with adequate reliability and elevated depletion,False,Collect More Data,True,Delay Pumping Decision,False
+Vepery,2016-05-01,HIGH,0.43636027523115795,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-06-01,HIGH,0.33424974048580297,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-07-01,HIGH,0.2978353557505165,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-08-01,HIGH,0.3762079840433848,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-09-01,HIGH,0.37001890713614677,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-10-01,HIGH,0.2756929838572347,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-11-01,HIGH,0.26338698681298484,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2016-12-01,HIGH,0.061608696726961225,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-01-01,HIGH,0.2516790632382752,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-02-01,HIGH,0.24582694428108984,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-03-01,HIGH,0.26774674605456655,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-04-01,HIGH,0.3007843522552751,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-05-01,HIGH,0.24130700688348977,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-06-01,HIGH,0.2737066363152348,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-07-01,HIGH,0.20619013644683512,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-08-01,HIGH,0.26596832285220784,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-09-01,HIGH,0.2429865127576287,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-10-01,HIGH,0.27737951993123733,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-11-01,HIGH,0.24423699258379644,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2017-12-01,HIGH,0.24659913769924355,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-01-01,HIGH,0.25852360132923086,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-02-01,HIGH,0.2567778835584849,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-03-01,HIGH,0.2782933953728008,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-04-01,HIGH,0.3162189993761611,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-05-01,HIGH,0.3843465185638358,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-06-01,HIGH,0.3924013096832265,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-07-01,HIGH,0.30353817161634145,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-08-01,HIGH,0.3896166069370693,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-09-01,HIGH,0.34066742221996815,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-10-01,HIGH,0.28357582240118784,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-11-01,HIGH,0.2780475492470764,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2018-12-01,HIGH,0.25432221642454667,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-01-01,HIGH,0.2900892540992062,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-02-01,HIGH,0.3081176918194988,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Vepery,2019-03-01,HIGH,0.31312580400415146,1.0,Collect More Data,HIGH risk with reliability below rho,False,Collect More Data,False,Collect More Data,False
+Vepery,2019-04-01,HIGH,0.36251557075293495,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-05-01,HIGH,0.3609199083449566,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-06-01,HIGH,0.3222811775243868,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-07-01,HIGH,0.37567258395637854,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-08-01,HIGH,0.33534755253270787,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-09-01,HIGH,0.34891504873025997,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True
+Vepery,2019-10-01,HIGH,0.3826377344050179,1.0,Collect More Data,HIGH risk with reliability below rho,True,Collect More Data,False,Verify OOD,True

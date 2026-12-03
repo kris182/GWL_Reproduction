@@ -1,0 +1,23 @@
+{
+  "experiment": "common-window RF sentinel ablation",
+  "identical_window_keys": true,
+  "common_counts": {
+    "train": 3770,
+    "test": 618,
+    "tune": 237,
+    "cal": 227
+  },
+  "correct_sentinel_handling": {
+    "RMSE": 0.8661339718950244,
+    "MAE": 0.5629609710517802,
+    "R2": 0.8497877950972039,
+    "n": 618
+  },
+  "untreated_sentinel_as_numeric_value": {
+    "RMSE": 0.8994169322775579,
+    "MAE": 0.5767726053559874,
+    "R2": 0.838021566909574,
+    "n": 618
+  },
+  "interpretation": "The untreated condition is deliberately unsafe and exists only to quantify the effect of using 999.0 as a groundwater measurement. It is not a production model."
+}

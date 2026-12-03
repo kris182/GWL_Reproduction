@@ -1,0 +1,3 @@
+# Risk logic audit
+
+The risk engine is a **reconstructed** rule. It assumes larger reported depth means greater depletion; the available project lacks authoritative metadata establishing this. The estimator is fit on train only; thresholds are selected from out-of-sample tuning predictions and frozen before test evaluation. These are descriptive cut-points, not hydrologically validated limits. Threshold provenance and deterministic four-branch unit tests are saved separately. Inverting the existing q10 comparison changes 316/618 risk labels and 262/618 recommendations; this is sensitivity analysis, not validation of either convention.

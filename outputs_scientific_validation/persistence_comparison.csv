@@ -1,0 +1,5 @@
+model,scope,RMSE,MAE,R2,n
+RandomForest,rebuilt_subsampled_booster_sensitivity,0.8661339718950244,0.5629609710517802,0.8497877950972039,618
+XGBoost,rebuilt_subsampled_booster_sensitivity,0.815997679795285,0.4920197072142434,0.8666745915913237,618
+LightGBM,rebuilt_subsampled_booster_sensitivity,0.8223075657682428,0.5039861763207895,0.8646046818527096,618
+Persistence_last_observed_level,same_split_aware_test_windows_exploratory_baseline,0.7686117620345555,0.4683090615210356,0.8817097016188509,618
